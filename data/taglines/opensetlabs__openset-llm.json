@@ -1,0 +1,7 @@
+{
+ "tagline": "仅用普通 CPU 和 8GB 内存运行本地 LLM 的 OpenAI 兼容推理服务",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-11-30",
+ "model": "deepseek-flash"
+}

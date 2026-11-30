@@ -1,0 +1,636 @@
+{
+ "collected_at": "2026-11-30",
+ "since": "2026-10-31",
+ "repos": {
+  "Ebony-Vinyl/dsh-our-free-model": {
+   "stars": 91062,
+   "forks": 2587,
+   "pushed_at": "2026-11-30",
+   "commits30": 330,
+   "authors30": 6,
+   "open_issues": 99,
+   "open_prs": 30,
+   "og_image": null
+  },
+  "yetone/magpie": {
+   "stars": 43485,
+   "forks": 3993,
+   "pushed_at": "2026-11-30",
+   "commits30": 4364,
+   "authors30": 3,
+   "open_issues": 5552,
+   "open_prs": 16,
+   "og_image": null
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "stars": 34866,
+   "forks": 1679,
+   "pushed_at": "2026-11-30",
+   "commits30": 4332,
+   "authors30": 1,
+   "open_issues": 1136,
+   "open_prs": 2,
+   "og_image": null
+  },
+  "wheresryan22/anatomy": {
+   "stars": 29839,
+   "forks": 2534,
+   "pushed_at": "2026-10-18",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 17,
+   "open_prs": 55,
+   "og_image": null
+  },
+  "BaaRai/ARTEX": {
+   "stars": 26198,
+   "forks": 9539,
+   "pushed_at": "2026-11-30",
+   "commits30": 1105,
+   "authors30": 12,
+   "open_issues": 28,
+   "open_prs": 26,
+   "og_image": null
+  },
+  "deepseek-ai/dsh-superagent-prototype": {
+   "stars": 24853,
+   "forks": 3141,
+   "pushed_at": "2026-11-03",
+   "commits30": 1,
+   "authors30": 1,
+   "open_issues": 0,
+   "open_prs": 0,
+   "og_image": null
+  },
+  "browser-use/jev-ultrafast": {
+   "stars": 24804,
+   "forks": 1904,
+   "pushed_at": "2026-11-30",
+   "commits30": 4,
+   "authors30": 2,
+   "open_issues": 56,
+   "open_prs": 156,
+   "og_image": null
+  },
+  "google/elephant-goldfish-model": {
+   "stars": 24099,
+   "forks": 1785,
+   "pushed_at": "2026-11-30",
+   "commits30": 104,
+   "authors30": 22,
+   "open_issues": 97,
+   "open_prs": 70,
+   "og_image": "https://repository-images.githubusercontent.com/1368596582/bafb1e15-6b0b-4c41-a95d-6183244a44ab"
+  },
+  "heydamir/unslop": {
+   "stars": 23748,
+   "forks": 1500,
+   "pushed_at": "2026-11-15",
+   "commits30": 35,
+   "authors30": 10,
+   "open_issues": 5,
+   "open_prs": 20,
+   "og_image": null
+  },
+  "lemomo-ai/lemo-opuscar": {
+   "stars": 22994,
+   "forks": 3035,
+   "pushed_at": "2026-11-26",
+   "commits30": 72,
+   "authors30": 4,
+   "open_issues": 0,
+   "open_prs": 1,
+   "og_image": "https://repository-images.githubusercontent.com/1389011744/04eb4278-1a5c-42b0-8a7e-be7c03f48516"
+  },
+  "Zagitta/gpu-unlock": {
+   "stars": 21595,
+   "forks": 2279,
+   "pushed_at": "2026-11-18",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 83,
+   "open_prs": 75,
+   "og_image": null
+  },
+  "JuneYaooo/rea-video": {
+   "stars": 14837,
+   "forks": 2152,
+   "pushed_at": "2026-11-30",
+   "commits30": 233,
+   "authors30": 15,
+   "open_issues": 9,
+   "open_prs": 2,
+   "og_image": "https://repository-images.githubusercontent.com/1438661890/d788df99-c663-416e-8859-67af82fb3eff"
+  },
+  "amosblomqvist/learnharness": {
+   "stars": 13752,
+   "forks": 1705,
+   "pushed_at": "2026-11-29",
+   "commits30": 395,
+   "authors30": 7,
+   "open_issues": 372,
+   "open_prs": 337,
+   "og_image": "https://repository-images.githubusercontent.com/1422597771/a2bbaf72-90cb-4815-a0fb-9f3e41a67183"
+  },
+  "kajisho5/ffmpeg-skill": {
+   "stars": 12818,
+   "forks": 1029,
+   "pushed_at": "2026-11-30",
+   "commits30": 641,
+   "authors30": 4,
+   "open_issues": 7,
+   "open_prs": 9,
+   "og_image": "https://repository-images.githubusercontent.com/1356077516/f66b5343-33ba-4d7f-b3cc-72c5eab733f0"
+  },
+  "janestreet/agent_skills": {
+   "stars": 12382,
+   "forks": 852,
+   "pushed_at": "2026-11-17",
+   "commits30": 3,
+   "authors30": 2,
+   "open_issues": 0,
+   "open_prs": 1,
+   "og_image": null
+  },
+  "erkamyaman/rust-anything": {
+   "stars": 11762,
+   "forks": 980,
+   "pushed_at": "2026-11-30",
+   "commits30": 897,
+   "authors30": 12,
+   "open_issues": 30,
+   "open_prs": 7,
+   "og_image": "https://repository-images.githubusercontent.com/1459971684/45485be8-dd9b-4caa-9e29-35dbccff7519"
+  },
+  "KKKKhazix/AIHOT": {
+   "stars": 11594,
+   "forks": 2682,
+   "pushed_at": "2026-11-29",
+   "commits30": 267,
+   "authors30": 7,
+   "open_issues": 0,
+   "open_prs": 4,
+   "og_image": "https://repository-images.githubusercontent.com/1393965829/168bf9e1-1ac8-406f-bfe0-3d8b9f514cb4"
+  },
+  "Jakeschincariol/replica-skill": {
+   "stars": 11009,
+   "forks": 2036,
+   "pushed_at": "2026-10-03",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 33,
+   "open_prs": 15,
+   "og_image": null
+  },
+  "Jakeschincariol/instagram-agent-skill": {
+   "stars": 10509,
+   "forks": 1720,
+   "pushed_at": "2026-09-13",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 58,
+   "open_prs": 23,
+   "og_image": null
+  },
+  "wangzan101/Mika": {
+   "stars": 10338,
+   "forks": 2309,
+   "pushed_at": "2026-11-30",
+   "commits30": 1572,
+   "authors30": 8,
+   "open_issues": 32,
+   "open_prs": 20,
+   "og_image": "https://repository-images.githubusercontent.com/1438540053/895eac2d-7a00-4460-b7eb-932f977a33ff"
+  },
+  "Albert-Weasker/niubigeo": {
+   "stars": 10309,
+   "forks": 801,
+   "pushed_at": "2026-11-20",
+   "commits30": 7,
+   "authors30": 2,
+   "open_issues": 22,
+   "open_prs": 39,
+   "og_image": null
+  },
+  "Jakeschincariol/day-trader-skill": {
+   "stars": 10207,
+   "forks": 2469,
+   "pushed_at": "2026-10-20",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 47,
+   "open_prs": 30,
+   "og_image": null
+  },
+  "patch-gg/pixelfx": {
+   "stars": 10077,
+   "forks": 1284,
+   "pushed_at": "2026-11-13",
+   "commits30": 3,
+   "authors30": 2,
+   "open_issues": 8,
+   "open_prs": 13,
+   "og_image": null
+  },
+  "rehan-remade/universal-modder": {
+   "stars": 9955,
+   "forks": 1128,
+   "pushed_at": "2026-11-30",
+   "commits30": 54,
+   "authors30": 45,
+   "open_issues": 5,
+   "open_prs": 31,
+   "og_image": null
+  },
+  "openfilm/openfilm": {
+   "stars": 9883,
+   "forks": 985,
+   "pushed_at": "2026-11-30",
+   "commits30": 99,
+   "authors30": 19,
+   "open_issues": 8,
+   "open_prs": 2,
+   "og_image": null
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "stars": 9751,
+   "forks": 2495,
+   "pushed_at": "2026-11-25",
+   "commits30": 83,
+   "authors30": 8,
+   "open_issues": 16,
+   "open_prs": 4,
+   "og_image": null
+  },
+  "Lee-xeo/Claude-Cage": {
+   "stars": 9546,
+   "forks": 1101,
+   "pushed_at": "2026-11-30",
+   "commits30": 1414,
+   "authors30": 2,
+   "open_issues": 178,
+   "open_prs": 3,
+   "og_image": null
+  },
+  "mdiri-ai/SoduWork": {
+   "stars": 9180,
+   "forks": 907,
+   "pushed_at": "2026-11-30",
+   "commits30": 1922,
+   "authors30": 13,
+   "open_issues": 37,
+   "open_prs": 117,
+   "og_image": "https://repository-images.githubusercontent.com/1437869585/5541cbb6-36b4-4663-8f15-b1366dbde74b"
+  },
+  "ersinkoc/phonebox": {
+   "stars": 9148,
+   "forks": 951,
+   "pushed_at": "2026-11-30",
+   "commits30": 862,
+   "authors30": 12,
+   "open_issues": 2,
+   "open_prs": 16,
+   "og_image": null
+  },
+  "rddmwmddr/android-ad-cleaner": {
+   "stars": 9143,
+   "forks": 795,
+   "pushed_at": "2026-11-30",
+   "commits30": 1773,
+   "authors30": 2,
+   "open_issues": 228,
+   "open_prs": 3,
+   "og_image": null
+  },
+  "zai-org/ZCode": {
+   "stars": 8989,
+   "forks": 2815,
+   "pushed_at": "2026-11-23",
+   "commits30": 5,
+   "authors30": 1,
+   "open_issues": 0,
+   "open_prs": 0,
+   "og_image": null
+  },
+  "jev-chat/jev-chat-jarvis": {
+   "stars": 8552,
+   "forks": 1357,
+   "pushed_at": "2026-11-05",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 29,
+   "open_prs": 4,
+   "og_image": null
+  },
+  "microsoft/TokenEconomizer": {
+   "stars": 8252,
+   "forks": 588,
+   "pushed_at": "2026-11-25",
+   "commits30": 356,
+   "authors30": 17,
+   "open_issues": 21,
+   "open_prs": 41,
+   "og_image": null
+  },
+  "kaankiziltug/logo-design-skill": {
+   "stars": 8145,
+   "forks": 637,
+   "pushed_at": "2026-11-13",
+   "commits30": 7,
+   "authors30": 2,
+   "open_issues": 1,
+   "open_prs": 1,
+   "og_image": "https://repository-images.githubusercontent.com/1388867993/cb41b962-88da-4adb-be7e-17ee8a1073aa"
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+   "stars": 8124,
+   "forks": 2212,
+   "pushed_at": "2026-09-16",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 133,
+   "open_prs": 18,
+   "og_image": null
+  },
+  "vercel-labs/ui": {
+   "stars": 8072,
+   "forks": 289,
+   "pushed_at": "2026-11-30",
+   "commits30": 863,
+   "authors30": 3,
+   "open_issues": 189,
+   "open_prs": 4,
+   "og_image": null
+  },
+  "tamaratran/fast-jev-compaction": {
+   "stars": 8033,
+   "forks": 594,
+   "pushed_at": "2026-09-18",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 49,
+   "open_prs": 74,
+   "og_image": null
+  },
+  "Oldcircle/geo-sleuth": {
+   "stars": 7897,
+   "forks": 960,
+   "pushed_at": "2026-11-29",
+   "commits30": 21,
+   "authors30": 10,
+   "open_issues": 8,
+   "open_prs": 19,
+   "og_image": null
+  },
+  "Louis-CFM/coucou": {
+   "stars": 7522,
+   "forks": 1247,
+   "pushed_at": "2026-11-30",
+   "commits30": 438,
+   "authors30": 2,
+   "open_issues": 131,
+   "open_prs": 355,
+   "og_image": "https://repository-images.githubusercontent.com/1391438314/b0bc531a-8a82-4336-ae24-ee11920769df"
+  },
+  "qybaihe/bla": {
+   "stars": 7308,
+   "forks": 913,
+   "pushed_at": "2026-11-30",
+   "commits30": 555,
+   "authors30": 6,
+   "open_issues": 0,
+   "open_prs": 0,
+   "og_image": null
+  },
+  "haydenschmitty/floorplan": {
+   "stars": 7308,
+   "forks": 675,
+   "pushed_at": "2026-11-16",
+   "commits30": 177,
+   "authors30": 9,
+   "open_issues": 53,
+   "open_prs": 49,
+   "og_image": "https://repository-images.githubusercontent.com/1435672472/3d77db05-fafa-4948-8192-baea2c971f0b"
+  },
+  "yi1108/printfilm": {
+   "stars": 7109,
+   "forks": 822,
+   "pushed_at": "2026-11-27",
+   "commits30": 91,
+   "authors30": 2,
+   "open_issues": 5,
+   "open_prs": 4,
+   "og_image": null
+  },
+  "KKKKhazix/agent-autoloop": {
+   "stars": 6887,
+   "forks": 1272,
+   "pushed_at": "2026-11-30",
+   "commits30": 307,
+   "authors30": 19,
+   "open_issues": 0,
+   "open_prs": 2,
+   "og_image": null
+  },
+  "CopilotKit/OpenDots": {
+   "stars": 6823,
+   "forks": 998,
+   "pushed_at": "2026-11-27",
+   "commits30": 17,
+   "authors30": 7,
+   "open_issues": 31,
+   "open_prs": 49,
+   "og_image": null
+  },
+  "QingYunA/answer-me-with-html": {
+   "stars": 6725,
+   "forks": 462,
+   "pushed_at": "2026-11-30",
+   "commits30": 74,
+   "authors30": 13,
+   "open_issues": 11,
+   "open_prs": 3,
+   "og_image": null
+  },
+  "CopilotKit/openfuse": {
+   "stars": 6614,
+   "forks": 982,
+   "pushed_at": "2026-11-27",
+   "commits30": 3,
+   "authors30": 1,
+   "open_issues": 17,
+   "open_prs": 54,
+   "og_image": null
+  },
+  "Likely7/Veyra-NRVideo": {
+   "stars": 6521,
+   "forks": 469,
+   "pushed_at": "2026-11-29",
+   "commits30": 578,
+   "authors30": 3,
+   "open_issues": 165,
+   "open_prs": 37,
+   "og_image": null
+  },
+  "Leonxlnx/earshot": {
+   "stars": 6110,
+   "forks": 443,
+   "pushed_at": "2026-11-22",
+   "commits30": 149,
+   "authors30": 1,
+   "open_issues": 0,
+   "open_prs": 2,
+   "og_image": null
+  },
+  "vAPI-Network/vapi-network": {
+   "stars": 6008,
+   "forks": 195,
+   "pushed_at": "2026-11-27",
+   "commits30": 65,
+   "authors30": 3,
+   "open_issues": 7,
+   "open_prs": 4,
+   "og_image": null
+  },
+  "XinaTian/MROffice": {
+   "stars": 5950,
+   "forks": 457,
+   "pushed_at": "2026-11-26",
+   "commits30": 30,
+   "authors30": 2,
+   "open_issues": 2,
+   "open_prs": 0,
+   "og_image": "https://repository-images.githubusercontent.com/1453006141/75f31f17-76f4-4edb-90b9-240933a16c0b"
+  },
+  "mromidev/claude-animated-shorts": {
+   "stars": 5637,
+   "forks": 1132,
+   "pushed_at": "2026-11-01",
+   "commits30": 2,
+   "authors30": 1,
+   "open_issues": 13,
+   "open_prs": 13,
+   "og_image": null
+  },
+  "kuafuai/andee": {
+   "stars": 5632,
+   "forks": 297,
+   "pushed_at": "2026-11-28",
+   "commits30": 95,
+   "authors30": 5,
+   "open_issues": 15,
+   "open_prs": 9,
+   "og_image": "https://repository-images.githubusercontent.com/1374472673/4b391cf5-2f27-419c-b63e-429027e2f046"
+  },
+  "onehumanbeing/esp32-iphone-agent": {
+   "stars": 5617,
+   "forks": 772,
+   "pushed_at": "2026-11-30",
+   "commits30": 313,
+   "authors30": 4,
+   "open_issues": 15,
+   "open_prs": 4,
+   "og_image": null
+  },
+  "AienTech/dossier": {
+   "stars": 5564,
+   "forks": 1160,
+   "pushed_at": "2026-11-23",
+   "commits30": 18,
+   "authors30": 2,
+   "open_issues": 27,
+   "open_prs": 5,
+   "og_image": null
+  },
+  "Jakeschincariol/founder-skill": {
+   "stars": 5517,
+   "forks": 716,
+   "pushed_at": "2026-10-07",
+   "commits30": 0,
+   "authors30": 0,
+   "open_issues": 9,
+   "open_prs": 8,
+   "og_image": null
+  },
+  "shinyobjectz/raea": {
+   "stars": 5513,
+   "forks": 438,
+   "pushed_at": "2026-11-30",
+   "commits30": 1628,
+   "authors30": 1,
+   "open_issues": 1,
+   "open_prs": 3,
+   "og_image": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2"
+  },
+  "simplexai-labs/linger": {
+   "stars": 5490,
+   "forks": 507,
+   "pushed_at": "2026-11-30",
+   "commits30": 1295,
+   "authors30": 6,
+   "open_issues": 40,
+   "open_prs": 154,
+   "og_image": "https://repository-images.githubusercontent.com/1452175380/82670003-b765-410c-8566-9c1675720087"
+  },
+  "jiwoochris/artex-global": {
+   "stars": 5419,
+   "forks": 4140,
+   "pushed_at": "2026-11-19",
+   "commits30": 8,
+   "authors30": 5,
+   "open_issues": 3,
+   "open_prs": 16,
+   "og_image": null
+  },
+  "n8n-io/nod": {
+   "stars": 5398,
+   "forks": 793,
+   "pushed_at": "2026-11-30",
+   "commits30": 955,
+   "authors30": 13,
+   "open_issues": 51,
+   "open_prs": 85,
+   "og_image": "https://repository-images.githubusercontent.com/1387586059/fd23eec7-45b4-49b7-90f8-9987697d5716"
+  },
+  "expo/exact": {
+   "stars": 5364,
+   "forks": 176,
+   "pushed_at": "2026-11-30",
+   "commits30": 5560,
+   "authors30": 9,
+   "open_issues": 75,
+   "open_prs": 7,
+   "og_image": "https://repository-images.githubusercontent.com/1442385098/8a1784d6-2b8c-4f0a-9eb3-3a096d15764b"
+  },
+  "modelflare-ai/AnyModelBot": {
+   "stars": 5318,
+   "forks": 134,
+   "pushed_at": "2026-11-26",
+   "commits30": 294,
+   "authors30": 7,
+   "open_issues": 0,
+   "open_prs": 0,
+   "og_image": null
+  },
+  "omnirush-ai/omnirush-gui": {
+   "stars": 5136,
+   "forks": 145,
+   "pushed_at": "2026-11-29",
+   "commits30": 203,
+   "authors30": 1,
+   "open_issues": 32,
+   "open_prs": 37,
+   "og_image": null
+  },
+  "EL4CTEO/fast-anything": {
+   "stars": 5005,
+   "forks": 373,
+   "pushed_at": "2026-11-29",
+   "commits30": 255,
+   "authors30": 8,
+   "open_issues": 13,
+   "open_prs": 3,
+   "og_image": null
+  }
+ }
+}

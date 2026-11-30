@@ -1,0 +1,31 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "用 React 和 TypeScript 写视频、3D 和游戏，在本地 GPU 渲染",
+  "positioning": "AI 在聊天里写 raea 代码（React/TS），在你的 GPU 上渲染视频、动效、3D 与游戏，成品进入项目信息流，可回看、标注、退回修改。",
+  "features": [
+    "聊天优先：项目、对话居中，/goal 让 Agent 持续跑到条件成立",
+    "手动时间线：剪辑、拆分、移动片段、速度曲线、冻结帧",
+    "3D 场景可走入：Agent 生成场景，逐条批注、手动移动部件",
+    "Index 按内容检索本机文件夹、磁盘与 Apple Photos",
+    "Review 标签页收集评论并送达 Agent，导出集中在一个窗口"
+  ],
+  "highlights": [
+    "项目方数据：M5 Pro 上 1 万张图片不到一分钟可检索",
+    "项目方数据：Apple Silicon 上 90 帧约 1 秒渲染完",
+    "项目方数据：0.1.6 静止时 CPU 占用降低 34%"
+  ],
+  "audience": "想让 AI 代写视频、动效、3D 和游戏并本地渲染的创作者与开发者，需自备 Claude、ChatGPT、Kimi 或本地模型。",
+  "quickstart_cmd": "curl -fsSL https://raea.io/install | sh",
+  "quickstart_note": "安装器把 raea 装到 ~/.raea，链接到 ~/.local/bin，并把 Agent 技能加入 ~/.claude/skills；重复执行即更新。",
+  "risks": [
+    "许可证为 FSL-1.1-ALv2，禁止用于与 raea 竞争的产品，各版本发布两年后转为 Apache-2.0。",
+    "README 称应用目前不稳定，Linux 和 Windows 上尤其明显。",
+    "在 Claude Code 等 Agent 中运行需向其发送代码与指令；raea bug 会把标题、描述、版本和系统信息发到 raea 服务器，可用 --dry-run 预览。"
+  ],
+  "readme_sha": "7c140fb13e64c160b5f836d0533af42ee18d14eb",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

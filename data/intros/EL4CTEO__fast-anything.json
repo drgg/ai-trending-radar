@@ -1,0 +1,27 @@
+{
+  "is_ai_product": true,
+  "category": "开发者工具与集成",
+  "tagline": "用编码 Agent 把应用中最慢的 5% 热函数改写为 Rust，并验证结果一致",
+  "positioning": "先对应用做性能分析，找出耗时最多的函数，再让你的编码 Agent 只把其中少数可移植的热点函数移植到 Rust，并用真实调用记录回放验证行为一致，然后可选启用；可逐个函数回退。",
+  "features": [
+    "scan 对应用做性能分析，按耗时与可移植性对函数排序",
+    "port 录制真实调用，生成单函数 Rust crate 和 TASK.md",
+    "verify 回放最多 500 次真实调用与边界用例，全部一致才启用",
+    "enable/disable 逐个函数切换 Rust 实现，可随时回退",
+    "支持 Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R"
+  ],
+  "highlights": [
+    "每第 5 次调用对 Agent 隐藏，避免针对样例特判",
+    "单次调用更慢的移植不会启用",
+    "README 表格为项目方数据：Python 模糊去重 4.91s→42ms（116×），12 线程 i5-10500"
+  ],
+  "audience": "想用编码 Agent 加速已有应用热点函数的开发者，覆盖 Python、JS/TS、Go、Java 等语言",
+  "quickstart_cmd": "npm i -g @el4cteo/fast-anything",
+  "quickstart_note": "命令为 fast-anything；移植需先装 Rust，可用 fast-anything doctor 检查环境",
+  "risks": [],
+  "readme_sha": "b1f2b5137c2f46230b826d1ad308727fb1f08c0f",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

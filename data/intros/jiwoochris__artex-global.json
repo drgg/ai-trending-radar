@@ -1,0 +1,31 @@
+{
+  "is_ai_product": true,
+  "category": "攻击性安全（仅限授权测试）",
+  "tagline": "LLM 多智能体自主渗透测试框架，支持五语言输出",
+  "positioning": "由多个 LLM 智能体自主完成侦察到漏洞利用的渗透测试，边执行真实工具边把资产与漏洞累积成图。本项目是 Autumn-27/ARTEX 的全球版分支，用户输出语言可选英/韩/中/西/日。",
+  "features": [
+    "多个智能体自主拆解目标并调用真实工具执行",
+    "自动把发现的资产与漏洞累积为关系图",
+    "单一 Go 二进制内嵌 Next.js 前端，数据存 PostgreSQL",
+    "输出语言可在设置中切换五种语言，推理提示保持原文",
+    "LLM 可换用任意 OpenAI 兼容端点"
+  ],
+  "highlights": [
+    "README 声明仅限授权环境防御与检测用途，并附检测与加固指南",
+    "据 README，2026 年 10 月有韩媒报道上游 ARTEX 疑似被用于针对韩国金融机构的数据泄露，调查仍在进行",
+    "上游仓库当前无法访问（README 称 2026-10 核查），本仓库为 AGPL-3.0 本地化分支"
+  ],
+  "audience": "在自有或获书面授权的隔离环境中研究自主 AI 攻击、构建检测能力的蓝队与安全研究者",
+  "quickstart_cmd": "git clone https://github.com/jiwoochris/artex-global.git",
+  "quickstart_note": "进入目录后复制 .env.example 为 .env 并设 POSTGRES_PASSWORD，再 docker compose up -d；首次访问 http://localhost:8787/setup 设置管理员密码。",
+  "risks": [
+    "核心功能是对目标系统自主扫描、探测与利用，仅可在自有或获书面授权的环境中使用，未授权使用在多地构成犯罪",
+    "README 引述韩媒报道称上游 ARTEX 疑似被用于针对韩国金融机构的数据泄露，相关调查仍在进行",
+    "-addr 默认仅监听 127.0.0.1，README 说明显式绑定对外地址即对外提供服务，需注意暴露风险"
+  ],
+  "readme_sha": "a73ae4430b0543d7d74e369ae941f010259d3e6b",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

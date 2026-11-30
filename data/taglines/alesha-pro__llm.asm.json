@@ -1,0 +1,7 @@
+{
+ "tagline": "纯 x86-64 汇编实现的 Qwen3 推理、裸机 OS 与 Mini-GPT 训练器",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-11-30",
+ "model": "deepseek-flash"
+}

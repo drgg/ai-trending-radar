@@ -1,0 +1,30 @@
+{
+  "is_ai_product": true,
+  "category": "编程 Agent 与运行框架",
+  "tagline": "面向编码 Agent 的全平台原生应用框架，用 Rust 实现",
+  "positioning": "Exact 用一份源代码在 Web、iOS、macOS、Android、Linux 上构建原生应用：Web 用真实 DOM，Apple 平台用 UIKit/AppKit，Android 用 RenderNode，Linux/Windows 用直接绘制。项目自称为 Agent Native，编码 Agent 可自行构建、运行、查看、操作和验证。",
+  "features": [
+    "内置 10 个驱动操作（tree、screenshot、tap、type 等），通过 scripts/agent.mjs 操控所有平台",
+    "时间可确定性推进，驱动模式下时钟只在命令下前进，测试无需 sleep",
+    "verify 一条命令完成构建、测试、明暗模式、多宽度、无障碍树等检查",
+    "UI 用紧凑强类型语言 Contract 声明，整份应用可放入模型上下文窗口",
+    "可选加载 GPU 画布、Markdown 编辑器、游戏引擎等按需产物"
+  ],
+  "highlights": [
+    "项目方数据：冷启动与编辑到呈现均以 100 ms p50 为目标，首帧前零应用 JS，Web 运行时约 20 KB",
+    "项目方数据：RealWorld 基准上 Web 构建 26 KB，对比 React 19 的 81 KB",
+    "所有性能预算在每次变更和每小时检查，回归自动二分定位"
+  ],
+  "audience": "希望在多平台上构建原生应用、并由编码 Agent 参与开发与验证的开发者；需要 Rust、Bun，macOS 需 Xcode。",
+  "quickstart_cmd": "bun scripts/exact.mjs setup",
+  "quickstart_note": "需先克隆仓库并安装 Rust 与 Bun 1.4.2；setup 一次性配置工具链、Hermes 包与 Playwright Chromium。",
+  "risks": [
+    "项目仅处于 pre-1.0 阶段，没有打包发布、API 稳定性保证或向后兼容层，只能从仓库检出构建",
+    "README 明确说明 Windows 支持仍属早期、Android 的 Material 3 打磨尚未完成"
+  ],
+  "readme_sha": "ad777ac859568cde7e2d13f8acbef659eda8edb3",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

@@ -1,0 +1,30 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "十一个 Claude 技能，帮你在创业前先用模拟董事会和百人买家面板检验生意。",
+  "positioning": "面向创业者的发布前检验工具集：从董事会、竞品、消费者面板到财务、营销、品牌、运营与发布，按顺序串成一条验证流水线，结果写入项目的 founder/ 目录。",
+  "features": [
+    "三个董事会子代理分别套用 Hormozi、Thiel、Jobs 的框架打分并投票",
+    "消费者面板默认派 100 个买家代理，按收入、习惯和异议统计买与不买",
+    "CFO 算单位经济：单笔贡献、真实利润率、每日盈亏平衡、首年逐月",
+    "定价、报价、营销、品牌、运营、发布各有一个专职技能",
+    "含 4 个纯标准库 Python 工具，不联网，缺输入即报错不猜"
+  ],
+  "highlights": [
+    "示例抹茶店：每杯留存 4.76 美元，盈亏平衡 186 杯/天，计划 383 杯/天时利润率 38%（README 示例数据）",
+    "最终经营计划由 compile.py 计算给出结论，只有单位盈利、首年盈利、盈亏平衡在产能内且面板购买率达标才判为 Profitable",
+    "项目方说明面板是模拟买家而非顾客，模型倾向顺从，购买率只能当上限，需用真人验证"
+  ],
+  "audience": "想在投入资金前用 AI 快速检验商业模式、定价与发布的独立创业者和小团队。",
+  "quickstart_cmd": "/plugin marketplace add Jakeschincariol/founder-skill",
+  "quickstart_note": "在 Claude Code 中还需执行 /plugin install founder-skill@founder-skill；工具需 Python 3.8+，无需 pip 安装。",
+  "risks": [
+    "消费者面板为模拟买家，项目方自述结果偏乐观，不能当预测或证言使用",
+    "输出不构成财务、法律或税务建议，许可、商标需专业人士确认"
+  ],
+  "readme_sha": "64adc623990471947c5bd01dc51341285575bee4",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

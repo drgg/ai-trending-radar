@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "用 three.js + Remotion 制作竖版动画短片的 Claude 技能包。",
+  "positioning": "一套面向 Claude Code 的免费技能，按 SKILL.md 流程依次确定选题和事实，再写脚本、配音、镜头规划、渲染，产出 55–70 秒的竖版 2D 角色 3D 世界动画短片，不使用 AI 视频生成器。",
+  "features": [
+    "提供完整 SKILL.md 流程与规则，覆盖从脚本到成片的各环节",
+    "内置桥的故事模板源码，包含世界、角色、描边、模糊与调色",
+    "附音频模板，含音效、进行曲配乐及带闪避的混音",
+    "提供静帧、对比图、镜头合并与逐帧 QA 脚本",
+    "附 38 张参考帧、20 张联系表和七份测量报告"
+  ],
+  "highlights": [
+    "全部在本地用 three.js 在 Remotion 中渲染，无需 AI 视频生成器",
+    "以 67 秒短片《The Bridge That Fell for a Song》验证过流程",
+    "参考素材按 20 部短片测量得出视觉与叙事公式"
+  ],
+  "audience": "希望用 Claude Code 制作竖版动画故事短片的创作者，需要会用 Node、Python 3、ffmpeg 和 Remotion。",
+  "quickstart_cmd": "",
+  "quickstart_note": "需手动将仓库复制到 ~/.claude/skills/cartoon-3d-short/，再装 Remotion、@remotion/three、Node、Python 3 和 ffmpeg。",
+  "risks": [
+    "README 建议故事、角色与配音使用自有内容，参考帧仅限风格学习，但未说明其他使用限制。"
+  ],
+  "readme_sha": "422d67078b3ec0447547569cc040e8b787298762",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

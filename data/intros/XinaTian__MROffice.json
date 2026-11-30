@@ -1,0 +1,30 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "开源 AI 办公套件编辑器，浏览器内处理文档、表格、演示和 PDF",
+  "positioning": "MR Office 的编辑器源码仓库，含文档、表格、演示、PDF、代码五个 React 组件；每个编辑器内嵌 AI Copilot，另提供 MCP 服务器供 Claude、ChatGPT、Cursor 等 Agent 读写 Office 文件。",
+  "features": [
+    "五个编辑器：文档、表格、演示、PDF、代码，以 React 组件形式发布到 npm",
+    "Copilot 直接修改文件内段落、单元格、公式和幻灯片，改动需确认后生效",
+    "MCP 服务器支持 AI Agent 创建、读取、编辑并导出文档和表格",
+    "通过 mroffice-embed 在自有网页应用中嵌入编辑器，含公式引擎与协同编辑",
+    "Electron 桌面端外壳，可选搭配免费的 MR Office 组件使用"
+  ],
+  "highlights": [
+    "开源编辑器不依赖完整服务即可运行，可打包进自有产品",
+    "表格内置完整公式引擎（SUM、IF、VLOOKUP 等）",
+    "托管端点 https://mcp.mroffice.ai/mcp 可通过 OAuth 登录，无需安装"
+  ],
+  "audience": "需要在网页应用里嵌入 Office 编辑能力的开发者，以及想让 AI Agent 直接编辑 Office 文件的团队。",
+  "quickstart_cmd": "npm install && npm run fonts && npm run build && npm run preview",
+  "quickstart_note": "在仓库根目录执行，预览地址为 http://localhost:5178；开发模式可用 npm run dev。",
+  "risks": [
+    "采用 AGPL-3.0：若通过网络向他人提供修改版，需公开完整源码并保留 MR Office 署名",
+    "嵌入版为托管服务，文件与数据会经 MR Office 服务器处理"
+  ],
+  "readme_sha": "6ff9472a1303303bb2f5e36f8b327f9f92e7ba8b",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

@@ -1,0 +1,7 @@
+{
+ "tagline": "隐私优先，用于去除自有内容中的 AI 水印与溯源标记。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-11-30",
+ "model": "deepseek-flash"
+}

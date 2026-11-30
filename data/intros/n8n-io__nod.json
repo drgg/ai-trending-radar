@@ -1,0 +1,31 @@
+{
+  "is_ai_product": true,
+  "category": "Agent 平台与基础设施",
+  "tagline": "n8n 团队开源的个人 AI Agent，自带电脑，能在真实网站上替你办事",
+  "positioning": "运行在本机或自有服务器的个人 Agent，用你选择的模型，在真实浏览器和 App 中执行催发票、准备通话、取消试用等任务；动作前会先征求你的同意，文件、记忆和登录信息都留在本地。",
+  "features": [
+    "运行在你自己的电脑或服务器上，文件、记忆、登录信息保存在本地",
+    "可选模型：OpenAI、Anthropic、Gemini、Bedrock 等 20 多家或自建服务",
+    "服务端信任检查按请求和规则审核每一步，未覆盖的操作等你确认",
+    "Vault 在网站上私下填写密码、验证码和卡号，不交给模型",
+    "Usage 记录每项操作和花费，API 模型可设月度上限"
+  ],
+  "highlights": [
+    "策略在服务端而非提示词：信任检查、Vault、支付与限额都由服务端执行",
+    "App、网页和浏览器的返回结果以数据而非指令的形式交给模型",
+    "项目方数据：240 个测试决策中 GPT-6.1 Sol 与 Claude Opus 5.5 全部正确，Claude Haiku 5.5 放行了 8 个不安全操作"
+  ],
+  "audience": "希望用大模型自动处理网页与 App 日常事务、又在意数据留在本地的个人用户和小团队",
+  "quickstart_cmd": "git clone https://github.com/n8n-io/nod.git\ncd nod\ncorepack enable\npnpm start",
+  "quickstart_note": "macOS 或 Linux 需先装 Node.js 24.21+、pnpm 和 Docker；Linux Vault 密钥与访问链接见官方文档",
+  "risks": [
+    "核心功能是用浏览器自动化操作第三方网站和账号，可能违反相关服务条款",
+    "安全性依赖模型判断，且项目仍为研究预览版",
+    "默认使用 n8n 托管的连接服务，并默认向 n8n 发送基本使用数据，可在设置中关闭"
+  ],
+  "readme_sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

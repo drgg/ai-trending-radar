@@ -1,0 +1,7 @@
+{
+ "tagline": "把 Claude Code/Codex 会话蒸馏成开源权重模型可遵循的技能",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-11-30",
+ "model": "deepseek-flash"
+}

@@ -1,0 +1,32 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "本地优先的多机器人 AI 工作台，可接微信飞书，能操作电脑",
+  "positioning": "开源 MIT 的桌面 AI 机器人团队，每个机器人有独立人设、模型、工作区和记忆；数据留在本机，模型可经 Modelflare 按量付费或用自己的官方 API Key 直连。",
+  "features": [
+    "每个机器人可设人设、默认模型、工作区和记忆，权限分只读/工作区/完全三档",
+    "接入微信、飞书、Telegram、Slack、Discord，也可用内置应用与技能连接器",
+    "支持后台任务、定时规则和待办审批，写入工作区外先询问",
+    "内置 Cua Driver 可操作桌面，macOS 上为 Beta",
+    "支持 GPT、Claude、Gemini、Grok、DeepSeek 等模型，按对话切换"
+  ],
+  "highlights": [
+    "对话、记忆、文件与 Key 存于本地 SQLite 和 Markdown，本地控制台仅监听 127.0.0.1 并需令牌",
+    "任务默认预算 1 美元、规则每次 0.1 美元，快用完会停下询问（属项目默认配置）",
+    "官方 Bot 素材随安装包内置，更新随应用版本发布"
+  ],
+  "audience": "希望在自己设备上跑多模型 AI 助手、并通过微信或飞书远程使用的个人与团队。",
+  "quickstart_cmd": "",
+  "quickstart_note": "",
+  "risks": [
+    "电脑操作默认自动执行点击和输入，仅在切换为“改变界面前先问我”时才逐次审批",
+    "Docker 部署需自行保证不把 3600 端口直接暴露到公网",
+    "经 Modelflare 转发时请求日志由 Modelflare 保留，屏幕截图、提示词和文件内容会离开设备",
+    "接入微信 iLink 等第三方聊天平台，需自行评估平台服务条款"
+  ],
+  "readme_sha": "e62cc88eef5586d349a543847a12e50c5e2e280f",
+  "generated_at": "2026-11-30",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

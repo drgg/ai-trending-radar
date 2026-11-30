@@ -1,0 +1,7 @@
+{
+ "tagline": "面向 Agent 工具的统一注册与代理层，管理凭证与 API Key 的 OpenRouter。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-11-30",
+ "model": "deepseek-flash"
+}

@@ -1,0 +1,7 @@
+{
+ "tagline": "基于 ncnn 与 Vulkan 加速的 Windows AI 图像放大与降噪工具",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-11-30",
+ "model": "deepseek-flash"
+}

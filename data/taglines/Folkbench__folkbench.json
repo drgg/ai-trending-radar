@@ -1,6 +1,7 @@
 {
- "tagline": "AI API 中转站评测榜单与切换工具，帮 Claude Code/Codex 用户选稳定低价线路",
+ "tagline": "AI API 中转站推荐、评测与降智检测，含客户端切换工具。",
  "is_ai_product": true,
- "generated_at": "2026-10-22",
- "model": "claude-sonnet-5"
+ "ai_rule": 2,
+ "generated_at": "2026-11-30",
+ "model": "deepseek-flash"
 }
