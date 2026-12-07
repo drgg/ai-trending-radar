@@ -1,30 +1,32 @@
 {
   "is_ai_product": true,
   "category": "Agent 平台与基础设施",
-  "tagline": "dsh 插件：免登录、免 Key 接入免费模型并本地转发",
-  "positioning": "为 dsh 宿主提供免账号的免费模型车道（OpenCode Zen、Kilo 公共网关），并把模型以 OpenAI 兼容和 Anthropic Messages 接口转发给本机工具。",
+  "tagline": "dsh 的模型 provider 插件，装后免登录免 API Key 使用免费模型车道",
+  "positioning": "DeepSeek Harness 的纯挂载式插件，往模型选择器里加入免密免费车道、十个账号渠道和 77 家聚合渠道，并附带本地网关、降级链和省 Token 功能，不改内核、零依赖。",
   "features": [
-    "免登录免 Key，装插件即用免费模型车道",
-    "设置页可管理模型清单、思考强度与用量看板",
-    "本机 OpenAI 兼容与 Anthropic Messages 转发端口",
-    "支持降级链路由与工具输出压缩省 Token",
-    "应用内升级，SHA-256 校验失败自动回滚"
+    "免费车道直连 OpenCode 免密网关与 Kilo 免费池，无需账号或 Key",
+    "十个账号渠道开箱即用，聚合渠道内置 77 家提供商可填自己的 Key",
+    "按原值下发 reasoning_effort，其余模型走预算阶梯控制思考开销",
+    "本地网关提供 Chat Completions、Responses、Anthropic Messages 三种协议",
+    "多个模型可串成 combo 降级链，正文前失败静默换下一环"
   ],
   "highlights": [
-    "清单随上游刷新，仅广播实测可路由的模型",
-    "用量数据全部留在本机，不上传",
-    "项目方数据：40 KB git diff 压缩可移除 90% 字节"
+    "本地转发默认只绑 127.0.0.1:18899，无 Key 请求一律拒绝",
+    "省 Token 会在请求发出前重写 tool_result，README 举例 40 KB 的 git diff 可去掉约九成字节",
+    "源码为明文 JavaScript，无构建步骤，需 Node ^22.19.0 或 >=24.0.0"
   ],
-  "audience": "使用 dsh / DeepSeek Harness 的开发者，以及想把免费模型接入本机工具的 AI 用户。",
-  "quickstart_cmd": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.0",
-  "quickstart_note": "装完重启一次；README 警告勿装 npm 上无 scope 的同名包，那是第三方打包。",
+  "audience": "使用 DeepSeek Harness、想免 Key 试用模型或统一管理多渠道模型的开发者与团队。",
+  "quickstart_cmd": "dsh plugin --profile web add /绝对路径/dsh-our-free-model",
+  "quickstart_note": "装完重启一次应用；--profile 填实际使用的 profile 名，桌面端需在插件管理器里装。",
   "risks": [
-    "README 警告勿安装 npm 上无 scope 的 dsh-our-free-model，该包由第三方打包且内容与本仓库不一致。",
-    "免费车道经第三方公共网关直连上游，请求与数据发往何处需自行评估；Kilo 池上游声明 prompt 可能被记录用于改进服务，README 提示勿发敏感内容。",
-    "各账号渠道与 EAC 渠道涉及登录第三方服务账号及 GitHub 授权校验，可能受对应平台服务条款约束。"
+    "免费车道的 prompt 会发往 OpenCode、Kilo 等第三方上游，README 明确提示勿发送密码、密钥或敏感信息。",
+    "README 声明上游服务条款由使用者遵守，违规导致的限流或封禁后果自负。",
+    "插件会向 EAC 网关发送整形后的完整请求体（提示词、上下文、工具结果与附件），运营方可见正文。",
+    "GitHub 元数据许可证为 NOASSERTION，仓库自称 MIT 但分发包内含 GPL-3.0、AGPL-3.0-only、Apache-2.0 等第三方组件。",
+    "npm 上裸名 dsh-our-free-model 由第三方打包，README 称其文件被改动且本仓库从未有过，应改用带 scope 的包。"
   ],
-  "readme_sha": "cbb31efa39b9f0cb54103824abdf955d0d33d0ef",
-  "generated_at": "2026-11-02",
+  "readme_sha": "43dd77e07c8f73dfb83260ae26e52361bab0475b",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

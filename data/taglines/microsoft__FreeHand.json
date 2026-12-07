@@ -1,0 +1,7 @@
+{
+ "tagline": "极简 Agent Harness，只给模型一个 bash 工具和自编辑上下文，交由模型决策",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

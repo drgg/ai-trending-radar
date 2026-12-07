@@ -1,31 +1,31 @@
 {
   "is_ai_product": true,
   "category": "Agent 平台与基础设施",
-  "tagline": "开源模板：持久在线的 AI 同事，可跨文本、通话和 Slack 工作",
-  "positioning": "OpenDots 是 CopilotKit 推出的开源模板，用于搭建自托管的持久化 AI Agent 工作台。每个 Dot 有独立角色、工具和计算机，支持 Web 与移动端，需要自行配置 Intelligence、模型和渠道服务。",
+  "tagline": "开源的多智能体工作区模板，每个 Dot 都有独立电脑，覆盖网页、通话和 Slack。",
+  "positioning": "基于 CopilotKit 与 AG-UI 搭建的常驻 AI 同事模板，不是托管产品，需要自行部署并配置模型、Intelligence 和渠道服务。仓库已停止维护，代码已并入 OpenBot 作为一个皮肤。",
   "features": [
-    "Space 页面库支持嵌套子页、可视化编辑器与 Markdown 源模式",
-    "每个 Dot 可配置名称、角色、指令、工具权限和独立计算机",
-    "浏览器、文件和 Shell 操作可在聊天中实时查看并接管",
-    "保存前弹人工审核卡，批准后才写入授权 Space",
-    "接通 MCP 工具和 Composio 邮箱日历，写操作需审批"
+    "每个 Dot 可配置名称、角色、指令与工具权限",
+    "Dot 拥有独立电脑，浏览器、文件和终端跨重启保留",
+    "保存页面前弹出审批卡片，可选批准或拒绝",
+    "可接入任意 MCP 服务器工具，写操作需审批",
+    "支持实时语音通话与 Slack 频道对话"
   ],
   "highlights": [
-    "电脑的浏览器配置与工作区文件在停止后仍保留",
-    "通话将实时语音与独立计算 Agent 配对，共用上下文和权限",
-    "Slack 通过 Channels SDK 接入，带工作区与用户白名单"
+    "页面存储于本地 SQLite，对话走 CopilotKit Intelligence",
+    "可选接入 Composio 使用邮箱、日历等真实账号",
+    "项目方说明原仓库不再维护，新工作转向 OpenBot"
   ],
-  "audience": "想自托管、定制 AI Agent 工作台的开发者与团队，需熟悉 Node.js、TypeScript 和服务配置",
-  "quickstart_cmd": "git clone https://github.com/CopilotKit/OpenDots.git\ncd OpenDots\nnpm ci\ncp .env.example .env\nnpm run dev",
-  "quickstart_note": "需 Node.js 24；未接服务前可建 Space 和配置 Dot，聊天需配置 Intelligence 项目和模型。勿运行 copilotkit onboard。",
+  "audience": "想自建常驻 AI 同事工作区的开发者与团队，需能自行部署并配置模型、Intelligence 及渠道服务。",
+  "quickstart_cmd": "npm run dev",
+  "quickstart_note": "需 Node.js 24，先 git clone、npm ci、复制 .env.example 为 .env；对话前还需配置 Intelligence 项目和模型。",
   "risks": [
-    "托管模式会把对话消息、工具调用和运行事件发送到 CopilotKit 云端",
-    "公共网页研究默认把查询和所选 URL 发给 Parallel，需设 WEB_SEARCH_PROVIDER=disabled 关闭",
-    "启用 Connected apps 后，工具参数与结果会经 Composio 和应用提供商处理，且会操作真实账号",
-    "项目会收集使用元数据和安装 ID，需用 COPILOTKIT_TELEMETRY_DISABLED 或 DO_NOT_TRACK 退出"
+    "Composio 连接的真实邮箱、日历等账号会被 Dot 操作，README 建议先用只读请求和测试账号",
+    "浏览器自动化可使 Dot 操作第三方网页服务，可能违反其服务条款",
+    "公开网络搜索默认把查询和选定 URL 发送给 Parallel，需设 WEB_SEARCH_PROVIDER=disabled 关闭",
+    "对话与工具调用默认发送到 CopilotKit 云端 Intelligence，除非使用本地评估部署"
   ],
-  "readme_sha": "aa8a3048ff08ff98d7a2498804def91816be7908",
-  "generated_at": "2026-11-02",
+  "readme_sha": "d371e8ee8cb3cf90f91897e05c5d3c9546f106ff",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

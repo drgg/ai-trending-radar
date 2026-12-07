@@ -1,0 +1,7 @@
+{
+ "tagline": "基于 Apple HIG 的跨平台 UI/UX 审查技能，适配 Claude Code、Cursor 等编程智能体",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

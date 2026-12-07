@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "其他",
+  "tagline": "远程 MCP 服务器精选清单，多为可直接连接的托管 URL 端点",
+  "positioning": "收录由第三方托管的远程 Model Context Protocol 服务器，与本地运行的 stdio 服务器相对；条目按行业分类，重点标注是否需要 OAuth、API Key 或匿名连接。",
+  "features": [
+    "按 40 余个行业与用途分类索引远程 MCP 服务器",
+    "每条标注认证方式：匿名、API Key 或 OAuth",
+    "端点在收录前需通过 MCP initialize 握手",
+    "附 Claude Code、mcp.json、Claude.ai 等连接示例",
+    "带 Glama connector 标记的条目有工具定义质量与健康评分"
+  ],
+  "highlights": [
+    "区分本地服务器与远程服务器：远程用 URL 分发、Streamable HTTP 传输、由提供方运维更新",
+    "依赖清单内的端点与价格均由第三方提供，项目本身只做索引"
+  ],
+  "audience": "使用 Claude Code、Cursor、VS Code 等 MCP 客户端的开发者，以及寻找现成远程工具接入的 AI Agent 用户",
+  "quickstart_cmd": "claude mcp add --transport http linear https://mcp.linear.app/mcp",
+  "quickstart_note": "以 Linear 为例，替换为清单中的目标服务器 URL；OAuth 类型首次连接会打开浏览器授权",
+  "risks": [
+    "清单条目由第三方运营，用户数据会发送给对应服务方，需自行评估其隐私与合规性",
+    "部分条目为按次付费（x402/USDC）接口，使用前应确认计费方式"
+  ],
+  "readme_sha": "a81240ddfd2f07ba60f35b9c233b24cb0a675ca4",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

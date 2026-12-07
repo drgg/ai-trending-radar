@@ -1,92 +1,115 @@
-# GitHub AI 热门项目周报 · 第 11 期 · 2026-11-30：新上榜 10 · 移出 6
+# GitHub AI 热门项目周报 · 第 12 期 · 2026-12-07：新上榜 10 · 移出 2
 
-- 收录：2026-09-01 至 2026-11-30 创建、Stars > 5,000 的 AI 项目，共 63 个
+- 收录：2026-09-08 至 2026-12-07 创建、Stars > 5,000 的 AI 项目，共 71 个
 
 ## 近期趋势
 
-本期最明确的新升温是编码 Agent 的远程统一编排：orca 由 +7614 升至 +12740（加速），t3code 由 +10794 升至 +12073，两个项目同时抬升，延续上期判断并有新证据。软件复刻路径也在加速，rust-anything 虽由 +8189 回落至 +3540，但 fast-anything 入榜并新星出现，改写为 Rust 并验证一致的方向仍有两个项目支撑。Agent 的终端化操作在扩张：CLI-Anything 由 +4322 升至 +5460，magpie、xerj 维持数千增量，佐证面从单一项目扩大到网关与检索。安全测试继续但已分化：Claude-BugHunter 由 +11611 微降至 +10719，ARTEX 由 +12494 降至 +9515，热度较上期回落。延续项还有企业本体 auto-ontology（+1359→+3467 加速）；降温一侧，薅额度工具 dsh-our-free-model 由 +8562 降至 +7252，逆向工程 rea 由 +12427 降至 +9671，延续回落。
+本期最明确的新升温是 Agent 技能的「工程化打包」：skills 由 +5276 稳至 +5925，ECC 由 +4258 升至 +4977，agent_skills 由 +1466 加速至 +5051，三个项目同时抬升，说明把工程实践封装成技能包已成方向。设计类技能内部出现分化：awesome-design-md 由 +1251 加速至 +6504、unslop 由 +3285 升至 +3420，而 hallmark 由 +3549 升至 +4896、diagram-design 由 +5281 降至 +4439，反 AI 味方向只有回落证据。远程统一编排延续升温：orca 加速至 +15766，t3code 由 +11971 降至 +7577，后者连续两期回落。安全测试延续分化：Claude-BugHunter 由 +10681 降至 +7041，ARTEX 由 +9475 降至 +7618。逆向工程有降温迹象：rea 由 +9640 降至 +8480。
 
-- orca +12740、t3code +12073 同步抬升，编码 Agent 远程统一编排加速。
-- fast-anything 新入榜、rust-anything 仍 +3540，Agent 改写 Rust 并验证一致延续。
-- CLI-Anything 升至 +5460，magpie、xerj 均在数千增量，Agent 软件操作面扩大。
-- auto-ontology 由 +1359 升至 +3467 加速，企业本体层延续升温。
-- ARTEX、Claude-BugHunter 增量同步回落；dsh-our-free-model 与 rea 延续降温。
+- Agent 技能工程化打包升温：skills +5925、ECC +4977、agent_skills 加速至 +5051，三点佐证。
+- awesome-design-md 由 +1251 加速至 +6504，但反 AI 味一侧 hallmark、diagram-design 只有回落证据。
+- 远程统一编排延续：orca 加速至 +15766，t3code 连续回落至 +7577。
+- 安全测试延续分化：Claude-BugHunter +7041、ARTEX +7618，均低于上期。
+- 逆向工程 rea 由 +9640 降至 +8480，延续降温。
 
 ## 本期变化
-较第 10 期（2026-11-23，7 天）：
-- 新上榜：XinaTian/MROffice、mromidev/claude-animated-shorts、Jakeschincariol/founder-skill、shinyobjectz/raea、simplexai-labs/linger、jiwoochris/artex-global、n8n-io/nod、expo/exact、modelflare-ai/AnyModelBot、EL4CTEO/fast-anything
-- 移出：jub0t/Concat（创建于 2026-08-25，已超出 90 天收录窗口）；Ryze-AI-Adgent/open-seo-mcp-skills（创建于 2026-08-29，已超出 90 天收录窗口）；XiaoDuoYa/codex-with-chatgpt（创建于 2026-08-28，已超出 90 天收录窗口）；Human-Agent-Society/reef（创建于 2026-08-31，已超出 90 天收录窗口）；AhmadHassan-BTed/Jantt（创建于 2026-08-28，已超出 90 天收录窗口）；monid-ai/monid（创建于 2026-08-26，已超出 90 天收录窗口）
-- 涨星：BaaRai/ARTEX +9,507、Ebony-Vinyl/dsh-our-free-model +6,628、ccch1mneyyy/dsh-Go +4,426、ersinkoc/phonebox +3,950、erkamyaman/rust-anything +3,532
+较第 11 期（2026-11-30，7 天）：
+- 新上榜：Niko1221/Strata、tangency-labs/solidcraft、wrong-nebula/forma、Folkbench/folkbench、alesha-pro/llm.asm、shader-effects-inc/shaders、nexu-io/opengame、aicodeking/leanrea、EL4CTEO/blender-skills、punkpeye/awesome-remote-mcp-servers
+- 移出：kajisho5/ffmpeg-skill（创建于 2026-09-03，已超出 90 天收录窗口）；Albert-Weasker/niubigeo（创建于 2026-09-03，已超出 90 天收录窗口）
+- 涨星：BaaRai/ARTEX +7,505、janestreet/agent_skills +5,026、ccch1mneyyy/dsh-Go +5,014、Ebony-Vinyl/dsh-our-free-model +4,420、ersinkoc/phonebox +4,171
 
-## 升星榜（近 7 天 11-23 至 11-29，对比前 7 天 11-16 至 11-22）
+## 升星榜（近 7 天 11-30 至 12-06，对比前 7 天 11-23 至 11-29）
 
-测了 887 个近一年创建的 AI 项目：近 7 天涨星 ≥1,000 的 105 个，≥2,000 的 50 个，≥5,000 的 9 个；10 个在加速，64 个创建已超过 90 天，29 个已在主榜。
+测了 909 个近一年创建的 AI 项目：近 7 天涨星 ≥1,000 的 101 个，≥2,000 的 47 个，≥5,000 的 13 个；11 个在加速，59 个创建已超过 90 天，27 个已在主榜。
 
 ### 暴涨（近 7 天 ≥5,000）
-- [stablyai/orca](https://github.com/stablyai/orca) **+12,740**（前 7 天 +7,614，现 146,183★）：在桌面、手机和远程运行环境中编排 Codex、Claude Code 等编码代理。
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) **+12,073**（前 7 天 +10,794，现 84,414★）：在任意电脑或手机上统一控制 Claude Code、Codex 等编码 Agent，支持远程与 Git。
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) **+10,719**（前 7 天 +11,611，现 29,177★）：Claude Code 漏洞挖掘技能包，含 82 项技能与红队攻击矩阵
-- [morluto/rea](https://github.com/morluto/rea) **+9,671**（前 7 天 +12,427，现 483,942★）：面向 AI Agent 的逆向工程 MCP，覆盖二进制、应用与运行时行为
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) **+9,515**（前 7 天 +12,494，现 26,192★）　主榜：自托管、由 LLM 驱动、带证据留痕的自主渗透测试平台
-- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) **+7,252**（前 7 天 +8,562，现 91,062★）　主榜：dsh 插件：免登录、免 Key 接入免费模型并本地转发
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) **+5,460**（前 7 天 +4,322，现 68,473★）：为各类软件生成 CLI，让 AI 代理直接操控现有软件。
-- [mattpocock/skills](https://github.com/mattpocock/skills) **+5,294**（前 7 天 +5,583，现 335,906★）：Matt Pocock 的轻量可组合代理技能，帮助编码代理做真实工程而非氛围编程。
-- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) **+5,291**（前 7 天 +3,118，现 75,784★）：为编码 Agent 生成自包含 HTML+SVG 图表的技能，支持 45 种图型
+- [stablyai/orca](https://github.com/stablyai/orca) **+15,766**（前 7 天 +12,672，现 161,718★）：在桌面、手机和远程运行环境中编排 Codex、Claude Code 等编码代理。
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) **+11,769**（前 7 天 +0，现 11,870★）　主榜：纯 Rust 无头 3D 实体建模引擎，为 AI Agent 提供 CLI、WASM 和 MCP 服务
+- [morluto/rea](https://github.com/morluto/rea) **+8,480**（前 7 天 +9,640，现 491,873★）：面向 AI Agent 的逆向工程 MCP，覆盖二进制、应用与运行时行为
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) **+7,618**（前 7 天 +9,475，现 33,697★）　主榜：自托管、由 LLM 驱动、带证据留痕的自主渗透测试平台
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) **+7,577**（前 7 天 +11,971，现 91,649★）：在任意电脑或手机上统一控制 Claude Code、Codex 等编码 Agent，支持远程与 Git。
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) **+7,041**（前 7 天 +10,681，现 36,074★）：Claude Code 漏洞挖掘技能包，含 82 项技能与红队攻击矩阵
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) **+6,504**（前 7 天 +1,251，现 136,249★）　加速：知名品牌 DESIGN.md 合集，让编码代理生成风格一致的 UI。
+- [mattpocock/skills](https://github.com/mattpocock/skills) **+5,925**（前 7 天 +5,276，现 341,567★）：Matt Pocock 的轻量可组合代理技能，帮助编码代理做真实工程而非氛围编程。
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) **+5,779**（前 7 天 +2,147，现 55,122★）　加速　主榜：面向消费级硬件的本地大模型推理引擎，支持 Windows、Linux 与 Mac。
+- [RinDig/icm-architect](https://github.com/RinDig/icm-architect) **+5,294**（前 7 天 +30，现 7,762★）　加速：Agent 技能：把流程或想法设计成以文件夹结构承载的 ICM 智能体工作区
+- [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) **+5,150**（前 7 天 +7,090，现 95,480★）　主榜：dsh 的模型 provider 插件，装后免登录免 API Key 使用免费模型车道
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) **+5,140**（前 7 天 +4,436，现 39,877★）　主榜：DeepSeek Harness 的安卓手机客户端，可本机运行也能连电脑
+- [janestreet/agent_skills](https://github.com/janestreet/agent_skills) **+5,051**（前 7 天 +1,466，现 17,406★）　加速　主榜：Jane Street 的 AI Agent 技能集合，目前提供苏格拉底式导师技能
 
 ### 猛涨（近 7 天 2,000–4,999）
-- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) **+4,847**（前 7 天 +5,263，现 77,792★）：AI 代理技能：跨 Reddit、X、YouTube 等研究话题并生成有据总结。
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) **+4,817**（前 7 天 +5,595，现 201,762★）：让 AI 编码代理像最懒的资深开发者那样，写刚好够用的代码。
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) **+4,500**（前 7 天 +3,696，现 92,965★）：把 HTML/CSS 与可寻址动画确定性渲染成 MP4，面向编码代理的视频框架。
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) **+4,465**（前 7 天 +6,317，现 34,864★）　主榜：DeepSeek Harness 的 Android 客户端，手机本机运行或远程遥控电脑上的 DSH
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) **+4,279**（前 7 天 +5,464，现 313,218★）：为 Claude Code 等代理提供规划、测试、记忆与安全优化的工程化技能系统。
-- [XinaTian/MROffice](https://github.com/XinaTian/MROffice) **+4,067**（前 7 天 +1,863，现 5,950★）　加速　主榜：开源 AI 办公套件编辑器，浏览器内处理文档、表格、演示和 PDF
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) **+3,973**（前 7 天 +5,309，现 120,581★）：本地开源 ElevenLabs 替代，支持克隆、配音、转录与有声书
-- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) **+3,946**（前 7 天 +3,728，现 9,146★）　主榜：把旧安卓手机变成电脑桌面控制面板和触控面板。
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) **+3,852**（前 7 天 +0，现 3,897★）：开源超级游戏 Agent，让编程 Agent 端到端生成并发布 3D 与小程序游戏
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) **+3,849**（前 7 天 +0，现 3,875★）：纯 x86-64 汇编实现的 Qwen3 推理、裸机 OS 与 Mini-GPT 训练器
-- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) **+3,582**（前 7 天 +3,906，现 60,380★）：聚合 34 家免费 LLM 提供商，用单一 OpenAI 兼容端点做智能路由与故障转移。
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) **+4,977**（前 7 天 +4,258，现 317,904★）：为 Claude Code 等代理提供规划、测试、记忆与安全优化的工程化技能系统。
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) **+4,896**（前 7 天 +3,549，现 67,995★）：让 Claude Code、Cursor 等编码代理生成不像 AI 模板的网页设计技能。
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) **+4,645**（前 7 天 +4,799，现 206,217★）：让 AI 编码代理像最懒的资深开发者那样，写刚好够用的代码。
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) **+4,439**（前 7 天 +5,281，现 80,090★）：为编码 Agent 生成自包含 HTML+SVG 图表的技能，支持 45 种图型
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) **+4,200**（前 7 天 +3,937，现 13,318★）　主榜：把旧安卓手机变成电脑桌面控制面板和触控面板。
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) **+4,065**（前 7 天 +1，现 4,173★）　加速：极简 Agent Harness，只给模型一个 bash 工具和自编辑上下文，交由模型决策
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) **+4,031**（前 7 天 +4,480，现 96,850★）：把 HTML/CSS 与可寻址动画确定性渲染成 MP4，面向编码代理的视频框架。
 
-其余 85 个：Nutlope/hallmark +3,564、erkamyaman/rust-anything +3,540、NVIDIA/auto-ontology +3,467、xerj-org/xerj +3,463、yetone/magpie +3,326、heydamir/unslop +3,298、nextlevelbuilder/ui-ux-pro-max-skill +3,213、cloudflare/security-audit-skill +3,100、Graphify-Labs/graphify +3,087、Leonxlnx/taste-skill +3,063、lemomo-ai/lemo-opuscar +2,959、kajisho5/ffmpeg-skill +2,905、nightly-labs/openbot +2,856、tt-a1i/archify +2,761、blader/humanizer +2,718、opensetlabs/openset-llm +2,692、EL4CTEO/fast-anything +2,643、GoogleChrome/modern-web-guidance +2,572、mdiri-ai/SoduWork +2,565、amosblomqvist/learnharness +2,534、google-labs-code/stitch-skills +2,499、JuneYaooo/rea-video +2,440、paperclipai/paperclip +2,288、Tracer-Cloud/opensre +2,278、multica-ai/andrej-karpathy-skills +2,262、n8n-io/nod +2,232、nexu-io/openmotion +2,208、INK-Q/agy-fast +2,183、Jakeschincariol/instagram-agent-skill +2,096、Panniantong/Agent-Reach +2,025、gamedev-skills/awesome-gamedev-agent-skills +1,961、pierridotite/mobile-agent-testers +1,960、hugohe3/ppt-master +1,933、OpenMontageInc/OpenMontage +1,915、alibaba/open-code-review +1,889、anhao/ai-pose-gallery-zh +1,864、Alishahryar1/free-claude-code +1,860、google/elephant-goldfish-model +1,852、AgriciDaniel/claude-seo +1,707、ZhuLinsen/daily_stock_analysis +1,695、addyosmani/agent-skills +1,692、obsidianmd/obsidian-skills +1,684、JuliusBrussee/caveman +1,682、Lee-xeo/Claude-Cage +1,672、kaomei/stickman-video-director +1,657、cheaper-inference/OmniRoute +1,655、xikhar/papercraft +1,605、GoogleChrome/modern-web-guidance-src +1,541、clipy-recorder/clipy +1,527、open-jarvis/OpenJarvis +1,502、Vincentwei1021/video-shotcraft +1,500、simplexai-labs/linger +1,484、vercel-labs/ui +1,481、janestreet/agent_skills +1,475、dataelement/dsh-desktop +1,459、coreyhaines31/marketingskills +1,408、Folkbench/folkbench +1,391、wquguru/cicada +1,388、career-ops-hq/career-ops +1,384、rohitg00/ai-engineering-from-scratch +1,382、nexu-io/open-design +1,316、Egonex-AI/Understand-Anything +1,286、ScrapeCreators/social-media-research-skills +1,281、vercel-labs/agent-desktop +1,268、Red2076-arch/waifu2x-image-upscaler-windows +1,267、backnotprop/plannotator +1,258、patch-gg/pixelfx +1,257、VoltAgent/awesome-design-md +1,257、vercel-labs/agent-browser +1,249、herdrdev/herdr +1,238、beenuar/AiSOC +1,229、h4ckf0r0day/obscura +1,207、superdesigndev/treg +1,192、ayghri/i-have-adhd +1,134、Jakeschincariol/youtube-agent-skill +1,133、ifixai-ai/iFixAi +1,127、multica-ai/multica +1,090、wheresryan22/anatomy +1,067、guillaumemeyer/watermarks-remover +1,062、Likely7/Veyra-NRVideo +1,051、AgnesAI-Labs/agnes-harness +1,050、shinyobjectz/raea +1,027、mromidev/claude-animated-shorts +1,021、beautifulrem/tower +1,007、haydenschmitty/floorplan +1,002
+其余 81 个：mvanhorn/last30days-skill +3,969、lemomo-ai/lemo-opuscar +3,587、Alishahryar1/free-claude-code +3,576、xerj-org/xerj +3,451、heydamir/unslop +3,420、Leonxlnx/taste-skill +3,404、tt-a1i/archify +3,290、HKUDS/CLI-Anything +3,241、yetone/magpie +3,101、erkamyaman/rust-anything +3,080、Graphify-Labs/graphify +2,942、dickwu/apple-design-skill +2,829、tashfeenahmed/freellmapi +2,817、blader/humanizer +2,762、cloudflare/security-audit-skill +2,718、openai/mcpfs +2,709、alesha-pro/llm.asm +2,637、erkamyaman/unslop-anything +2,567、google-labs-code/stitch-skills +2,558、amosblomqvist/learnharness +2,204、nightly-labs/openbot +2,199、nexu-io/opengame +2,082、JuneYaooo/rea-video +2,073、ibelick/skills +2,069、kajisho5/ffmpeg-skill +2,060、ayghri/i-have-adhd +2,050、Jakeschincariol/instagram-agent-skill +2,000、multica-ai/andrej-karpathy-skills +1,959、Folkbench/folkbench +1,939、EL4CTEO/fast-anything +1,889、paperclipai/paperclip +1,888、Vincentwei1021/video-shotcraft +1,861、Panniantong/Agent-Reach +1,818、obsidianmd/obsidian-skills +1,811、addyosmani/agent-skills +1,802、GoogleChrome/modern-web-guidance +1,766、WhiteTowerAI/ohmygame +1,766、EL4CTEO/blender-skills +1,744、xikhar/papercraft +1,710、ZiChuanLan/freebie-radar +1,703、OpenMontageInc/OpenMontage +1,701、NVIDIA/auto-ontology +1,680、JuliusBrussee/caveman +1,677、INK-Q/agy-fast +1,673、n8n-io/nod +1,668、hugohe3/ppt-master +1,666、AgriciDaniel/claude-seo +1,645、citrolabs/ego-lite +1,635、patch-gg/pixelfx +1,610、okimesem1983/blender-ai-mcp-addon +1,580、cheaper-inference/OmniRoute +1,567、google/elephant-goldfish-model +1,561、Tracer-Cloud/opensre +1,494、career-ops-hq/career-ops +1,449、coreyhaines31/marketingskills +1,408、nexu-io/openmotion +1,360、gamedev-skills/awesome-gamedev-agent-skills +1,350、paipiange/uncensored-nsfw-ai-zh +1,310、mdiri-ai/SoduWork +1,305、alibaba/open-code-review +1,256、vercel-labs/skills +1,241、seeARMS/keystone +1,227、HKUDS/Game-Anything +1,222、ethanplusai/sellbird +1,217、Lee-xeo/Claude-Cage +1,188、nexu-io/open-design +1,179、ZhuLinsen/daily_stock_analysis +1,164、qybaihe/bla +1,132、xikhar/pixelcore +1,123、NebuSec/ArtexPot +1,113、vercel-labs/agent-browser +1,111、kaomei/stickman-video-director +1,111、open-jarvis/OpenJarvis +1,096、beenuar/AiSOC +1,087、tangency-labs/solidcraft +1,055、herdrdev/herdr +1,050、backnotprop/plannotator +1,047、Jakeschincariol/day-trader-skill +1,040、Aaryan1524/Visualize +1,040、pierridotite/mobile-agent-testers +1,026、Ryze-AI-Adgent/open-seo-mcp-claude-skills +1,023
 
-## 新星（创建于 11-23 至 11-29，≥500★）
+## 新星（创建于 11-30 至 12-06，≥500★）
 
 **≥2,000★**
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) ★ 3,897：开源超级游戏 Agent，让编程 Agent 端到端生成并发布 3D 与小程序游戏
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) ★ 3,875：纯 x86-64 汇编实现的 Qwen3 推理、裸机 OS 与 Mini-GPT 训练器
+- [openai/mcpfs](https://github.com/openai/mcpfs) ★ 2,749：把 MCP 服务器挂载为只读文件系统，供开发者用 Unix 工具读取资源与执行工具
+- [ibelick/skills](https://github.com/ibelick/skills) ★ 2,113：给 Coding Agent 用的 UI 技能包，用一条命令安装并生成界面与设计产物
 
 **1,000–1,999★**
-- [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) ★ 1,282：基于 ncnn 与 Vulkan 加速的 Windows AI 图像放大与降噪工具
+- [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) ★ 1,581：Blender 内置 AI 助手与 MCP 服务器，用自然语言操作场景并运行多智能体工作流
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) ★ 1,364：借助 AI 编程助手把知识学习目标变成可交互的浏览器游戏
+- [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) ★ 1,318：面向成年创作者的无审查 AI 图像与视频工具导航站，含模型部署教程
+- [seeARMS/keystone](https://github.com/seeARMS/keystone) ★ 1,233：自托管的 UniFi Protect 虚拟 AI Key，用本地模型实现事件描述与识别
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) ★ 1,166：面向智能体的像素画创作技能，用内置引擎生成游戏、动画与循环画面
+- [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) ★ 1,133：针对 AI 渗透智能体设计的蜜罐，让攻击者在本机容器中触发代码执行
 
 **500–999★**
-- [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) ★ 668：生成工程图纸风格交互式 3D 原理页面的 Agent 技能包
-- [agentnativeinc/v2](https://github.com/agentnativeinc/v2) ★ 537：为编程 Agent 制作视频项目提供版本管理与逐版对比的 Go 工具
+- [finiteloop/truss](https://github.com/finiteloop/truss) ★ 863：专为 AI 智能体编写软件而设计的编程语言，强调形式化验证与正确性
+- [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) ★ 758：Windows 上的语音听写与桌面控制 AI 智能体，可在 Telegram 中代你操作
+- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) ★ 624：《从零开始设计智能体》中文教程，讲解 Agent Loop、工具、上下文与记忆
+- [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) ★ 520：从零手写 GPT 的中文教程，覆盖分词、注意力、训练与微调并附中文注释
 
-## 新锐（创建于 10-31 至 11-22，≥1,000★）
+## 新锐（创建于 11-07 至 11-29，≥1,000★）
 
-- [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) ★ 3,918：本地运行、隐私优先的 AI 会议记录与摘要工具，Granola 的开源替代
-- [wquguru/cicada](https://github.com/wquguru/cicada) ★ 3,869：跨平台实时字幕、同声传译与 AI 会议纪要工具
-- [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) ★ 3,289：聚合多源福利信息并用 AI 二次审核过滤的工具，通过 Telegram 推送
-- [sarpstar/cinecode](https://github.com/sarpstar/cinecode) ★ 3,264：AI 编码 Agent 写脚本并用代码构建每一帧，输出成片 MP4
-- [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) ★ 3,140：离线生存知识库，整合手册、视频、百科、地图与本地问答，供断网时查用
-- [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) ★ 3,110：本地开源剪辑工具，把长视频自动切成带字幕的竖屏片段，配本地 LLM 选题
-- [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) ★ 3,003：Agent 技能：一句话描述技术栈，生成带官方 logo 的架构图
-- [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) ★ 2,986：指导 Agent 逐步提升本地 LLM 推理速度的调优技能
-- [DIYgod/pinky](https://github.com/DIYgod/pinky) ★ 2,900：让 AI Agent 通过 MCP 操作真实手机，并由你在环内审批
-- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) ★ 2,889：在 GitHub 免费 runner 上并行跑多个 Claude Code Agent，探索式测试移动 App 并报 Bug
-- [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) ★ 2,826：给 Google Antigravity 用的本地 MCP 加速插件，批量合并检索与编辑以省 token 和延迟
-- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★ 2,704：仅用普通 CPU 和 8GB 内存运行本地 LLM 的 OpenAI 兼容推理服务
-- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) ★ 2,409：面向 LLM 的 Python 建模库，用简短代码在 Blender 中构建 3D 对象
-- [JosssphZhou/poki](https://github.com/JosssphZhou/poki) ★ 2,339：让 AI Agent 本地通过 MCP 操作真实 iPhone，免越狱免额外硬件
-- [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) ★ 2,122：自托管的团队聊天平台，让人和 AI Agent 在频道与私信中协同工作
-- [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) ★ 2,062：自托管长视频与直播 AI 自动切片工具，需自备 AI 密钥
+- [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) ★ 4,986：聚合多源福利信息并用 AI 二次审核过滤的工具，通过 Telegram 推送
+- [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) ★ 4,487：给 Google Antigravity 用的本地 MCP 加速插件，批量合并检索与编辑以省 token 和延迟
+- [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) ★ 4,308：本地运行、隐私优先的 AI 会议记录与摘要工具，Granola 的开源替代
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) ★ 4,173：极简 Agent Harness，只给模型一个 bash 工具和自编辑上下文，交由模型决策
+- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) ★ 3,906：在 GitHub 免费 runner 上并行跑多个 Claude Code Agent，探索式测试移动 App 并报 Bug
+- [xikhar/papercraft](https://github.com/xikhar/papercraft) ★ 3,609：用立体纸艺风格制作游戏、交互场景与网页动画的 Agent 技能
+- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★ 3,554：仅用普通 CPU 和 8GB 内存运行本地 LLM 的 OpenAI 兼容推理服务
+- [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) ★ 3,373：本地开源剪辑工具，把长视频自动切成带字幕的竖屏片段，配本地 LLM 选题
+- [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) ★ 3,269：指导 Agent 逐步提升本地 LLM 推理速度的调优技能
+- [Immortal-Protocols/lastbook](https://github.com/Immortal-Protocols/lastbook) ★ 3,249：离线生存知识库，整合手册、视频、百科、地图与本地问答，供断网时查用
+- [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) ★ 3,230：检测并修复移动端与网页应用中 AI 生成感的 UI/UX 的智能体技能
+- [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) ★ 2,249：自托管长视频与直播 AI 自动切片工具，需自备 AI 密钥
+- [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) ★ 2,234：自托管的团队聊天平台，让人和 AI Agent 在频道与私信中协同工作
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) ★ 2,070：AI 原生录屏工具，录制讲解并同时输出给人看和给 Agent 读的内容
 
-1,000–1,999★ 的 20 个：xikhar/papercraft ★1,928、voyager-so/vork ★1,798、VaneAi888/vane-gpt-image-skills ★1,578、clipy-recorder/clipy ★1,547、artemnovitckii/claude-animation-skills ★1,523、kubai087/kubai-icons ★1,508、JDhruv14/line-art-animation ★1,447、Minglink/dsh-jailbreak-workflow ★1,314、huggingface/pybot ★1,267、danielwh2/sprite-stacking ★1,266、alexeyw/lot-map ★1,216、Dodaios/ste80-humanizer ★1,184、Moh4696/cinematic-skill ★1,180、hyperionaidev/smolmaxxing ★1,171、sous-labs/songe ★1,140、zhanghao123vip/ai-manju-skills ★1,079、sybil-solutions/skill-distill ★1,075、ZSeven-W/dsh-game-studio ★1,038、mankidev/antialgorithm ★1,031、Forward-Future/scarlet ★1,016
+1,000–1,999★ 的 15 个：danielwh2/sprite-stacking ★1,685、JDhruv14/line-art-animation ★1,554、Moh4696/cinematic-skill ★1,487、ThreatDefence/agentic-attack-detections ★1,362、Dodaios/ste80-humanizer ★1,347、Forward-Future/scarlet ★1,346、sybil-solutions/skill-distill ★1,324、huggingface/pybot ★1,312、mankidev/antialgorithm ★1,287、sous-labs/songe ★1,283、alexeyw/lot-map ★1,268、Aaryan1524/Visualize ★1,229、failsafe-security/artex ★1,161、openartifactsai/open-artifacts ★1,084、erkamyaman/safe-anything ★1,050
 
 ## 名录
 
 ### 编程 Agent 与运行框架
 
-#### [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) ⭐ 24,852
+#### [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ⭐ 25,644
+
+> 给 AI 编程助手用的软件设计与评审插件
+
+- **定位**：Elephant 保留项目上下文并起草设计规格，Goldfish 评审者在没有前期对话的全新上下文中审阅草稿，暴露未言明的假设；架构取舍与规格批准由人完成。
+- **能做什么**：
+  - /egm-brainstorm 讨论需求与取舍，产出 concepts_brief.md
+  - /egm-draft 逐节生成 design_draft.md，每节等你反馈
+  - /egm-review 分阶段评审并写入报告文件，每阶段暂停
+  - /egm-drift-report 对比文档与源码，输出带日期的差异报告
+  - 内置流程面向软件规格，其他文档可用 /egm-review-loop 自选评审者与标准
+- **亮点**：
+  - 评审依赖全新子代理上下文，代理无法创建时直接停止
+  - README 声明评审不替代测试与人工判断
+  - Apache-2.0 许可，声明非 Google 官方支持产品
+- **适合**：使用 Claude Code、Codex、Antigravity 等编程代理、希望先写规格再实现的开发者
+- **上手**：`claude plugin marketplace add google/elephant-goldfish-model` 还需执行 claude plugin install egm@egm，安装后新开会话；命令需加 /egm: 前缀，评审需可创建子代理
+
+#### [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) ⭐ 25,250
 
 > 监听 GitHub 的主动式编码 Agent 研究原型，以 DeepSeek Harness 插件包形式运行
 
@@ -104,8 +127,9 @@
 - **适合**：研究自主 Agent 架构的开发者，以及愿意用研究代码自建仓库级编码 Agent 的团队
 - ⚠️ 项目方声明这是研究原型，可能存在缺陷，需自行审查和调整后再使用
 - ⚠️ 该原型与同团队论文描述的实现并不一致，论文中部分设计尚未实现
+- ⚠️ 快照当日已 34 天未更新（最后推送 2026-11-03）
 
-#### [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) ⭐ 11,762
+#### [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) ⭐ 14,797
 
 > 录制原应用行为，让编程 Agent 分块改写为 Rust 并逐块验证一致
 
@@ -124,7 +148,7 @@
 - **上手**：`cargo install rust-anything` 随后运行 rust-anything setup 注册到 Claude Code、Codex 等 Agent；也可用 npm 或预编译二进制安装。
 - ⚠️ record 与 app record 会用大量生成输入反复执行原代码，涉及写文件、数据库和网络的代码会重复执行，README 要求先在项目副本、测试库上运行并移除生产凭据。
 
-#### [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) ⭐ 9,955
+#### [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) ⭐ 10,089
 
 > 让 Claude 等编程 Agent 为任意 PC 游戏做 Mod 的技能包与工具集
 
@@ -144,26 +168,26 @@
 - ⚠️ 对游戏程序做注入与逆向改动，可能违反部分游戏的用户协议或服务条款
 - ⚠️ 生成的素材来自 fal 等外部付费服务，需自行确认版权与商用授权
 
-#### [zai-org/ZCode](https://github.com/zai-org/ZCode) ⭐ 8,989
+#### [zai-org/ZCode](https://github.com/zai-org/ZCode) ⭐ 9,092
 
-> Z.ai 推出的 AI 编程工作台，含桌面端、Web 端和终端 Agent。
+> Z.ai 的 AI 编程工作台，含桌面端、Web 界面和终端 Agent。
 
-- **定位**：ZCode 是 AI 编程工作台，提供桌面应用、浏览器界面和终端 Agent；本仓库包含客户端、后端服务、共享 UI，以及 Agent CLI 与运行时源码。
+- **定位**：同一套 Agent 运行时提供三种入口：Electron 桌面应用、浏览器 Web 界面和终端 TUI；仓库包含客户端、后端服务、共享 UI 以及 Agent CLI 与运行时源码。
 - **能做什么**：
-  - 桌面版基于 Electron，另有 Web 客户端
-  - 命令行版 zcode 统一启动 TUI、Web 与 Agent
-  - 支持 SSH/WSL 远程项目，资源经 SFTP 上传
-  - 提供 UI Plugin 机制与 Excalidraw 示例
-  - workspace 拆分桌面、Web、服务端与共享 UI
+  - 桌面 Electron 应用，默认使用生产服务配置
+  - Web 开发模式同时启动前端 5173 与后端 3030
+  - 命令行版 zcode 默认进 TUI，加 --web 启动网页界面
+  - 支持 SSH/WSL 远程工作区，资源经 SFTP 上传
+  - UI Plugin 机制，官方给出 Excalidraw 画布协作示例
 - **亮点**：
-  - 命令行版默认监听 127.0.0.1，可选 --web 启动浏览器界面
-  - 监听非本机地址时默认生成访问令牌，可用 --no-token 关闭
-  - Agent CLI 与运行时源码随仓库一并克隆，无需单独初始化
-- **适合**：想本地开发和二次构建 AI 编程 Agent 客户端的开发者，需熟悉 Node.js、pnpm 与 Electron。
-- **上手**：`pnpm bootstrap` 需先准备 Git、Node.js 24.14.0 和 pnpm 10.33.2，命令在仓库根目录执行。
-- ⚠️ 命令行 Web 模式可用 --no-token 关闭认证，README 说明监听非本机地址时才默认生成令牌，局域网暴露前需自行确认访问控制。
+  - 命令行版 zcode 在本机运行，无需 Electron
+  - Web 模式默认监听 127.0.0.1，监听非本机地址时默认生成访问令牌
+  - CLI 与运行时源码以普通目录随仓库克隆，无需 submodule
+- **适合**：想在桌面、浏览器或终端里用 AI 写代码的开发者，以及需要改源码或开发插件的贡献者。
+- **上手**：`pnpm bootstrap` 需先准备 Git、Node.js 24.14.0 和 pnpm 10.33.2，命令在仓库根目录执行；之后可用 pnpm dev:desktop。
+- ⚠️ Web 模式可通过 --no-token 或 --host 0.0.0.0 关闭或削弱访问令牌认证，暴露到局域网前需自行确认。
 
-#### [expo/exact](https://github.com/expo/exact) ⭐ 5,364
+#### [expo/exact](https://github.com/expo/exact) ⭐ 5,999
 
 > 面向编码 Agent 的全平台原生应用框架，用 Rust 实现
 
@@ -185,72 +209,75 @@
 
 ### Agent 平台与基础设施
 
-#### [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) ⭐ 91,059
+#### [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) ⭐ 95,479
 
-> dsh 插件：免登录、免 Key 接入免费模型并本地转发
+> dsh 的模型 provider 插件，装后免登录免 API Key 使用免费模型车道
 
-- **定位**：为 dsh 宿主提供免账号的免费模型车道（OpenCode Zen、Kilo 公共网关），并把模型以 OpenAI 兼容和 Anthropic Messages 接口转发给本机工具。
+- **定位**：DeepSeek Harness 的纯挂载式插件，往模型选择器里加入免密免费车道、十个账号渠道和 77 家聚合渠道，并附带本地网关、降级链和省 Token 功能，不改内核、零依赖。
 - **能做什么**：
-  - 免登录免 Key，装插件即用免费模型车道
-  - 设置页可管理模型清单、思考强度与用量看板
-  - 本机 OpenAI 兼容与 Anthropic Messages 转发端口
-  - 支持降级链路由与工具输出压缩省 Token
-  - 应用内升级，SHA-256 校验失败自动回滚
+  - 免费车道直连 OpenCode 免密网关与 Kilo 免费池，无需账号或 Key
+  - 十个账号渠道开箱即用，聚合渠道内置 77 家提供商可填自己的 Key
+  - 按原值下发 reasoning_effort，其余模型走预算阶梯控制思考开销
+  - 本地网关提供 Chat Completions、Responses、Anthropic Messages 三种协议
+  - 多个模型可串成 combo 降级链，正文前失败静默换下一环
 - **亮点**：
-  - 清单随上游刷新，仅广播实测可路由的模型
-  - 用量数据全部留在本机，不上传
-  - 项目方数据：40 KB git diff 压缩可移除 90% 字节
-- **适合**：使用 dsh / DeepSeek Harness 的开发者，以及想把免费模型接入本机工具的 AI 用户。
-- **上手**：`dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.0` 装完重启一次；README 警告勿装 npm 上无 scope 的同名包，那是第三方打包。
-- ⚠️ README 警告勿安装 npm 上无 scope 的 dsh-our-free-model，该包由第三方打包且内容与本仓库不一致。
-- ⚠️ 免费车道经第三方公共网关直连上游，请求与数据发往何处需自行评估；Kilo 池上游声明 prompt 可能被记录用于改进服务，README 提示勿发敏感内容。
-- ⚠️ 各账号渠道与 EAC 渠道涉及登录第三方服务账号及 GitHub 授权校验，可能受对应平台服务条款约束。
+  - 本地转发默认只绑 127.0.0.1:18899，无 Key 请求一律拒绝
+  - 省 Token 会在请求发出前重写 tool_result，README 举例 40 KB 的 git diff 可去掉约九成字节
+  - 源码为明文 JavaScript，无构建步骤，需 Node ^22.19.0 或 >=24.0.0
+- **适合**：使用 DeepSeek Harness、想免 Key 试用模型或统一管理多渠道模型的开发者与团队。
+- **上手**：`dsh plugin --profile web add /绝对路径/dsh-our-free-model` 装完重启一次应用；--profile 填实际使用的 profile 名，桌面端需在插件管理器里装。
+- ⚠️ 免费车道的 prompt 会发往 OpenCode、Kilo 等第三方上游，README 明确提示勿发送密码、密钥或敏感信息。
+- ⚠️ README 声明上游服务条款由使用者遵守，违规导致的限流或封禁后果自负。
+- ⚠️ 插件会向 EAC 网关发送整形后的完整请求体（提示词、上下文、工具结果与附件），运营方可见正文。
+- ⚠️ GitHub 元数据许可证为 NOASSERTION，仓库自称 MIT 但分发包内含 GPL-3.0、AGPL-3.0-only、Apache-2.0 等第三方组件。
+- ⚠️ npm 上裸名 dsh-our-free-model 由第三方打包，README 称其文件被改动且本仓库从未有过，应改用带 scope 的包。
 - ⚠️ 许可证未声明或非标准，商用前请确认授权
 
-#### [yetone/magpie](https://github.com/yetone/magpie) ⭐ 43,484
+#### [yetone/magpie](https://github.com/yetone/magpie) ⭐ 46,440
 
-> 本地网关，让任意编程 Agent 用上任意模型与订阅
+> 把已付费的订阅与 API 汇成一处，供任意编程 Agent 调用
 
-- **定位**：magpie 在 127.0.0.1:3425 起一个本地网关，兼容 OpenAI Chat/Responses、Anthropic Messages 和 Gemini 协议并互相翻译；可在菜单栏或 CLI 中为每个 Agent 改写配置，切换模型、供应商和账号。
+- **定位**：本地网关把 Claude、ChatGPT、Copilot、GLM、Kimi 等订阅和 API Key 统一成 provider/model，在 Claude Code、Codex 等 Agent 之间按需切换，配额用尽时自动切换账号或模型。
 - **能做什么**：
-  - 为每个 Agent 一键切换任意 provider/model，原子改写原配置并保留注释格式
-  - 把已登录的 Claude、ChatGPT、Copilot、Gemini 等订阅当作供应商共享给其他 Agent
-  - 配额用尽时按 routing group 在账号、模型、供应商间自动转移
-  - 可选隐私遮蔽：请求离开本机前把密钥、密码、邮箱换成占位符，回复中还原
-  - 支持插件与网关中间件，可改写请求或过滤内容
+  - 支持预设、兼容 URL 和订阅登录，模型列表随厂商刷新
+  - Claude Code、Codex 等 Agent 一键选模型，原子改写配置保留注释格式
+  - 路由组支持 smart、order、rotate、usage、pace 五种分配模式
+  - Profile 可整体保存和切换各 Agent 配置
+  - 隐私遮罩开在 Settings→Privacy，默认关闭
 - **亮点**：
-  - 单个网关同时说 OpenAI、Anthropic、Gemini 四种协议并互转，含流式、工具调用与推理
-  - Profiles 可一次保存并切回所有 Agent 的配置组合
-  - 项目方称配额转移后 Agent 不会看到报错；只有一个账号且无分组时错误仍会传给 Agent
-- **适合**：同时使用多个编程 Agent、多个模型供应商或多个订阅账号的开发者，macOS/Windows/Linux 均可。
-- **上手**：`curl -fsSL https://usemagpie.ai/install.sh | sh` 安装后打开 magpie，在 Providers → Add provider 选预设粘贴密钥，再到 Agents 页为各 Agent 选模型。
-- ⚠️ 默认会读取 Claude Code、Codex 的登录文件与 Keychain 来发现订阅账号，需在 Settings → Privacy 关闭或运行 magpie accounts discovery off。
-- ⚠️ 把订阅账号的额度共享给其他 Agent 使用，可能违反相应服务的条款。
-- ⚠️ 隐私遮蔽默认关闭，开启后仍可能漏检或误判，且模型看不到被遮蔽的原值。
-- ⚠️ 网关监听本地端口，README 未说明是否可安全暴露到公网。
+  - 网关监听 127.0.0.1:3425，兼容 OpenAI Chat/Responses、Anthropic、Gemini 并互转
+  - 某账号配额耗尽时切换同订阅的其他账号或组内其他模型
+  - 可选本机模型识别地址、密码等规则找不到的信息，需下载 1.6 GB
+- **适合**：同时使用多个编程 Agent、多家模型服务商或多个账号的开发者；只用单一 Agent 官方套餐的用户不需要。
+- **上手**：`curl -fsSL https://usemagpie.ai/install.sh | sh` 也可从 usemagpie.ai 下载安装包；装好后在 Providers→Add provider 添加密钥或登录订阅。
+- ⚠️ 默认会读取 Claude Code、Codex 的登录文件和钥匙串来发现订阅账号，需在隐私设置中关闭该功能
+- ⚠️ 通过网关把订阅与账号凭据用于其他 Agent，可能违反各服务商的使用条款
 
-#### [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) ⭐ 24,804
+#### [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) ⭐ 24,884
 
-> 用动态索引动作空间操作网页的快速浏览器 Agent
+> 带动态索引动作空间的浏览器 Agent，一次请求完成操作与元素选择
 
-- **定位**：TypeSafe 的 Jev 策略：把页面结构化为带编号的元素表，通过一次请求同时预测操作和点击/输入目标，只有输入文本时才调用小模型生成文字。
+- **定位**：用 TypeSafe 的 Jev 策略取代截图式循环：每次观察生成编号元素表，一个请求同时输出操作和点击目标，只有 TYPE_TEXT 时才调用小模型生成文本。项目现为 Browser Use 的 ultrafast 模式原型，仓库保留为原始实验。
 - **能做什么**：
-  - 每次观察生成编号元素表，操作限于点击、输入、选择、滚动等
-  - 操作与目标在同一个网络往返中一起预测
-  - 默认循环不截屏，只消费结构化页面状态
-  - 执行前校验目标节点、页面新鲜度和遮挡情况
-  - 提供本地 Inspector 查看元素编号、概率与已执行动作
+  - 观察后生成编号元素表，可选操作为点击、输入、选择、滚动、等待、完成、受阻
+  - 操作与目标共用一次网络往返，目标候选仅含兼容元素
+  - 默认循环不含截图，只读取可见文本的结构化状态
+  - 执行前校验页面新鲜度、实际几何与遮挡情况
+  - 内置本地 inspector，可查看操作概率并逐步选择下一个动作
 - **亮点**：
-  - 项目方数据：苏黎世到伦敦航班搜索 7.1 秒，含模型调用与加载等待
-  - 项目方数据：六次交替运行中任务耗时中位数从 9.450 秒降至 7.092 秒，降幅 25%
-  - 仅限单个任务、单个浏览器配置上的三次重复，非通用可靠性基准
-- **适合**：需要把自然语言目标自动落到网页操作上的开发者与研究者，熟悉 Python 与浏览器自动化。
-- **上手**：`uv run jev` 先执行 uv sync 并从 .env.example 复制配置，填入 TYPESAFE_API_KEY 和 TEXT_MODEL_API_KEY，再打开 127.0.0.1:8…
-- ⚠️ 通过浏览器自动化操作 Google Flights、维基百科等第三方网站，可能违反其服务条款
-- ⚠️ 示例使用真实 Chrome 用户配置，共享已有登录状态与 Cookie
-- ⚠️ 调用 TypeSafe 与 OpenRouter 等外部服务会把页面可见文本和输入内容发送出去
+  - 项目方数据：苏黎世到伦敦 Google Flights 任务 7,073 ms，计时含模型调用与加载等待
+  - 项目方数据：六次交替运行中两版本均 3/3 通过，中位耗时 9.450 s→7.092 s，浏览器协议调用 1,092→101
+  - 作者说明这只是同一任务三次重复，不构成通用可靠性基准
+- **适合**：想研究或复用轻量浏览器 Agent 决策循环的开发者；需要自备 TypeSafe 与文本模型 API Key。
+- **上手**：`git clone https://github.com/browser-use/jev-ultrafast.git
+cd jev-ultrafast
+uv sync
+cp .env.example .env
+uv run jev` 先在 .env 填入 TYPESAFE_API_KEY 与 TEXT_MODEL_API_KEY，再打开 http://127.0.0.1:8766 运行演示。
+- ⚠️ 通过浏览器自动化操作 Google Flights 等第三方网站，可能触及这些站点的服务条款。
+- ⚠️ 接管现有 Chrome 配置文件共享登录状态，演示脚本会裁剪 Google 账号条带，但本地凭证与原始轨迹需自行保管。
 
-#### [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) ⭐ 10,207
+#### [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) ⭐ 11,233
 
 > 11 个 Claude 技能：扫描图表、追踪新闻、择时进出并回放交易结果
 
@@ -270,9 +297,9 @@
 - ⚠️ 项目方明确警告：时间机器是模拟而非预测，止损只是计划而非保证，快速行情或跳空时可能大幅滑点
 - ⚠️ 项目方说明 Yahoo Finance 图表接口非官方 API，可能延迟、变更或限流，且扫描基于 1 或 5 分钟 K 线而非逐笔
 - ⚠️ 项目方提醒多数日内交易者亏损，本软件不构成投资建议
-- ⚠️ 快照当日已 41 天未更新（最后推送 2026-10-20）
+- ⚠️ 快照当日已 48 天未更新（最后推送 2026-10-20）
 
-#### [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) ⭐ 9,544
+#### [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) ⭐ 10,670
 
 > 为 Claude 定制的本地轻量虚拟机，隔离网络与浏览器指纹
 
@@ -294,7 +321,7 @@
 - ⚠️ 同一配置下各项目共用客机系统、工具、账户与文件系统，项目间无独立隔离
 - ⚠️ 默认公网出站仅支持 IPv4 TCP，UDP、IPv6、ICMP 及局域网直连受限
 
-#### [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) ⭐ 9,180
+#### [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) ⭐ 10,227
 
 > 可自托管的团队 AI Agent 编排引擎，多 harness 协作并按验收标准交付
 
@@ -314,7 +341,7 @@
 - ⚠️ 项目处于公开测试阶段，README 建议在生产使用前先评估
 - ⚠️ 官方在线演示仅供评估，README 明确要求勿上传真实业务数据或敏感信息
 
-#### [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) ⭐ 8,252
+#### [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) ⭐ 8,442
 
 > 为编码 Agent 跨会话学习仓库经验、削减无效 token 成本的插件。
 
@@ -334,7 +361,7 @@
 claude plugin marketplace add "$PWD/TokenEconomizer"
 claude plugin install tokeneconomizer@tokeneconomizer` 需 Python 3.10+ 与对应 Agent；启动后信任文件夹并运行 /tokeneconomizer:status，每台机器执行一次 refresh-catalog。
 
-#### [tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) ⭐ 8,033
+#### [tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) ⭐ 8,052
 
 > Claude Code 插件：用 Jev 打分删除过期工具调用，替代有损压缩摘要
 
@@ -351,48 +378,30 @@ claude plugin install tokeneconomizer@tokeneconomizer` 需 Python 3.10+ 与对�
   - 删除有概率阈值，结果可被重新运行，但概率不等于可安全删除的证据
 - **适合**：使用 Claude Code 且在意上下文压缩丢失文件路径、报错等细节的开发者，以及需要可嵌入压缩库的工程师。
 - **上手**：`npm install fast-jev-compaction` 需先 export TYPESAFE_API_KEY；插件方式需 Claude Code 2.1.274+ 并开启函数钩子早期访问开关。
-- ⚠️ 快照当日已 73 天未更新（最后推送 2026-09-18）
+- ⚠️ 快照当日已 80 天未更新（最后推送 2026-09-18）
 
-#### [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) ⭐ 7,895
+#### [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) ⭐ 7,608
 
-> 给 Agent 用的照片定位技能，靠 OSM 几何、高程天际线与街景推断拍摄点。
+> 栖身 Mac 刘海与 iPhone 的 AI 编码 Agent 监控与审批小助手
 
-- **定位**：一个标准 Agent Skill（SKILL.md 加 Python 脚本），可装进 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、GitHub Copilot，接收一张照片后输出相机坐标±半径、朝向和一张卫星证据图。
+- **定位**：Coucou 在 Mac 刘海（Windows/Linux 为屏幕顶部、手机上为锁屏与灵动岛）显示 Claude Code、Codex、Cursor、Gemini CLI 等 Agent 的实时会话，可直接审批权限请求、回答提问、跳转对应终端，并附带听写、笔记与记忆功能。
 - **能做什么**：
-  - 无文字、无车牌、无地标时，靠 OSM 几何、高程、卫星瓦片和街景推断
-  - 把桥墩间距当距离尺、影子当方位、山脊线当高程指纹
-  - 二十余个单一用途脚本负责搜索、打分和排序，模型只在排名靠前的少量候选中做判断
-  - 结论需指明本次会话中运行过的命令和产出的文件
-  - 输出带误差半径的坐标、相机朝向、证据图和分级置信度
+  - 实时展示各编码 Agent 的会话、文件改动与 +N −M 行数，可点开看 diff
+  - 在刘海里 Allow/Deny/Always 审批 Claude Code 权限，并回答 AskUserQuestion 选项
+  - 按住快捷键说话，松开即在任意应用粘贴文字，可选 Parakeet 离线识别
+  - Notetaker 录麦克风与系统声音，生成逐人转录、摘要与待办
+  - Mochis 小 Agent 基于记忆在仓库副本中产出草稿 PR、评审或回复，需你点击才发出
 - **亮点**：
-  - 项目方数据：铁路桥案例定位误差 ±2 m，荒漠案例盲跑距确认点位 87 m
-  - 项目方数据：温哥华樱花案例盲跑 3 m，用时 53 分钟、154 次工具调用
-  - 项目方数据：荒漠盲跑最佳站点 0.224°、次优 0.357°；手机 1° 横滚曾致拟合卡住，后纳入拟合
-- **适合**：使用 Claude Code、Cursor、Codex 等 Agent 做图片地理定位或 OSINT 分析的调查者、记者与地理竞猜玩家。
-- **上手**：`npx skills add Oldcircle/geo-sleuth` 按提示选择要装入的 Agent；首次使用先让 Agent 运行 scripts/ 下的 doctor.py 排查环境，再把照片交给它并说“找出这张照片的拍摄地”。
-- ⚠️ 核心功能是用反向图片搜索、街景和卫星影像定位他人照片的拍摄地点，用于现实中的人或敏感设施时可能涉及隐私与个人信息合规问题
+  - Mac 端全部功能免费开源（MIT），另有每月 9 美元的 Coucou Cloud 让 Mochis 在 Mac 休眠时继续工作
+  - 项目方数据：Parakeet 离线听写支持 25 种语言，模型约 650 MB，仅 Apple 芯片
+  - 记忆与统计只存本机，Coucou Cloud 使用你自己的 Anthropic Key
+- **适合**：日常使用 Claude Code、Codex、Cursor 等命令行/编辑器 AI Agent 的 Mac 开发者，也会用到 iPhone/Android 端。
+- **上手**：`npm install -g coucou-brain` 这是记忆功能的可选组件，安装后运行 brain index 建立索引；应用本身从 GitHub 或官网下载安装。
+- ⚠️ Mochis 通过 Claude 订阅运行并产出 PR/评审/回复，虽有点击确认，仍可能改动你的仓库，建议先用独立副本或分支。
+- ⚠️ 应用含加密资产组合、邮件与 Stripe 等集成，开启后会把对应账户数据接入本地应用。
+- ⚠️ Notetaker 录音前需告知通话参与者，否则可能涉及当地录音法规。
 
-#### [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) ⭐ 7,522
-
-> 在 Mac 刘海和手机端实时监控并审批 AI 编程 Agent 会话的桌面伴侣
-
-- **定位**：把 Claude Code、Codex、Cursor、Gemini CLI 等 Agent 的会话状态、文件改动和权限请求收进 Mac 刘海（Windows/Linux 为屏幕顶部），并延伸到 iPhone、Android 的锁屏与小组件上，让你不离开当前工作就能批准或回答问题。
-- **能做什么**：
-  - 刘海内实时展示各 Agent 会话读取、编辑、执行的内容和完整 diff
-  - 在刘海或锁屏直接 Allow / Deny / Always，并回答 AskUserQuestion 选项
-  - 一键跳到会话对应的终端窗口（macOS）
-  - 内置多供应商聊天，可用自己的 API Key 或已有订阅
-  - 附带离线听写、通话转写、邮件、集成和加密货币行情等小组件
-- **亮点**：
-  - 开源 MIT 版本，对标只展示不开放的刘海伴侣应用
-  - iPhone 端用 Live Activity、灵动岛和可操作通知接力审批，每次 Allow 需 Face ID
-  - 无遥测无账号，密钥存系统钥匙串，数据仅发给用户接入的服务
-- **适合**：同时运行多个 AI 编程 Agent、希望随时掌握进度并快速授权的 Mac 开发者，以及想在手机上继续盯会话的人。
-- ⚠️ 通过终端 CLI 订阅登录方式聊天，属于对第三方 AI 服务账号的自动化调用，可能触及服务条款
-- ⚠️ 通话录制需自行告知参与者，否则涉及隐私与当地录音法规
-- ⚠️ 语音助手模式下仅说话内容和相关数据会发送给 Anthropic
-
-#### [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) ⭐ 6,886
+#### [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) ⭐ 7,202
 
 > 让命令行 Agent 在后台自动接活、遇到拿不准的事再找你拍板的本地调度中台
 
@@ -411,97 +420,7 @@ claude plugin install tokeneconomizer@tokeneconomizer` 需 Python 3.10+ 与对�
 - **上手**：`curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh | sh` Windows 用 README 中的 PowerShell 安装脚本；需 Node 24+、Git 和已登录的命令行 Agent，装好运行 agent-autoloop try…
 - ⚠️ 直接调用本机已登录的模型订阅额度，README 建议高频自动化或对外提供服务时改用 API Key
 
-#### [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) ⭐ 6,823
-
-> 开源模板：持久在线的 AI 同事，可跨文本、通话和 Slack 工作
-
-- **定位**：OpenDots 是 CopilotKit 推出的开源模板，用于搭建自托管的持久化 AI Agent 工作台。每个 Dot 有独立角色、工具和计算机，支持 Web 与移动端，需要自行配置 Intelligence、模型和渠道服务。
-- **能做什么**：
-  - Space 页面库支持嵌套子页、可视化编辑器与 Markdown 源模式
-  - 每个 Dot 可配置名称、角色、指令、工具权限和独立计算机
-  - 浏览器、文件和 Shell 操作可在聊天中实时查看并接管
-  - 保存前弹人工审核卡，批准后才写入授权 Space
-  - 接通 MCP 工具和 Composio 邮箱日历，写操作需审批
-- **亮点**：
-  - 电脑的浏览器配置与工作区文件在停止后仍保留
-  - 通话将实时语音与独立计算 Agent 配对，共用上下文和权限
-  - Slack 通过 Channels SDK 接入，带工作区与用户白名单
-- **适合**：想自托管、定制 AI Agent 工作台的开发者与团队，需熟悉 Node.js、TypeScript 和服务配置
-- **上手**：`git clone https://github.com/CopilotKit/OpenDots.git
-cd OpenDots
-npm ci
-cp .env.example .env
-npm run dev` 需 Node.js 24；未接服务前可建 Space 和配置 Dot，聊天需配置 Intelligence 项目和模型。勿运行 copilotkit onboard。
-- ⚠️ 托管模式会把对话消息、工具调用和运行事件发送到 CopilotKit 云端
-- ⚠️ 公共网页研究默认把查询和所选 URL 发给 Parallel，需设 WEB_SEARCH_PROVIDER=disabled 关闭
-- ⚠️ 启用 Connected apps 后，工具参数与结果会经 Composio 和应用提供商处理，且会操作真实账号
-- ⚠️ 项目会收集使用元数据和安装 ID，需用 COPILOTKIT_TELEMETRY_DISABLED 或 DO_NOT_TRACK 退出
-
-#### [vAPI-Network/vapi-network](https://github.com/vAPI-Network/vapi-network) ⭐ 6,008
-
-> 让 AI Agent 用 USDC 按次付费调用 x402 API 的非托管客户端
-
-- **定位**：开源的 TypeScript 客户端与 SDK，提供本地钱包、按次付费和消费上限，供终端、MCP 客户端或代码发现并支付 x402 API，默认在 Base 上用 USDC 结算。
-- **能做什么**：
-  - 同时搜索多个 x402 目录并合并结果，标注来源
-  - 签名前应用消费上限，每次付款生成本地收据
-  - 提供 CLI、stdio MCP 服务器和 SDK，共用同一钱包
-  - 可为每个 Agent 分配独立且带上限的账户
-  - 启用 Arc 网络后可跨账户转账，由 vAPI 支付 gas
-- **亮点**：
-  - 付款直接发往 API 端点，无支付代理、无服务端签名
-  - MCP 服务器不提供暴露助记词或私钥的工具
-  - 运行于本机的组件全部开源，采用 Apache-2.0 许可
-- **适合**：需要让 Agent 按次付费调用 API 的开发者，以及使用 Claude Code、Cursor、Codex 等 MCP 客户端的用户。
-- **上手**：`npm i -g vapi-network` 需 Node.js 22+；随后运行 vapi setup 创建或恢复钱包，再 vapi fund 充值。
-- ⚠️ 恢复短语只能由用户自行备份，vAPI 无法代为恢复；钱包密钥丢失即无法找回
-- ⚠️ 客户端会把搜索、充值、云备份等操作发送给托管服务，这些服务的源码不在本仓库，且付款标识会带上 vapi 客户端标记
-- ⚠️ 实验性的 Railway 部署需要显式导出成员密钥
-
-#### [kuafuai/andee](https://github.com/kuafuai/andee) ⭐ 5,632
-
-> 住在 Android 手机或 Mac 上的 AI 助手，像你一样操作任意 App。
-
-- **定位**：一个设备常驻型个人 Agent：在设备本地运行，读取无障碍树和截图来操作任意 App，无需集成或 Root，支持任意 OpenAI 兼容模型，记忆和密码只留在本机。
-- **能做什么**：
-  - 读无障碍树与带标注网格截图，按格子点按，不做坐标计算
-  - 支持任意 OpenAI 兼容模型，英文界面默认 OpenAI、中文默认 DeepSeek
-  - 记忆笔记本仅存本机且可逐条删除，不上传
-  - 自带四种现成场景：盯消息、清订阅、记会议、抢预约
-  - 两台设备扫码配对，可互相派活
-- **亮点**：
-  - 安卓与 macOS 共用同一套 Agent 循环，代码开源可查
-  - 第三方 App 无需提供接口，凡能用手指完成的操作它都能做
-  - 检测到微信首个注入点击会破坏窗口，调度器直接拒绝在微信内点按
-- **适合**：希望拥有本地常驻、可审计的手机或 Mac 个人 Agent 的用户，需要自行准备模型与语音 Key。
-- **上手**：README 只提供 CodeFlying 在线一键构建与 GitHub Release 安装包，无命令行安装步骤；装后需授予悬浮窗和无障碍权限。
-- ⚠️ 核心功能是自动化操作第三方 App，可能违反其服务条款；README 明确说明在微信内注入点击会导致窗口保护、截图变黑
-- ⚠️ README 警告它会代你点按、输入、发消息甚至完成支付，属实验性软件，后果自负
-- ⚠️ 语音会发送给你选择的语音服务商，对话会发送给你配置的模型服务
-- ⚠️ 仓库许可证为 NOASSERTION，未声明标准许可证
-- ⚠️ 许可证未声明或非标准，商用前请确认授权
-
-#### [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐ 5,617
-
-> 用 7 美元的 ESP32 板让 AI 模型操控真实 iPhone
-
-- **定位**：iPhone 通过 AirPlay 把屏幕投给 ESP32 板，板子再把画面转发给手机上的 App；App 调用任意 OpenAI 兼容视觉模型做规划，通过 USB HID 模拟鼠标键盘点击屏幕。无需 Mac、开发者账号或越狱。
-- **能做什么**：
-  - AirPlay 屏幕镜像传到板子，App 解码后送入视觉模型
-  - 板子作标准 USB 鼠标键盘，配合 AssistiveTouch 点击滑动
-  - 任务可在后台运行，中断后从同一步暂停恢复
-  - 每次运行保存在手机，可逐步回放并导出操作轨迹
-  - 可选：提供 MCP 服务器与 Claude Code 插件，供编码 Agent 调用
-- **亮点**：
-  - 整个方案只需一台 iPhone 和一块约 7 美元的 Seeed XIAO ESP32S3
-  - 步骤主要耗时在模型，项目方称每步需数秒
-  - 项目方称免费模型线路为共享资源，可能返回 HTTP 503 导致运行卡住
-- **适合**：想让 AI 直接操作 iPhone、又没有 Mac 或开发者环境的人；以及想把手机接入编码 Agent 的开发者。
-- **上手**：`arduino-cli lib install "NimBLE-Arduino@2.5.1"` 还须安装 ESP32 core 3.3.x，再运行 hardware/flash.sh 烧录；没有 Mac 可在 Chrome/Edge 浏览器中刷固件。
-- ⚠️ App 通过 USB HID 模拟鼠标键盘自动操作第三方 App 和账号，可能违反其服务条款
-- ⚠️ 使用免费共享模型线路时，截图和任务内容会发送给外部服务
-
-#### [n8n-io/nod](https://github.com/n8n-io/nod) ⭐ 5,398
+#### [n8n-io/nod](https://github.com/n8n-io/nod) ⭐ 7,028
 
 > n8n 团队开源的个人 AI Agent，自带电脑，能在真实网站上替你办事
 
@@ -525,31 +444,161 @@ pnpm start` macOS 或 Linux 需先装 Node.js 24.21+、pnpm 和 Docker；Linux V
 - ⚠️ 安全性依赖模型判断，且项目仍为研究预览版
 - ⚠️ 默认使用 n8n 托管的连接服务，并默认向 n8n 发送基本使用数据，可在设置中关闭
 
+#### [CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots) ⭐ 6,885
+
+> 开源的多智能体工作区模板，每个 Dot 都有独立电脑，覆盖网页、通话和 Slack。
+
+- **定位**：基于 CopilotKit 与 AG-UI 搭建的常驻 AI 同事模板，不是托管产品，需要自行部署并配置模型、Intelligence 和渠道服务。仓库已停止维护，代码已并入 OpenBot 作为一个皮肤。
+- **能做什么**：
+  - 每个 Dot 可配置名称、角色、指令与工具权限
+  - Dot 拥有独立电脑，浏览器、文件和终端跨重启保留
+  - 保存页面前弹出审批卡片，可选批准或拒绝
+  - 可接入任意 MCP 服务器工具，写操作需审批
+  - 支持实时语音通话与 Slack 频道对话
+- **亮点**：
+  - 页面存储于本地 SQLite，对话走 CopilotKit Intelligence
+  - 可选接入 Composio 使用邮箱、日历等真实账号
+  - 项目方说明原仓库不再维护，新工作转向 OpenBot
+- **适合**：想自建常驻 AI 同事工作区的开发者与团队，需能自行部署并配置模型、Intelligence 及渠道服务。
+- **上手**：`npm run dev` 需 Node.js 24，先 git clone、npm ci、复制 .env.example 为 .env；对话前还需配置 Intelligence 项目和模型。
+- ⚠️ Composio 连接的真实邮箱、日历等账号会被 Dot 操作，README 建议先用只读请求和测试账号
+- ⚠️ 浏览器自动化可使 Dot 操作第三方网页服务，可能违反其服务条款
+- ⚠️ 公开网络搜索默认把查询和选定 URL 发送给 Parallel，需设 WEB_SEARCH_PROVIDER=disabled 关闭
+- ⚠️ 对话与工具调用默认发送到 CopilotKit 云端 Intelligence，除非使用本地评估部署
+
+#### [Folkbench/folkbench](https://github.com/Folkbench/folkbench) ⭐ 6,590
+
+> AI API 中转站的公开榜单，附一键切换客户端配置的工具
+
+- **定位**：把多家 AI API 中转站的可用率、稳定性、延迟和价格汇总成榜单，并提供 Folkbench Switch，用于在本地切换 Claude Code、Codex、Gemini CLI 的中转线路配置。浏览官网无需注册。
+- **能做什么**：
+  - 按模型对比中转站的可用率、稳定性、延迟与成本
+  - 每日发布榜单公开快照，附样本数与单价
+  - 提供降智监控探针，记录中转站结果
+  - 可用自己的 Key 检测单个中转接口，报告仅自己可见
+  - Folkbench Switch 本地切换 Claude Code、Codex、Gemini CLI 配置
+- **亮点**：
+  - README 说明榜单排序含合作等级与运营加权，不是纯性能排名
+  - 可比较相同任务在中转站与官方接口上的模型是否降级
+  - 快照标注归档日期与发布时刻，注明并非原始运行记录
+- **适合**：经常使用 Claude Code、Codex、Gemini CLI，想比较各家中转站线路的质量和价格，或需要在小额试用前先了解情况的开发者
+- ⚠️ README 建议不要大额充值，并提示中转站存在跑路、退款受阻等风险
+- ⚠️ 提交内容会经过中转站，使用前需确认数据保留和处理条款
+- ⚠️ 榜单排序包含合作档位与运营加权，读者需自行判断推荐的中立性
+- ⚠️ 仓库许可证为 NOASSERTION，使用条款不明确
+- ⚠️ fork/star 比例异常（31/6590），热度可能有水分
+- ⚠️ 许可证未声明或非标准，商用前请确认授权
+
+#### [vAPI-Network/vapi-network](https://github.com/vAPI-Network/vapi-network) ⭐ 6,272
+
+> 让 AI Agent 用 USDC 按次付费调用 x402 API 的非托管客户端
+
+- **定位**：开源的 TypeScript 客户端与 SDK，提供本地钱包、按次付费和消费上限，供终端、MCP 客户端或代码发现并支付 x402 API，默认在 Base 上用 USDC 结算。
+- **能做什么**：
+  - 同时搜索多个 x402 目录并合并结果，标注来源
+  - 签名前应用消费上限，每次付款生成本地收据
+  - 提供 CLI、stdio MCP 服务器和 SDK，共用同一钱包
+  - 可为每个 Agent 分配独立且带上限的账户
+  - 启用 Arc 网络后可跨账户转账，由 vAPI 支付 gas
+- **亮点**：
+  - 付款直接发往 API 端点，无支付代理、无服务端签名
+  - MCP 服务器不提供暴露助记词或私钥的工具
+  - 运行于本机的组件全部开源，采用 Apache-2.0 许可
+- **适合**：需要让 Agent 按次付费调用 API 的开发者，以及使用 Claude Code、Cursor、Codex 等 MCP 客户端的用户。
+- **上手**：`npm i -g vapi-network` 需 Node.js 22+；随后运行 vapi setup 创建或恢复钱包，再 vapi fund 充值。
+- ⚠️ 恢复短语只能由用户自行备份，vAPI 无法代为恢复；钱包密钥丢失即无法找回
+- ⚠️ 客户端会把搜索、充值、云备份等操作发送给托管服务，这些服务的源码不在本仓库，且付款标识会带上 vapi 客户端标记
+- ⚠️ 实验性的 Railway 部署需要显式导出成员密钥
+
+#### [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐ 5,941
+
+> 用 7 美元的 ESP32 板让 AI 模型操控真实 iPhone
+
+- **定位**：iPhone 通过 AirPlay 把屏幕投给 ESP32 板，板子再把画面转发给手机上的 App；App 调用任意 OpenAI 兼容视觉模型做规划，通过 USB HID 模拟鼠标键盘点击屏幕。无需 Mac、开发者账号或越狱。
+- **能做什么**：
+  - AirPlay 屏幕镜像传到板子，App 解码后送入视觉模型
+  - 板子作标准 USB 鼠标键盘，配合 AssistiveTouch 点击滑动
+  - 任务可在后台运行，中断后从同一步暂停恢复
+  - 每次运行保存在手机，可逐步回放并导出操作轨迹
+  - 可选：提供 MCP 服务器与 Claude Code 插件，供编码 Agent 调用
+- **亮点**：
+  - 整个方案只需一台 iPhone 和一块约 7 美元的 Seeed XIAO ESP32S3
+  - 步骤主要耗时在模型，项目方称每步需数秒
+  - 项目方称免费模型线路为共享资源，可能返回 HTTP 503 导致运行卡住
+- **适合**：想让 AI 直接操作 iPhone、又没有 Mac 或开发者环境的人；以及想把手机接入编码 Agent 的开发者。
+- **上手**：`arduino-cli lib install "NimBLE-Arduino@2.5.1"` 还须安装 ESP32 core 3.3.x，再运行 hardware/flash.sh 烧录；没有 Mac 可在 Chrome/Edge 浏览器中刷固件。
+- ⚠️ App 通过 USB HID 模拟鼠标键盘自动操作第三方 App 和账号，可能违反其服务条款
+- ⚠️ 使用免费共享模型线路时，截图和任务内容会发送给外部服务
+
+#### [kuafuai/andee](https://github.com/kuafuai/andee) ⭐ 5,277
+
+> 住在 Android 手机或 Mac 上的 AI 助手，像你一样操作任意 App。
+
+- **定位**：一个设备常驻型个人 Agent：在设备本地运行，读取无障碍树和截图来操作任意 App，无需集成或 Root，支持任意 OpenAI 兼容模型，记忆和密码只留在本机。
+- **能做什么**：
+  - 读无障碍树与带标注网格截图，按格子点按，不做坐标计算
+  - 支持任意 OpenAI 兼容模型，英文界面默认 OpenAI、中文默认 DeepSeek
+  - 记忆笔记本仅存本机且可逐条删除，不上传
+  - 自带四种现成场景：盯消息、清订阅、记会议、抢预约
+  - 两台设备扫码配对，可互相派活
+- **亮点**：
+  - 安卓与 macOS 共用同一套 Agent 循环，代码开源可查
+  - 第三方 App 无需提供接口，凡能用手指完成的操作它都能做
+  - 检测到微信首个注入点击会破坏窗口，调度器直接拒绝在微信内点按
+- **适合**：希望拥有本地常驻、可审计的手机或 Mac 个人 Agent 的用户，需要自行准备模型与语音 Key。
+- **上手**：README 只提供 CodeFlying 在线一键构建与 GitHub Release 安装包，无命令行安装步骤；装后需授予悬浮窗和无障碍权限。
+- ⚠️ 核心功能是自动化操作第三方 App，可能违反其服务条款；README 明确说明在微信内注入点击会导致窗口保护、截图变黑
+- ⚠️ README 警告它会代你点按、输入、发消息甚至完成支付，属实验性软件，后果自负
+- ⚠️ 语音会发送给你选择的语音服务商，对话会发送给你配置的模型服务
+- ⚠️ 仓库许可证为 NOASSERTION，未声明标准许可证
+- ⚠️ 许可证未声明或非标准，商用前请确认授权
+
 ### AI 应用产品
 
-#### [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⭐ 34,863
+#### [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ⭐ 39,877
 
-> DeepSeek Harness 的 Android 客户端，手机本机运行或远程遥控电脑上的 DSH
+> DeepSeek Harness 的安卓手机客户端，可本机运行也能连电脑
 
-- **定位**：基于 DeepSeek Harness 的第三方 Android 客户端，社区开发，非官方。手机上跑 DSH 引擎，也可通过 SSH 或 DSHarness Remote 连接电脑、服务器上的 DSH。
+- **定位**：基于开源 DeepSeek Harness 的第三方 Flutter 客户端：Android 版已发布，可在 App 内安装 Ubuntu、Node.js 与 DSH 运行环境，也能通过 SSH 或 DSHarness Remote 连接电脑、服务器上的 DSH；iOS 版仍在…
 - **能做什么**：
-  - App 内装 Ubuntu、Node.js 与 DSH 环境，免 Root 免 Termux
-  - 通过 SSH 或 DSHarness Remote 连接远程 DSH
-  - 聊天界面支持切换模型、图片、语音与工具审批
-  - 支持适配 DSH Go 的原生工具卡、表单、面板插件
-  - 开启权限后可由本机引擎读取屏幕、点按和输入
+  - 本机运行：App 内装 Ubuntu、Node.js 与 DSH，无需 Root 或 Termux
+  - 远程连接：通过 SSH 或 DSHarness Remote 使用电脑上的 DSH
+  - 聊天支持切换模型、图片、语音输入与工具审批
+  - 可选开启手机操控：读取屏幕、点按和输入，可随时停止
+  - 提供插件 SDK、示例与原生工具卡界面
 - **亮点**：
-  - 本机运行需预留约 1 GB 空间，仅连远程可跳过安装
-  - 分享链接端到端加密，密钥只在链接里
-  - 可选手机操控遇付款、密码、验证码交还用户
-- **适合**：需要在 Android 手机上运行或遥控 DeepSeek Harness 的用户；插件作者可用仓库内 SDK 与示例开发原生界面。
-- **上手**：从 GitHub Releases 或官网下载对应架构 APK 侧载，需 Android 8.0 及以上，首次启动选择本机安装或连接远程主机。
-- ⚠️ 开启手机操控后，任务所需的屏幕文字可能发送给模型，支持看图的模型还可能收到截图
-- ⚠️ “发送匿名使用统计”默认开启，需在首次引导或设置中手动关闭
-- ⚠️ 仅以 APK 侧载为目标，非 Google Play 发布配置，release 本地构建默认用 debug 签名
-- ⚠️ 名称、标识与吉祥物不在 AGPL 授权范围内，另有 ASSETS.md 使用条款
+  - Android 8.0 及以上，Release 提供 arm64 与 x64 安装包
+  - 代码 AGPL-3.0，sdk/ 与 examples/ 为 MIT，名称与吉祥物不在授权内
+  - 默认开启匿名使用统计，可在首次引导或设置中关闭
+- **适合**：想在手机上使用 DeepSeek Harness 或从手机遥控电脑上 DSH 的开发者和 AI 用户，需要 Android 8.0 以上设备。
+- **上手**：从 GitHub Releases 或官网下载对应架构 APK 侧载安装，首次启动选择本机安装运行环境或连接远程主机。
+- ⚠️ 开启手机操控后，任务所需的屏幕文字或截图会发送给你配置的模型提供方
+- ⚠️ 本机或远程主机上的命令、文件修改与手机操控可能造成数据丢失、隐私泄露或设备与资金损失，README 建议保留默认保护、只授予必要权限
+- ⚠️ 默认开启匿名使用统计，需手动关闭
+- ⚠️ 非官方社区项目，与 DeepSeek 无关联，模型请求按你选择的提供方计费
 
-#### [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) ⭐ 14,834
+#### [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) ⭐ 26,530
+
+> 面向编码 Agent 的 99 种电影风格工具箱，风格片完全用代码生成
+
+- **定位**：为 Claude Code 等编码 Agent 准备的电影风格技能包：内置 99 种风格，每种含风格提示词 STYLE.md 和一部纯代码制作的样片；用户选风格讲故事，Agent 编写代码完成绘制、配乐与混音。
+- **能做什么**：
+  - 99 种风格分 15 类，按画面效果检索画廊
+  - 每种风格附 STYLE.md 和一部代码制作样片
+  - Agent 用 canvas/WebGL 逐帧渲染，配原创配乐和 TTS 旁白
+  - 可把库内风格改成自己的版本，或从空白页新建
+  - 默认输出 1920×1080、24fps，尺寸可另指定
+- **亮点**：
+  - 全程无视频生成、无素材库，画面声音都由代码写出
+  - 项目方称一部片约需 Agent 30–60 分钟和较多 token
+  - 项目方称主要面向 Claude 模型，建议把 effort 设为 high；其他模型可能还原不佳
+- **适合**：用 Claude Code 等编码 Agent 制作短片、说明视频或品牌片的创作者
+- **上手**：`claude plugin marketplace add lemomo-ai/lemo-opuscar
+claude plugin plugin install lemo-opuscar@lemolab` 需 Node 20+、ffmpeg 7+、Python 3.11+；首次使用会把指南与风格提示词下载到 ~/lemo-opuscar
+- ⚠️ 部分风格需接入外部图像生成工具，并登录可生成图片的账号
+- ⚠️ 许可证未声明或非标准，商用前请确认授权
+
+#### [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) ⭐ 16,865
 
 > 逐镜头逆向拆解视频：拍的、AI 生成还是代码做的，以及怎么复刻
 
@@ -568,7 +617,7 @@ pnpm start` macOS 或 Linux 需先装 Node.js 24.21+、pnpm 和 Docker；Linux V
 - **上手**：`Install https://github.com/JuneYaooo/rea-video, then break down this video: /path/to/video.mp4` 在 Claude Code、Codex 等可执行命令的 Agent 中直接说出该指令，需预装 ffmpeg 和 Python 3.10+。
 - ⚠️ README 提示不要复用他人素材、音乐、角色或肖像，发布时需遵守平台规则与当地 AI 内容标识要求。
 
-#### [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) ⭐ 13,751
+#### [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) ⭐ 15,912
 
 > 用 AI Agent 规划并讲授课程，带你从现有理解学到目标
 
@@ -588,106 +637,7 @@ pnpm start` macOS 或 Linux 需先装 Node.js 24.21+、pnpm 和 Docker；Linux V
 - ⚠️ 模型请求、联网调研和听写会把任务所需内容发送给外部服务，本地存储不等于离线处理
 - ⚠️ Windows 安装包目前未签名，可能触发未知发布者或 SmartScreen 警告
 
-#### [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) ⭐ 12,816
-
-> 给编码 Agent 用的本地 FFmpeg 剪辑技能，含 42 个工具和 MCP 服务。
-
-- **定位**：把 FFmpeg 封装成 Agent 可读的结构化工具集：先 probe，再无损剪辑，最后校验和看图确认。全本地运行，不需要云端和 API Key。
-- **能做什么**：
-  - 42 个工具覆盖剪切、拼接、字幕、重构图、响度、平台导出
-  - 以 SKILL.md 技能形式接入 Claude Code、Cursor、Codex
-  - 全部工具可作为 MCP 工具调用，默认只暴露核心 12 个
-  - contract --json 输出机器可读契约，MCP 接口由它派生
-  - 可选本地语音引擎生成字幕，音频不上传
-- **亮点**：
-  - 执行后自动 probe、按平台规范 check，并生成联系表检查画面
-  - 模板交付 TikTok、Reels、YouTube 等 7 个视频目的地并输出汇总表
-  - CI 校验 input_schema 与 CLI 是否漂移（项目方说明）
-- **适合**：用 Claude Code、Cursor、Codex 等编码 Agent 做本地视频剪辑、又不想把素材上传云端的用户。
-- **上手**：`npx ffmpeg-skill` 先安装 ffmpeg；Cursor 加 --cursor，Codex 加 --codex，三者都要用 --all。可用 doctor 检查环境。
-
-#### [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ⭐ 11,594
-
-> 自托管行业热点站框架：大模型筛选信源、聚簇事件、生成中文日报
-
-- **定位**：AIHOT 的引擎与框架，与线上站同一份代码；把信源、分类和精选提示词换成你自己的行业，即可搭一个自动出日报的热点站。
-- **能做什么**：
-  - 六种信源：RSS、网页列表、JSON、X 账号、微信公众号、脚本推送
-  - 提示词预筛后独立打两次分，按信源分级门槛入选
-  - 不同来源的同一事件聚为一条，按独立来源数算热度
-  - 默认每天 08:00 出日报，周一、每月 1 日出周月报
-  - 对外提供 RSS、公开 API、MCP 与 llms.txt 给 Agent 使用
-- **亮点**：
-  - 精选提示词与入选门槛原文公开，改标准不用改代码
-  - 示范仓库带 18 个公开海外 AI 信源，不含运营数据
-  - 评分标准可用自标注样本在 SelectBench 中校准
-- **适合**：想把某一行业资讯做成自动日报站的开发者或团队，需有 Docker、Node.js 24 和 OpenAI 兼容模型 API Key。
-- **上手**：`node scripts/init-env.ts --llm-key <你的模型 API Key>` 需先 clone 仓库并进入目录；随后 docker compose up -d --build，打开 localhost:3000，后台在 /admin。
-- ⚠️ README 要求不要使用 AIHOT 的名字和 Logo，名称与 Logo 不在 MIT 许可范围内。
-
-#### [wangzan101/Mika](https://github.com/wangzan101/Mika) ⭐ 10,338
-
-> 安卓端 AI 助手，用一句话让它在后台操作手机应用和网页
-
-- **定位**：运行在手机本地的 AI Agent，在独立的后台屏幕上打开应用、点击输入、滚动浏览，不占用用户当前屏幕；无 Mika 服务器，用户自备模型 API Key 或登录已有账号。
-- **能做什么**：
-  - 在后台屏幕操作任意 App，无需逐应用集成 API
-  - 内置桌面级浏览器，可在当前网页直接下指令
-  - 记住用户偏好，把完成的任务沉淀为技能
-  - 支持定时与条件触发任务，可随时插话或停止
-  - 每会话提供 Linux 沙箱运行 Python、Node 和 shell（arm64）
-- **亮点**：
-  - 模型与数据留在本机，Key 和记忆加密存储，对话与运行记录不出设备
-  - 默认 Ask 模式：仅在花钱（下单、支付）前确认，可选切换 Autonomous 模式
-  - 电脑端 AI 工具可通过 CLI + Skill 或 MCP 向 Mika 派发任务
-- **适合**：需要用自然语言自动处理安卓应用操作、网页浏览与定时任务的安卓用户；操作手机应用需 Android 12+，建议 14+。
-- **上手**：从 Releases 下载 APK 安装，在设置›模型中选择提供商并填 API Key，操作手机应用还需按向导配对一次无线调试。
-- ⚠️ 自动操作第三方应用和网站可能违反其服务条款，README 明确提示需自行判断并建议重要操作使用 Ask 模式。
-
-#### [openfilm/openfilm](https://github.com/openfilm/openfilm) ⭐ 9,883
-
-> 让编码 Agent 编写 HTML 网页来制作视频，并可在浏览器编辑器里修改的 AI 视频工具
-
-- **定位**：把 Codex、Claude Code 等编码 Agent 变成视频 Agent：影片就是一个 film.html，每个镜头是一个用 frame(t) 绘制任意时刻的网页，Studio 在本地浏览器中编辑，改动会写回文件供 Agent 读取。
-- **能做什么**：
-  - 影片是一个 film.html：像剪辑轨一样编排网页、视频、图片和声音，用 CSS 定样式
-  - 每个镜头是一个网页，用 frame(t) 画出任意时刻，可使用 three.js、WebGL、canvas、SVG、GSAP 等
-  - Studio 本地编辑器：可改文字、图层、片段位置、裁剪、音量、速度与字幕
-  - 导出 MP4、GIF、音频、字幕、静帧及 Final Cut Pro、Premiere、达芬奇时间线
-  - 影片的生成方式放在技能里，可安装社区技能或用 openfilm skill add 添加
-- **亮点**：
-  - 同一 t 必须画出同一画面；look 会把每帧画两次并打乱顺序比对，找出不一致
-  - 制作、编辑、渲染无需账号；内置音乐、音效、配音、贴纸、转场、特效与模板可免费使用
-  - 生成式配音、音乐、图像和视频需在设置中接入自己的服务密钥，或登录 OpenFilm 免密钥使用
-- **适合**：已在使用 Codex、Claude Code 等编码 Agent，希望用网页技术制作并精修视频的开发者与创作者。
-- **上手**：`npx skills add openfilm/openfilm` 需 Node 22.2+、ffmpeg、git；首次运行会下载约 100 MB 的无头 Chromium。然后让 Agent 制作影片，并提示词。
-- ⚠️ 未接入自有服务时，可登录 OpenFilm 免密钥生成配音、音乐、图像和视频，相关素材与请求会发送到其服务。
-
-#### [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) ⭐ 9,751
-
-> 中文 AI 绘画参考图库，含姿势、服装、人像三库与角色合成台
-
-- **定位**：把原作者ギア的三个日文 AI 绘画参考站合并并全量汉化，本地镜像 11,568 张图，另提供网页合成台和 ComfyUI 节点。
-- **能做什么**：
-  - 姿势库 1,439 条，每张素体白模对应一张深度图，可一键互换
-  - 服装库 1,407 条、人像库 1,499 条，元数据全部为中文
-  - 合成台可组合人像、服装、姿势，并支持拖拽、粘贴、URL 附加参考图
-  - 可选直连 5 家图像接口，支持后台跨页生成和 IndexedDB 历史
-  - ComfyUI 插件提供 4 个节点，内置 4,345 条中文弹窗选图器
-- **亮点**：
-  - 同时收录白模与深度图，可直接接入 ControlNet Depth
-  - 无需 Python 依赖即可作为 ComfyUI custom_nodes 安装
-  - 提供 8 个 SKILL.md 技能，让 Agent 通过相对路径检索图片
-- **适合**：用 AI 绘画工具或 ComfyUI 制作角色图的创作者，以及需要姿势、服装、人像参考素材的插画与动画工作者
-- **上手**：`cd /path/to/ComfyUI/custom_nodes
-git clone --depth 1 https://github.com/anhao/ai-pose-gallery-zh.git` 重启 ComfyUI 后，右键新建节点，选择「AI角色三合一参考图集」，再点选图器；也可以访问在线演示。
-- ⚠️ 图库包含 18+ 素体与内衣、性感穿搭内容，README 要求用户自行开启安全模式来屏蔽
-- ⚠️ 图片版权归原作者ギア所有，README 禁止提取倒卖或付费分发
-- ⚠️ README 声明许可证为 NOASSERTION，协议部分内容在摘录中也不完整
-- ⚠️ 用于真人换脸或 Deepfake 可能涉及肖像权、隐私权等法律问题
-- ⚠️ 许可证未声明或非标准，商用前请确认授权
-
-#### [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) ⭐ 9,146
+#### [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) ⭐ 13,317
 
 > 把旧安卓手机变成电脑桌面控制面板和触控面板。
 
@@ -708,7 +658,87 @@ git clone --depth 1 https://github.com/anhao/ai-pose-gallery-zh.git` 重启 Comf
 - ⚠️ USB 调试授权仅应在可信电脑上进行，否则可能被滥用
 - ⚠️ 社区插件未经项目方审核，可修改 PhoneBox 设置
 
-#### [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) ⭐ 8,552
+#### [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ⭐ 11,894
+
+> 可自托管的行业热点站框架，用大模型筛选信源、聚簇事件并生成日报
+
+- **定位**：一个完整的 AI 热点站引擎与框架：抓取多类信源，用大模型预筛、双次评分、写中文摘要，把同一事件聚簇并按来源数算热度，每日出日报。换成自己的信源与精选标准即可用于其他行业。
+- **能做什么**：
+  - 六种信源：RSS、网页列表、JSON 接口、X 账号、微信公众号、脚本推送
+  - 预筛后同一标准独立打两次分，按信源分级门槛入选
+  - 不同来源的同一事件聚簇，48 小时内每个独立来源只计一次热度
+  - 日报、周报、月报按规则自动汇编，出刊时间可配置
+  - 对外提供 RSS、公开 API、MCP 和 llms.txt 供 Agent 读取
+- **亮点**：
+  - 提示词原文与入选门槛全部公开，评分标准可在 industry/prompts/ 改
+  - 自带 18 个海外 AI 资讯源作示范，可自行替换成本行业信源
+  - 支持后台试抓、人工评分更正、逐步换模型和预算熔断
+- **适合**：想搭建自己行业热点站或日报站的运营者、内容团队，以及能部署 Docker 的开发者。
+- **上手**：`docker compose up -d --build` 先 clone 仓库并运行 node scripts/init-env.ts --llm-key <API Key> 生成配置；需 Docker 与模型 API Key。
+- ⚠️ 通过 X 账号和微信公众号抓取内容，可能触及这些平台的使用条款。
+- ⚠️ 项目要求不要沿用 AIHOT 的名字和 Logo，品牌名称不在 MIT 许可范围内。
+
+#### [wangzan101/Mika](https://github.com/wangzan101/Mika) ⭐ 10,931
+
+> 安卓端 AI 助手，用一句话让它在后台操作手机应用和网页
+
+- **定位**：运行在手机本地的 AI Agent，在独立的后台屏幕上打开应用、点击输入、滚动浏览，不占用用户当前屏幕；无 Mika 服务器，用户自备模型 API Key 或登录已有账号。
+- **能做什么**：
+  - 在后台屏幕操作任意 App，无需逐应用集成 API
+  - 内置桌面级浏览器，可在当前网页直接下指令
+  - 记住用户偏好，把完成的任务沉淀为技能
+  - 支持定时与条件触发任务，可随时插话或停止
+  - 每会话提供 Linux 沙箱运行 Python、Node 和 shell（arm64）
+- **亮点**：
+  - 模型与数据留在本机，Key 和记忆加密存储，对话与运行记录不出设备
+  - 默认 Ask 模式：仅在花钱（下单、支付）前确认，可选切换 Autonomous 模式
+  - 电脑端 AI 工具可通过 CLI + Skill 或 MCP 向 Mika 派发任务
+- **适合**：需要用自然语言自动处理安卓应用操作、网页浏览与定时任务的安卓用户；操作手机应用需 Android 12+，建议 14+。
+- **上手**：从 Releases 下载 APK 安装，在设置›模型中选择提供商并填 API Key，操作手机应用还需按向导配对一次无线调试。
+- ⚠️ 自动操作第三方应用和网站可能违反其服务条款，README 明确提示需自行判断并建议重要操作使用 Ask 模式。
+
+#### [openfilm/openfilm](https://github.com/openfilm/openfilm) ⭐ 10,470
+
+> 让编码 Agent 编写 HTML 网页来制作视频，并可在浏览器编辑器里修改的 AI 视频工具
+
+- **定位**：把 Codex、Claude Code 等编码 Agent 变成视频 Agent：影片就是一个 film.html，每个镜头是一个用 frame(t) 绘制任意时刻的网页，Studio 在本地浏览器中编辑，改动会写回文件供 Agent 读取。
+- **能做什么**：
+  - 影片是一个 film.html：像剪辑轨一样编排网页、视频、图片和声音，用 CSS 定样式
+  - 每个镜头是一个网页，用 frame(t) 画出任意时刻，可使用 three.js、WebGL、canvas、SVG、GSAP 等
+  - Studio 本地编辑器：可改文字、图层、片段位置、裁剪、音量、速度与字幕
+  - 导出 MP4、GIF、音频、字幕、静帧及 Final Cut Pro、Premiere、达芬奇时间线
+  - 影片的生成方式放在技能里，可安装社区技能或用 openfilm skill add 添加
+- **亮点**：
+  - 同一 t 必须画出同一画面；look 会把每帧画两次并打乱顺序比对，找出不一致
+  - 制作、编辑、渲染无需账号；内置音乐、音效、配音、贴纸、转场、特效与模板可免费使用
+  - 生成式配音、音乐、图像和视频需在设置中接入自己的服务密钥，或登录 OpenFilm 免密钥使用
+- **适合**：已在使用 Codex、Claude Code 等编码 Agent，希望用网页技术制作并精修视频的开发者与创作者。
+- **上手**：`npx skills add openfilm/openfilm` 需 Node 22.2+、ffmpeg、git；首次运行会下载约 100 MB 的无头 Chromium。然后让 Agent 制作影片，并提示词。
+- ⚠️ 未接入自有服务时，可登录 OpenFilm 免密钥生成配音、音乐、图像和视频，相关素材与请求会发送到其服务。
+
+#### [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) ⭐ 10,273
+
+> 中文 AI 绘画参考图库，收录姿势、服装、人像三类素材，并附带生图工作台
+
+- **定位**：把原作者ギア、たき AI 发布的三个日文参考图库合并为全中文静态站点，并增加 React 合成台和 ComfyUI 原生节点：从三个库中选人像、服装、姿势，任意组合配置后直接调用图像模型。
+- **能做什么**：
+  - 姿势库 1,439 条，白模与深度图一键切换；服装库含写实、历代、动漫；人像库 1,499 条
+  - 合成台以三槽位加自定义附加图拼参考图，按 12 种画风生成中文提示词
+  - 内置 Gemini、GPT Image、Qwen、Doubao、本地 ComfyUI 五路图像接口
+  - ComfyUI 插件提供姿势、服装、人像、三合一配方 4 个节点和弹窗选图器
+  - 静态画廊可离线浏览，界面支持中文、英文、泰文，中文为默认语言
+- **亮点**：
+  - 仓库含约 12,022 张本地图片，可部署到 Cloudflare Workers 或 Pages
+  - 提示词使用全中文元数据，数据标签已从日文翻译，不含日文干扰
+  - 另附 9 个 SKILL.md 形式的 Agent 技能，供 AI 检索三类参考
+- **适合**：使用中文提示词做 AI 人物或角色生成，需要姿势、服装、人像参考图的创作者和 ComfyUI 用户。
+- **上手**：`pnpm install` 需要 Node.js 20+ 和 pnpm，装完运行 pnpm dev 打开本地站点；ComfyUI 插件则用 git clone 到 custom_nodes。
+- ⚠️ 图库含 18+ 人体素体与内衣、性感穿搭参考，默认安全模式（SFW）会隐藏这类内容，README 要求未成年人不得解锁
+- ⚠️ 图片版权归原作者ギア、たき AI 等所有，仓库仅作翻译整理，README 禁止打包倒卖
+- ⚠️ README 声明仅限个人学习、人体动态研究与合法艺术创作，禁止用于违法内容或未经授权的真人换脸
+- ⚠️ 许可证未声明或非标准，商用前请确认授权
+
+#### [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) ⭐ 8,631
 
 > 聊天辅助决策工具：先判断对方意图与风险，再生成可填入的回复
 
@@ -727,27 +757,46 @@ git clone --depth 1 https://github.com/anhao/ai-pose-gallery-zh.git` 重启 Comf
 - **上手**：README 仅提供各平台 APK 或安装包下载链接，安装后需按应用引导开启无障碍服务和悬浮窗权限。
 - ⚠️ 在 QQ、飞书、X、WhatsApp 等第三方应用内使用可能违反其服务条款，账号可能被限制或封禁。
 - ⚠️ Android 版会将聊天文字及用户开启的背景信息发送至用户配置的外部模型服务商。
+- ⚠️ 快照当日已 32 天未更新（最后推送 2026-11-05）
 
-#### [yi1108/printfilm](https://github.com/yi1108/printfilm) ⭐ 7,108
+#### [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) ⭐ 8,280
 
-> 把文案做成带画面与配音的 AI 短视频与分集漫剧
+> 给照片定位拍摄地点的 Agent 技能，输出坐标与朝向
 
-- **定位**：自托管的 AI 视频创作平台，分步完成文案、分镜、生图、图生视频和合成，漫剧与短视频共用同一套生成能力。
+- **定位**：一个标准 Agent Skill：把照片交给 Claude Code、Codex、Cursor、Gemini CLI 等，Agent 会调用配套的 Python 脚本，用 OpenStreetMap 几何、高程天际线、卫星影像和街景推断相机位置，并附上证据图。
 - **能做什么**：
-  - AI 短视频分步创作：文案、分镜、生图、镜头视频、合成预览
-  - AI 漫剧从大纲到分集成片，角色与场景资产可复用
-  - 默认 9:16 竖屏、约 60 秒，可选静图加 TTS 配音成片
-  - 每阶段停下等待人工检查，支持单镜预览与重生
-  - 管理后台配置模型路由，可选开启计费
+  - 根据照片推断相机坐标和拍摄朝向，并给出误差半径与置信度分级
+  - 没有文字、车牌、地标也能靠 OSM 几何与高程天际线推断
+  - 二十多个单一用途脚本负责搜索、打分和排序，模型只在排名靠前的结果中挑选
+  - 每条结论都要指向实际运行的命令和生成的文件
+  - 以 SKILL.md 加 Python 脚本的形式，同一份文件夹可在多个 Agent 中通用
 - **亮点**：
-  - 镜像托管在公开 ACR 命名空间，拉取无需登录
-  - 进程内任务平台，无需单独部署 Celery Worker
-  - 填 ARK_MOCK=true 可在无 Key 时先看界面
-- **适合**：需要批量制作投放短片、漫剧分集的创作者和小团队，以及希望自托管视频生成平台的开发者。
-- **上手**：`docker compose --env-file deploy/.env.docker up -d` 先克隆仓库并把 deploy/.env.docker.example 复制为 deploy/.env.docker，至少修改数据库密码、SECRET_KEY 和 API Key。
-- ⚠️ README 提示生产环境须立刻更换默认密钥，并不要把示例密码直接用于部署。
+  - 项目方数据：稻田高架桥案例定到 ±2 m，并附 27,335→1 的筛选过程
+  - 项目方数据：沙漠天际线盲测重跑距确认机位 87 m，耗时 32 分钟，87 次工具调用
+  - 项目方数据：温哥华樱花街盲测无提示运行 53 分钟，距确认机位 3 m
+- **适合**：需要从照片反推拍摄地点的 OSINT 与地理定位研究者，以及使用 Claude Code、Codex、Cursor 等 Agent 的用户
+- **上手**：`npx skills add Oldcircle/geo-sleuth` 按提示选择要安装到的 Agent；首次使用让 Agent 运行已安装技能 scripts/ 下的 doctor.py 并处理失败的检查项。
+- ⚠️ 用于定位他人拍摄的照片可能涉及个人信息与隐私合规问题
 
-#### [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) ⭐ 6,614
+#### [yi1108/printfilm](https://github.com/yi1108/printfilm) ⭐ 7,085
+
+> 把文案变成能播的 AI 漫剧和 AI 短视频平台
+
+- **定位**：自托管的 AI 视频创作平台，两条产品线：AI 漫剧从大纲到分集成片，AI 短视频从文案到分镜、生图、图生视频再到合成，共用同一套生成能力。
+- **能做什么**：
+  - 短视频默认 3D 动画画风、9:16 竖屏、约 60 秒，可选静图成片
+  - 分阶段创作，每步停下等用户检查再启动下一步
+  - 漫剧按大纲/剧本解析分镜，角色、场景、道具资产可复用
+  - 管理后台配置模型路由，可选开启计费，默认关闭
+  - Docker 拉公开镜像一键启动全栈
+- **亮点**：
+  - 两条产品线共用一套生成能力与上游模型
+  - 进程内任务平台，无需单独 Celery Worker
+  - 管理员可在后台换 Key 与模型，不必改代码
+- **适合**：需要批量产出营销短片或短剧、愿意自托管并自备 TokenFree API Key 的团队和个人。
+- **上手**：`docker compose --env-file deploy/.env.docker up -d` 先克隆项目并复制 deploy/.env.docker.example，至少改数据库密码、SECRET_KEY 和 API Key；无 Key 可设 ARK_MOCK=true…
+
+#### [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) ⭐ 6,659
 
 > 自带浏览器、终端和文件的跨端个人 Agent 应用
 
@@ -768,70 +817,7 @@ git clone --depth 1 https://github.com/anhao/ai-pose-gallery-zh.git` 重启 Comf
 - ⚠️ 默认将模型生成的查询与对话上下文匿名会话 ID 发送给第三方 Parallel 搜索，可设 WEB_SEARCH_ENABLED=false 关闭
 - ⚠️ 仅以共享访问密钥保护单一用户，不是多租户认证系统；README 要求远程部署使用 HTTPS 并限制网络访问
 
-#### [XinaTian/MROffice](https://github.com/XinaTian/MROffice) ⭐ 5,950
-
-> 开源 AI 办公套件编辑器，浏览器内处理文档、表格、演示和 PDF
-
-- **定位**：MR Office 的编辑器源码仓库，含文档、表格、演示、PDF、代码五个 React 组件；每个编辑器内嵌 AI Copilot，另提供 MCP 服务器供 Claude、ChatGPT、Cursor 等 Agent 读写 Office 文件。
-- **能做什么**：
-  - 五个编辑器：文档、表格、演示、PDF、代码，以 React 组件形式发布到 npm
-  - Copilot 直接修改文件内段落、单元格、公式和幻灯片，改动需确认后生效
-  - MCP 服务器支持 AI Agent 创建、读取、编辑并导出文档和表格
-  - 通过 mroffice-embed 在自有网页应用中嵌入编辑器，含公式引擎与协同编辑
-  - Electron 桌面端外壳，可选搭配免费的 MR Office 组件使用
-- **亮点**：
-  - 开源编辑器不依赖完整服务即可运行，可打包进自有产品
-  - 表格内置完整公式引擎（SUM、IF、VLOOKUP 等）
-  - 托管端点 https://mcp.mroffice.ai/mcp 可通过 OAuth 登录，无需安装
-- **适合**：需要在网页应用里嵌入 Office 编辑能力的开发者，以及想让 AI Agent 直接编辑 Office 文件的团队。
-- **上手**：`npm install && npm run fonts && npm run build && npm run preview` 在仓库根目录执行，预览地址为 http://localhost:5178；开发模式可用 npm run dev。
-- ⚠️ 采用 AGPL-3.0：若通过网络向他人提供修改版，需公开完整源码并保留 MR Office 署名
-- ⚠️ 嵌入版为托管服务，文件与数据会经 MR Office 服务器处理
-
-#### [AienTech/dossier](https://github.com/AienTech/dossier) ⭐ 5,564
-
-> 自托管的求职与简历工具，用 AI 按每个岗位生成定制简历和求职信。
-
-- **定位**：Dossier 把职业经历集中到一份个人资料里，再据此为每个岗位生成只使用资料中事实的定制简历、求职信和配套邮件，并跟踪每份申请从草稿到拿到 offer 的全过程。它只面向单用户自托管。
-- **能做什么**：
-  - 个人档案涵盖经历、项目、证书、论文等，也可从已有简历导入
-  - 内置 12 套简历主题和主题编辑器，可在服务器端渲染为 PDF
-  - 从 JSearch、Adzuna、FreeHire 搜索岗位，并按个人资料打分匹配
-  - AI 根据岗位描述匹配个人档案，缺失的要求只标为差距，不会编造
-  - 可选 Job Agent 每天按需运行最多三个已保存的搜索，只准备草稿，不投递
-- **亮点**：
-  - 可接入 Ollama 或 LM Studio 的本地模型，资料可不出本机
-  - 可选 MCP 连接器，在 Claude 各客户端或 n8n 中调用，只能存草稿
-  - 项目方数据：2 vCPU / 1 GB 容器内单份简历 PDF 渲染约 0.25 秒
-- **适合**：需要自托管、注重隐私、愿意自己准备模型和数据库的个人求职者。
-- **上手**：`docker compose up -d` 需先下载 compose.production.yml，并在 .env 写入 POSTGRES_PASSWORD、DOSSIER_SECRET 和 argon2id: 密码哈希…
-- ⚠️ 可选连接 Gmail 和 Google 日历，会把邮件内容和日历数据交给所配置的 AI 模型处理，README 建议先阅读隐私说明
-- ⚠️ 用 SQLite 单容器部署时，如果不挂载 /data 卷，升级会删除数据，容器启动时会就此警告
-- ⚠️ AGPL-3.0 许可证对修改后对外提供服务的版本有开源要求
-
-#### [shinyobjectz/raea](https://github.com/shinyobjectz/raea) ⭐ 5,513
-
-> 用 React 和 TypeScript 写视频、3D 和游戏，在本地 GPU 渲染
-
-- **定位**：AI 在聊天里写 raea 代码（React/TS），在你的 GPU 上渲染视频、动效、3D 与游戏，成品进入项目信息流，可回看、标注、退回修改。
-- **能做什么**：
-  - 聊天优先：项目、对话居中，/goal 让 Agent 持续跑到条件成立
-  - 手动时间线：剪辑、拆分、移动片段、速度曲线、冻结帧
-  - 3D 场景可走入：Agent 生成场景，逐条批注、手动移动部件
-  - Index 按内容检索本机文件夹、磁盘与 Apple Photos
-  - Review 标签页收集评论并送达 Agent，导出集中在一个窗口
-- **亮点**：
-  - 项目方数据：M5 Pro 上 1 万张图片不到一分钟可检索
-  - 项目方数据：Apple Silicon 上 90 帧约 1 秒渲染完
-  - 项目方数据：0.1.6 静止时 CPU 占用降低 34%
-- **适合**：想让 AI 代写视频、动效、3D 和游戏并本地渲染的创作者与开发者，需自备 Claude、ChatGPT、Kimi 或本地模型。
-- **上手**：`curl -fsSL https://raea.io/install | sh` 安装器把 raea 装到 ~/.raea，链接到 ~/.local/bin，并把 Agent 技能加入 ~/.claude/skills；重复执行即更新。
-- ⚠️ 许可证为 FSL-1.1-ALv2，禁止用于与 raea 竞争的产品，各版本发布两年后转为 Apache-2.0。
-- ⚠️ README 称应用目前不稳定，Linux 和 Windows 上尤其明显。
-- ⚠️ 在 Claude Code 等 Agent 中运行需向其发送代码与指令；raea bug 会把标题、描述、版本和系统信息发到 raea 服务器，可用 --dry-run 预览。
-- ⚠️ 许可证未声明或非标准，商用前请确认授权
-
-#### [simplexai-labs/linger](https://github.com/simplexai-labs/linger) ⭐ 5,490
+#### [simplexai-labs/linger](https://github.com/simplexai-labs/linger) ⭐ 6,324
 
 > 完全跑在个人电脑上的开源本地个人 AI Agent
 
@@ -856,7 +842,68 @@ docker compose up --build --detach --wait` 需 Docker Compose 和至少 5 GiB �
 - ⚠️ 许可证为基于 Apache 2.0 附加条件的 Linger Open Source License，非标准许可证，部分素材不在授权范围内
 - ⚠️ 许可证未声明或非标准，商用前请确认授权
 
-#### [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) ⭐ 5,318
+#### [shinyobjectz/raea](https://github.com/shinyobjectz/raea) ⭐ 6,031
+
+> 用 React 和 TypeScript 写视频、3D 和游戏，在本地 GPU 渲染
+
+- **定位**：AI 在聊天里写 raea 代码（React/TS），在你的 GPU 上渲染视频、动效、3D 与游戏，成品进入项目信息流，可回看、标注、退回修改。
+- **能做什么**：
+  - 聊天优先：项目、对话居中，/goal 让 Agent 持续跑到条件成立
+  - 手动时间线：剪辑、拆分、移动片段、速度曲线、冻结帧
+  - 3D 场景可走入：Agent 生成场景，逐条批注、手动移动部件
+  - Index 按内容检索本机文件夹、磁盘与 Apple Photos
+  - Review 标签页收集评论并送达 Agent，导出集中在一个窗口
+- **亮点**：
+  - 项目方数据：M5 Pro 上 1 万张图片不到一分钟可检索
+  - 项目方数据：Apple Silicon 上 90 帧约 1 秒渲染完
+  - 项目方数据：0.1.6 静止时 CPU 占用降低 34%
+- **适合**：想让 AI 代写视频、动效、3D 和游戏并本地渲染的创作者与开发者，需自备 Claude、ChatGPT、Kimi 或本地模型。
+- **上手**：`curl -fsSL https://raea.io/install | sh` 安装器把 raea 装到 ~/.raea，链接到 ~/.local/bin，并把 Agent 技能加入 ~/.claude/skills；重复执行即更新。
+- ⚠️ 许可证为 FSL-1.1-ALv2，禁止用于与 raea 竞争的产品，各版本发布两年后转为 Apache-2.0。
+- ⚠️ README 称应用目前不稳定，Linux 和 Windows 上尤其明显。
+- ⚠️ 在 Claude Code 等 Agent 中运行需向其发送代码与指令；raea bug 会把标题、描述、版本和系统信息发到 raea 服务器，可用 --dry-run 预览。
+- ⚠️ 许可证未声明或非标准，商用前请确认授权
+
+#### [nexu-io/opengame](https://github.com/nexu-io/opengame) ⭐ 5,942
+
+> 把本地编程 Agent 变成 AI 游戏工作室，可做 3D 游戏和竖屏小游戏
+
+- **定位**：开源游戏 Agent 框架，接入 Claude Code、Codex、DeepSeek 等本地 Agent，用一条提示词完成 3D 游戏或小游戏的构建、验证与变现发布，并支持一键 Remix 内置模板。
+- **能做什么**：
+  - Agent 可驱动全栈 3D 玩法、美术、音乐与配音
+  - 内置 25 个可玩模板，含完整 HTML5/Three.js 源码
+  - 一键 Remix 与换皮：保留玩法，替换角色与画风
+  - 自动逻辑校验、平衡模拟、无头试玩与封面生成
+  - 发布到 9 个游戏平台，或导出 9:16 可玩广告
+- **亮点**：
+  - 支持 22 种本地编程 Agent，可自选模型与 API Key
+  - 内置 25 个模板，16:9 与 9:16 各覆盖多种品类
+  - 已打通 TapTap、微信、抖音、Telegram、itch.io 等发布渠道
+- **适合**：希望用 AI Agent 快速做 3D 游戏、小游戏或可玩广告的独立开发者、游戏美术和小团队。
+- **上手**：`npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame` 该命令用于安装 Skill。本地 Studio 需运行源码：Git LFS 克隆后用 Node.js 22.18+ 执行 npm ci、npm run build:studio…
+
+#### [AienTech/dossier](https://github.com/AienTech/dossier) ⭐ 5,633
+
+> 自托管的求职与简历工具，用 AI 按每个岗位生成定制简历和求职信。
+
+- **定位**：Dossier 把职业经历集中到一份个人资料里，再据此为每个岗位生成只使用资料中事实的定制简历、求职信和配套邮件，并跟踪每份申请从草稿到拿到 offer 的全过程。它只面向单用户自托管。
+- **能做什么**：
+  - 个人档案涵盖经历、项目、证书、论文等，也可从已有简历导入
+  - 内置 12 套简历主题和主题编辑器，可在服务器端渲染为 PDF
+  - 从 JSearch、Adzuna、FreeHire 搜索岗位，并按个人资料打分匹配
+  - AI 根据岗位描述匹配个人档案，缺失的要求只标为差距，不会编造
+  - 可选 Job Agent 每天按需运行最多三个已保存的搜索，只准备草稿，不投递
+- **亮点**：
+  - 可接入 Ollama 或 LM Studio 的本地模型，资料可不出本机
+  - 可选 MCP 连接器，在 Claude 各客户端或 n8n 中调用，只能存草稿
+  - 项目方数据：2 vCPU / 1 GB 容器内单份简历 PDF 渲染约 0.25 秒
+- **适合**：需要自托管、注重隐私、愿意自己准备模型和数据库的个人求职者。
+- **上手**：`docker compose up -d` 需先下载 compose.production.yml，并在 .env 写入 POSTGRES_PASSWORD、DOSSIER_SECRET 和 argon2id: 密码哈希…
+- ⚠️ 可选连接 Gmail 和 Google 日历，会把邮件内容和日历数据交给所配置的 AI 模型处理，README 建议先阅读隐私说明
+- ⚠️ 用 SQLite 单容器部署时，如果不挂载 /data 卷，升级会删除数据，容器启动时会就此警告
+- ⚠️ AGPL-3.0 许可证对修改后对外提供服务的版本有开源要求
+
+#### [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) ⭐ 5,377
 
 > 本地优先的多机器人 AI 工作台，可接微信飞书，能操作电脑
 
@@ -877,7 +924,7 @@ docker compose up --build --detach --wait` 需 Docker Compose 和至少 5 GiB �
 - ⚠️ 经 Modelflare 转发时请求日志由 Modelflare 保留，屏幕截图、提示词和文件内容会离开设备
 - ⚠️ 接入微信 iLink 等第三方聊天平台，需自行评估平台服务条款
 
-#### [omnirush-ai/omnirush-gui](https://github.com/omnirush-ai/omnirush-gui) ⭐ 5,136
+#### [omnirush-ai/omnirush-gui](https://github.com/omnirush-ai/omnirush-gui) ⭐ 5,171
 
 > 桌面端编程 Agent 应用，默认使用 GPT 6 Astra 等前沿模型
 
@@ -899,9 +946,47 @@ docker compose up --build --detach --wait` 需 Docker Compose 和至少 5 GiB �
 - ⚠️ macOS 构建尚未公证，README 指导用户绕过 Gatekeeper 打开
 - ⚠️ 许可证未声明或非标准，商用前请确认授权
 
+#### [XinaTian/MROffice](https://github.com/XinaTian/MROffice) ⭐ 5,092
+
+> 开源 AI 办公套件编辑器，浏览器内处理文档、表格、演示和 PDF
+
+- **定位**：MR Office 的编辑器源码仓库，含文档、表格、演示、PDF、代码五个 React 组件；每个编辑器内嵌 AI Copilot，另提供 MCP 服务器供 Claude、ChatGPT、Cursor 等 Agent 读写 Office 文件。
+- **能做什么**：
+  - 五个编辑器：文档、表格、演示、PDF、代码，以 React 组件形式发布到 npm
+  - Copilot 直接修改文件内段落、单元格、公式和幻灯片，改动需确认后生效
+  - MCP 服务器支持 AI Agent 创建、读取、编辑并导出文档和表格
+  - 通过 mroffice-embed 在自有网页应用中嵌入编辑器，含公式引擎与协同编辑
+  - Electron 桌面端外壳，可选搭配免费的 MR Office 组件使用
+- **亮点**：
+  - 开源编辑器不依赖完整服务即可运行，可打包进自有产品
+  - 表格内置完整公式引擎（SUM、IF、VLOOKUP 等）
+  - 托管端点 https://mcp.mroffice.ai/mcp 可通过 OAuth 登录，无需安装
+- **适合**：需要在网页应用里嵌入 Office 编辑能力的开发者，以及想让 AI Agent 直接编辑 Office 文件的团队。
+- **上手**：`npm install && npm run fonts && npm run build && npm run preview` 在仓库根目录执行，预览地址为 http://localhost:5178；开发模式可用 npm run dev。
+- ⚠️ 采用 AGPL-3.0：若通过网络向他人提供修改版，需公开完整源码并保留 MR Office 署名
+- ⚠️ 嵌入版为托管服务，文件与数据会经 MR Office 服务器处理
+
 ### 本地推理与模型
 
-#### [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) ⭐ 21,595
+#### [Niko1221/Strata](https://github.com/Niko1221/Strata) ⭐ 55,114
+
+> 面向消费级硬件的本地大模型推理引擎，支持 Windows、Linux 与 Mac。
+
+- **定位**：Strata 是 MIT 许可的开源推理引擎，自带一键安装的桌面应用和终端应用，支持 NVIDIA、AMD、Intel、Apple Silicon 等消费级硬件，无需账号即可本地运行大模型，并可通过 OpenAI/Anthropic 兼容 API 接入编码工具。
+- **能做什么**：
+  - 桌面应用一键安装，首次启动自动下载对应显卡的引擎
+  - 提供 Strata Compact/Balanced/Ultra 等量化模型包，最低 6 GiB 显卡可起步
+  - 终端运行 strata launch 交互式下载并启动模型
+  - 支持 NVIDIA RTX 20–50、AMD RX 7000/9000、Intel Arc、Apple Silicon 等
+  - strata connect 输出 Claude Code、Codex CLI 等工具的接入配置
+- **亮点**：
+  - MIT 开源，无需账号，模型与数据留在本地
+  - 兼容 OpenAI 与 Anthropic 接口，可直接接现有编码工具
+  - 未指定硬件时同一模型包随显存增加提升速度
+- **适合**：希望在自有消费级硬件上本地跑大模型、并接入编码助手的开发者与个人用户。
+- **上手**：`curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh` Linux/Mac 安装后运行 strata launch，按提示下载并启动模型；Windows 使用 README 提供的 PowerShell 脚本，装后需新开终端。
+
+#### [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) ⭐ 22,096
 
 > 在驱动加载前解锁 GeForce 显卡被限制的 Tensor Core 速率
 
@@ -922,7 +1007,7 @@ docker compose up --build --detach --wait` 需 Docker Compose 和至少 5 GiB �
 - ⚠️ 解锁后显卡功耗与发热上升，笔记本可能因空闲断电而静默失效
 - ⚠️ 许可证未声明或非标准，商用前请确认授权
 
-#### [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) ⭐ 6,520
+#### [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) ⭐ 6,958
 
 > Windows 上的实时 GPU 视频增强播放器，集超分、降噪、补帧与采集于一体
 
@@ -943,9 +1028,28 @@ docker compose up --build --detach --wait` 需 Docker Compose 和至少 5 GiB �
 - ⚠️ PS5 串流需经第三方网站获取 Account ID，涉及账号凭据处理
 - ⚠️ README 说明项目方从社区代币领取创作者手续费，该代币非官方发行，不构成投资建议
 
+#### [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) ⭐ 6,479
+
+> 纯汇编写的裸机 UEFI AI 操作系统与 GPU 推理引擎
+
+- **定位**：不用 Linux、CUDA、NVIDIA 驱动和 libc，从 UEFI 直接启动到 RTX 3090，在裸机上运行 Qwen4-35B-A3B，并让模型在 Ring-0 中编写、编译、热重载 C 应用。
+- **能做什么**：
+  - 纯 x86-64 NASM 与手写 SM86 SASS，从 UEFI 直接初始化 GPU
+  - 在单张 RTX 3090 上以 64K 上下文运行 Qwen4-35B-A3B，占 22 GB 显存
+  - 内置 Tiny C 编译器与 16 槽 RAM-FS，可在 Ring-0 编译并热重载应用
+  - 左右分屏 UI，生成 token 时右侧应用仍以约 22 Hz 刷新
+  - 纯汇编 e1000 网络栈在 :8080 提供 OpenAI 兼容 HTTP/SSE 接口
+- **亮点**：
+  - 项目方数据：短上下文解码 145–150 tok/s，峰值 153.5 tok/s（MTP K=1）
+  - 项目方数据：pp512 预填充 3,093 tok/s，12.2K 上下文解码 134.8 tok/s
+  - 项目方数据：Linux 静态 ELF 对比 llama.cpp 解码 +46.3%、预填充 +9.8%
+- **适合**：想了解裸机 GPU 推理、汇编与操作系统内核开发的底层技术爱好者，需要 RTX 30 系显卡。
+- **上手**：`make -C 00-engine/baremetal iso GGUF=/path/to/Qwen4-35B-A3B-UD-IQ4_XS.gguf PLE_GGUF=/path/to/Qwen4-35B-A3B-PLE.gguf TARGET=nvidia-ga10x ISO_OUT=llm-asm-qwen4.iso` 先装 nasm、binutils、dosfstools、mtools、xorriso、python3，再克隆仓库；需自备 GGUF 与 PLE 分片文件。
+- ⚠️ README 称在 :8080 提供 HTTP API，未说明鉴权；部署到可被他人访问的网络前需自行评估。
+
 ### Skills 与写作/设计
 
-#### [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) ⭐ 29,837
+#### [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) ⭐ 30,691
 
 > 让 Claude 把技术概念画成可交互的等距 SVG 图解。
 
@@ -962,67 +1066,29 @@ docker compose up --build --detach --wait` 需 Docker Compose 和至少 5 GiB �
   - examples/ 内已提交成品页面，可直接打开查看
 - **适合**：需要为文档、博客或落地页制作技术解说插图的开发者，以及使用 Claude 等编码 Agent 的用户。
 - **上手**：`npx skills add wheresryan22/anatomy -g` 安装时会询问要给哪些 Agent 装上，加 -a claude-code 可跳过；之后在 Claude Code 中输入 /anatomy。
-- ⚠️ 快照当日已 43 天未更新（最后推送 2026-10-18）
+- ⚠️ 快照当日已 50 天未更新（最后推送 2026-10-18）
 
-#### [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) ⭐ 24,099
+#### [heydamir/unslop](https://github.com/heydamir/unslop) ⭐ 27,110
 
-> 用 AI Agent 写规格、再由零上下文子代理评审的编码插件
+> 让 Claude Code 等 Agent 把 AI 味界面改造成有设计感的界面
 
-- **定位**：EGM 是给编码 Agent 用的开源技能插件：Elephant 持有项目上下文起草设计规格，Goldfish 评审者在没有先前对话的情况下审查草稿，架构取舍仍由人决定。
+- **定位**：一个面向 Claude Code、Codex 和 Google Antigravity 的 skill，先找出紫色渐变、发光、emoji 标签、口号式文案和间距不齐等“slop”痕迹，再按产品设定方向，逐轮修正界面。
 - **能做什么**：
-  - Elephant 代理结合项目上下文起草设计规格文档
-  - Goldfish 子代理在零上下文下评审草稿，暴露未言明的假设
-  - 流程分头脑风暴、起草、评审三步，每步可单独使用
-  - 评审需要能新建子代理的会话，否则中止
-  - 支持 Antigravity、Claude Code、Codex 等编码 Agent
+  - 审计界面并列出每一处 slop 及其位置
+  - 在动手前先给出角色、世界与标志性细节的方向
+  - 按间距、颜色、图标、文案、字体、布局等顺序分轮修改
+  - 可选调用图像服务生成视觉素材，付费前会展示提示词并确认
+  - 可选生成 10 秒以内的方形 story 视频，需 Playwright 与 ffmpeg
 - **亮点**：
-  - 起草与评审由不同上下文承担，减少盲区
-  - 每节草稿暂停等人反馈，架构决策由人批准
-  - Apache 2.0 开源，非 Google 官方支持产品
-- **适合**：需要对有设计取舍的功能先写规格再实现的开发者，以及使用 Claude Code、Codex、Antigravity 的编码 Agent 用户。
-- **上手**：`claude plugin marketplace add google/elephant-goldfish-model` 安装后需另执行 claude plugin install egm@egm，并新开会话；Claude Code 中命令要加 /egm: 前缀。
+  - 适配 Next.js、React、Vue、Svelte、Tailwind 或原生 HTML/CSS
+  - 支持仪表盘、应用、落地页，也能处理只有链接的线上站点
+  - 若界面本身已合格，会直接说明并只建议小幅优化
+- **适合**：使用 Claude Code、Codex 或 Antigravity 开发前端、想改善 AI 生成界面观感的开发者与设计师。
+- **上手**：`claude plugin install unslop --marketplace heydamir/unslop` 装好后新开 Claude Code 会话，或运行 /reload-plugins，再用 /unslop 指定要改的界面。
+- ⚠️ 许可证为 CC BY 4.0，商用需署名 Damir Sokolovsky 并链接回本仓库。
+- ⚠️ 使用在线图像生成服务时会向第三方发送产品描述与提示词。
 
-#### [heydamir/unslop](https://github.com/heydamir/unslop) ⭐ 23,748
-
-> 把 AI 味 UI 改造成有设计感的界面
-
-- **定位**：Claude Code 与 Codex 的 Agent Skill，先找出紫色渐变、光晕、emoji 标签等 AI 风格元素，再从产品出发确定设计方向，按设计师逐轮审查的方式修改界面。
-- **能做什么**：
-  - 审计界面并列出每处 AI 风格元素的位置
-  - 从产品推导性格、世界与标志性细节
-  - 按间距、色彩、图标、文案、字体、布局等顺序逐轮修改
-  - 支持 Next.js、React、Vue、Svelte、Tailwind 及原生 HTML/CSS
-  - 仅凭链接即可处理线上页面，可选生成方形短视频
-- **亮点**：
-  - 先提出设计方向再动手，可提前调整
-  - 界面已足够好时只给小幅优化建议，不推倒重来
-- **适合**：使用 Claude Code 或 Codex 的开发者与设计者，用于整理用 AI 生成的仪表盘、应用和落地页。
-- **上手**：`git clone https://github.com/heydamir/unslop
-mkdir -p ~/.claude/skills && cp -r unslop/skills/unslop ~/.claude/skills/` 安装后在 Claude Code 输入 /unslop 加需求；Codex 用 $unslop，也可手动复制到 ~/.agents/skills/。
-
-#### [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) ⭐ 22,994
-
-> 面向 Claude 的代码短片风格工具箱：66 种现成风格，也可自建
-
-- **定位**：Claude Code 技能包，把一种风格提示词交给编码 Agent，由它逐帧写代码完成画面、配乐和配音，不用视频生成模型，也不需要素材片。
-- **能做什么**：
-  - 66 种内置风格，按流派分类，每种附有 STYLE.md 和演示短片
-  - 可修改内置风格，也可从零新建并保存为自己的风格
-  - 可选先出故事板再出成片；默认 1920×1080、24fps
-  - 由 DIRECTOR.md、TECHNIQUE.md 指导构图、配音、配乐和混音
-  - 提供 Claude Code 插件安装，其他 Agent 可复制技能目录
-- **亮点**：
-  - 全部画面用 canvas/WebGL 逐帧渲染，音乐取自免费采样库，旁白用 TTS
-  - 项目方说明：风格针对 Claude Opus 5.5 调校，其他模型可能难以复现
-  - 项目方说明：一部片约需 30–60 分钟和较多 token
-- **适合**：用 Claude Code 制作短片、动效或解说视频的创作者，需 Node 20+、ffmpeg 7+、Python 3.11+。
-- **上手**：`claude plugin marketplace add lemomo-ai/lemo-opuscar
-claude plugin install lemo-opuscar@lemolab` 安装后首次使用会把指南、工具和风格提示词下载到 ~/lemo-opuscar；Ubuntu 24.04 自带 ffmpeg 6.1 版本过低。
-- ⚠️ 演示中有三段配音不在 CC BY 4.0 范围内（macOS 系统语音、Edge TTS、豆包 TTS），README 要求不要复用
-- ⚠️ 影片素材的版权和使用责任由使用者自行承担
-- ⚠️ 许可证未声明或非标准，商用前请确认授权
-
-#### [janestreet/agent_skills](https://github.com/janestreet/agent_skills) ⭐ 12,380
+#### [janestreet/agent_skills](https://github.com/janestreet/agent_skills) ⭐ 17,406
 
 > Jane Street 的 AI Agent 技能集合，目前提供苏格拉底式导师技能
 
@@ -1040,7 +1106,27 @@ claude plugin install lemo-opuscar@lemolab` 安装后首次使用会把指南、
 - **适合**：使用支持 SKILL.md 格式编程 Agent 或普通聊天机器人的用户，尤其是想用 LLM 自学的人
 - **上手**：README 未提供安装或运行命令：把技能目录复制到 Agent 的 skills 文件夹，或把 SKILL.md 正文粘贴进聊天。
 
-#### [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) ⭐ 11,009
+#### [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) ⭐ 12,466
+
+> 13 个 Claude 技能，帮你运营 Instagram 账号
+
+- **定位**：一套面向 Claude 的 Instagram 运营技能包，覆盖 Reels 脚本、爆款研究、文案检查、个人主页评分、一周排期等，并附带 5 个本地 Python 工具。免费、MIT 许可，无需注册或 API Key。
+- **能做什么**：
+  - 用 26 个钩子公式生成 Reels，生成前先给钩子打分
+  - 按各账号自身中位数倍数找出对标领域内的爆款 Reels
+  - 检查标题文案，预览信息流中可见的前 125 个字符
+  - 按 100 分制评分个人主页并给出改写顺序
+  - 去除草稿中的隐形字符、堆砌词汇和模板句式
+- **亮点**：
+  - 项目方数据：钩子评分器在故意写差的钩子上 AUC 为 0.83
+  - 项目方数据：区分同一创作者的热门与冷门视频时 AUC 仅 0.56，即接近随机；README 承认无法挑出赢家
+  - 项目方数据：公式分类器最初只识别 8% 的真实钩子，重写后达 49%
+- **适合**：用 Claude 运营 Instagram 账号的创作者、内容团队和社媒运营者。
+- **上手**：`git clone https://github.com/Jakeschincariol/instagram-agent-skill.git
+cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/` 也可作为插件安装；之后花十分钟填写 templates/voice.md，所有技能都会读取这个文件。技能只负责写作，发帖仍由你自己操作。
+- ⚠️ 快照当日已 85 天未更新（最后推送 2026-09-13）
+
+#### [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) ⭐ 11,730
 
 > 11 个 Claude 技能，用于反向拆解并重建任意 App
 
@@ -1061,29 +1147,9 @@ claude plugin install lemo-opuscar@lemolab` 安装后首次使用会把指南、
 - ⚠️ 重建他人 App 的功能与流程可能涉及知识产权或商标纠纷，README 要求先做商标核查并在上线前咨询律师
 - ⚠️ recon 会读取自有账号内容，若账号条款禁止用于做竞品，README 称将只使用公开来源
 - ⚠️ 项目只做清洁室式功能复刻，不复制源码、素材、商标与内容，但 README 也声明不保证得到完全一致的克隆结果
-- ⚠️ 快照当日已 58 天未更新（最后推送 2026-10-03）
+- ⚠️ 快照当日已 65 天未更新（最后推送 2026-10-03）
 
-#### [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) ⭐ 10,508
-
-> 13 个 Claude 技能，帮你运营 Instagram 账号
-
-- **定位**：一套面向 Claude 的 Instagram 运营技能包，覆盖 Reels 脚本、爆款研究、文案检查、个人主页评分、一周排期等，并附带 5 个本地 Python 工具。免费、MIT 许可，无需注册或 API Key。
-- **能做什么**：
-  - 用 26 个钩子公式生成 Reels，生成前先给钩子打分
-  - 按各账号自身中位数倍数找出对标领域内的爆款 Reels
-  - 检查标题文案，预览信息流中可见的前 125 个字符
-  - 按 100 分制评分个人主页并给出改写顺序
-  - 去除草稿中的隐形字符、堆砌词汇和模板句式
-- **亮点**：
-  - 项目方数据：钩子评分器在故意写差的钩子上 AUC 为 0.83
-  - 项目方数据：区分同一创作者的热门与冷门视频时 AUC 仅 0.56，即接近随机；README 承认无法挑出赢家
-  - 项目方数据：公式分类器最初只识别 8% 的真实钩子，重写后达 49%
-- **适合**：用 Claude 运营 Instagram 账号的创作者、内容团队和社媒运营者。
-- **上手**：`git clone https://github.com/Jakeschincariol/instagram-agent-skill.git
-cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/` 也可作为插件安装；之后花十分钟填写 templates/voice.md，所有技能都会读取这个文件。技能只负责写作，发帖仍由你自己操作。
-- ⚠️ 快照当日已 78 天未更新（最后推送 2026-09-13）
-
-#### [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) ⭐ 10,077
+#### [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) ⭐ 11,665
 
 > 244 个代码化像素特效，附一个 Claude Code 技能用于自制
 
@@ -1101,24 +1167,7 @@ cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/` 也可作为插件安
 - **适合**：做像素风游戏或动画的开发者，以及用 Claude Code 制作特效的美术和独立开发者
 - **上手**：`npm i github:patch-gg/pixelfx` 从 GitHub 安装；也可直接复制 src/core 和所需特效文件。
 
-#### [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) ⭐ 8,144
-
-> 让 Claude 等 AI 代理做标志设计的 Agent Skill，从需求简报产出可用的 SVG 和品牌规范。
-
-- **定位**：一个按开放 Agent Skills 格式（含 SKILL.md 的文件夹）编写的标志设计技能包，可装入 Claude Code、Gemini CLI、Codex CLI、Cursor、Copilot 等代理，把首份简报一路推进到生产级 SVG 与品牌指南。
-- **能做什么**：
-  - 覆盖从需求调研、概念发想、几何构建、光学修正到色彩、字体、锁定的完整流程
-  - 1,400+ 真实 SVG 标志参考库，可按标志类型、行业、情绪等检索，命令行可查、本地画廊可浏览
-  - 无依赖 Python 工具：审查 SVG、生成测试表、渲染 PNG、导出图标集
-  - 流程固定在检查点停下：先给出概念总览与推荐，用户选定方向后才制作完整套件
-- **亮点**：
-  - 参考库只用于研究构造与行业惯例，README 明确声明不用于复制
-  - 测试含 16px 像素测试、单色、反白、眯眼、镜像与竞品货架对比
-  - README 说明技能在能看图的模型上效果最好，因为它会自行渲染 PNG 再检查
-- **适合**：使用 Claude Code、Gemini CLI、Codex CLI、Cursor 等支持 Agent Skills 的代理，需要做品牌标志与视觉识别设计的开发者、设计师和独立…
-- **上手**：`/plugin marketplace add kaankiziltug/logo-design-skill` 在 Claude Code 中执行后，再运行 /plugin install logo-design@logo-design-skill；其他代理需把 skills/logo-d…
-
-#### [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) ⭐ 8,123
+#### [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) ⭐ 9,047
 
 > 11 个 Claude 技能，覆盖 YouTube 频道从选题到剪辑的各个环节
 
@@ -1137,27 +1186,45 @@ cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/` 也可作为插件安
 - **上手**：`git clone https://github.com/Jakeschincariol/youtube-agent-skill.git
 cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安装，或不装 Claude Code 直接粘贴单个 SKILL.md；建议先填写 templates/voice.md。
 - ⚠️ /yt-viral 仅读取公开列表，但抓取第三方平台数据仍需留意平台服务条款。
-- ⚠️ 快照当日已 75 天未更新（最后推送 2026-09-16）
+- ⚠️ 快照当日已 82 天未更新（最后推送 2026-09-16）
 
-#### [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) ⭐ 6,725
+#### [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) ⭐ 8,676
+
+> 把 Claude 等 AI Agent 变成有章法的标志设计助手的技能包
+
+- **定位**：以 Agent Skills 格式分发的标志设计技能，覆盖从需求简报到成品 SVG 与品牌规范的全流程，适用于 Claude Code、Gemini CLI、Codex CLI、Cursor 等支持技能机制的 Agent。
+- **能做什么**：
+  - 流程覆盖简报、概念、几何构建、视觉修正到交付
+  - 1,400+ 个真实 SVG 标志参考库，可按类型与行业检索
+  - 无依赖 Python 工具：审查 SVGr、生成概念表与测试表
+  - 测试含 16px 像素、单色、反白、眯眼与竞品货架测试
+  - 可导出 favicon、应用图标与网页 manifest 整套资源
+- **亮点**：
+  - 流程设置检查点：先出概念总览图并给建议，用户选定方向后才做完整套件
+  - 参考库仅用于研究构造与规避雷同，README 明确不可照抄
+  - 需模型能看图，技能会自己渲染 PNG 并自检后再展示
+- **适合**：使用 Claude Code、Gemini CLI、Codex CLI、Cursor 等支持 Agent Skills 的 Agent 做品牌与标志设计的人
+- **上手**：`/plugin marketplace add kaankiziltug/logo-design-skill` 接着执行 /plugin install logo-design@logo-design-skill；其他 Agent 需手动把 skills/logo-design 复制到其技…
+
+#### [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) ⭐ 6,871
 
 > 让 AI Agent 用一页 HTML 回答复杂问题的技能
 
-- **定位**：一个面向 AI Agent 的技能：模型只写 Markdown 草稿，由随技能附带的 CLI 负责排版、配色和画图，输出单文件 HTML 页面。
+- **定位**：这是一款给 AI Agent 使用的技能：模型只写 Markdown 草稿，内置 CLI 负责排版、配色和绘图，最终输出单文件 HTML 页面。支持 Claude Code、Codex、Cursor、OpenCode、DeepSeek Harness 等。
 - **能做什么**：
-  - 模型只写 Markdown，CLI 生成版面、CSS 和 SVG 图
-  - 按问题类型给出时序图、流程图、对比表、时间线等页面
-  - 提供 blueprint、shadcn、paper 三种主题，均支持明暗模式
-  - 每页为无外部依赖的单文件 HTML，可离线打开
-  - 草稿出错时 CLI 返回行号和正确示例供修正
+  - 模型只写 Markdown，CLI 生成 HTML 布局与 SVG 图表
+  - 支持时序图、流程图、表格、对比、时间线等页面形态
+  - 三种主题（blueprint/shadcn/paper），均含明暗模式
+  - 支持把草稿转成带旁白的讲解视频页面
+  - 页面为单文件 HTML，无 CDN 依赖，离线可看
 - **亮点**：
-  - 项目方数据：模型输出 token 从 4893 降到 612，约为原来的 1/8
-  - 项目方数据：同样问题耗时从 31 秒降到 12 秒
-  - 项目方数据：账单只降约 15%，因为每轮仍需读取上下文
-- **适合**：常用 Claude Code、Codex、Cursor 等 Agent 做技术解释、方案对比和代码梳理的开发者。
-- **上手**：`npx skills add QingYunA/answer-me-with-html` 需 Node.js 20 以上，安装器会询问装进哪些 Agent；装完无需额外配置。
+  - 项目方数据：同一问题模型输出 token 从 4893 降到 612，约 1/8
+  - 项目方数据：回答耗时从 31 秒降至 12 秒，约快 2.6 倍
+  - 项目方称讲解视频测试约省 18 倍输出 token、快 12 倍
+- **适合**：使用 Claude Code、Codex、Cursor 等 Agent 的开发者，希望把复杂解释、方案对比和代码结构整理成一页可读的 HTML
+- **上手**：`npx skills add QingYunA/answer-me-with-html` 需 Node.js 20+，无需 npm install；安装时选择目标 Agent，支持 70 多种
 
-#### [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) ⭐ 6,110
+#### [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) ⭐ 6,607
 
 > 给编码 Agent 用的音效生成工具，用一句话描述即可渲染出音效代码。
 
@@ -1174,7 +1241,7 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 - **适合**：为游戏、界面、影片写代码的 AI Agent 用户及音效设计相关人员。
 - **上手**：`pip install "earshot @ git+https://github.com/Leonxlnx/earshot"` 需 Python 3.10+，仅合入 CPU；写入 ogg/mp3 等格式需 ffmpeg；PyPI 上的 earshot 是别的项目。
 
-#### [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) ⭐ 5,637
+#### [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts) ⭐ 6,437
 
 > 用 three.js + Remotion 制作竖版动画短片的 Claude 技能包。
 
@@ -1192,8 +1259,9 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 - **适合**：希望用 Claude Code 制作竖版动画故事短片的创作者，需要会用 Node、Python 3、ffmpeg 和 Remotion。
 - **上手**：需手动将仓库复制到 ~/.claude/skills/cartoon-3d-short/，再装 Remotion、@remotion/three、Node、Python 3 和…
 - ⚠️ README 建议故事、角色与配音使用自有内容，参考帧仅限风格学习，但未说明其他使用限制。
+- ⚠️ 快照当日已 36 天未更新（最后推送 2026-11-01）
 
-#### [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) ⭐ 5,517
+#### [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) ⭐ 6,127
 
 > 十一个 Claude 技能，帮你在创业前先用模拟董事会和百人买家面板检验生意。
 
@@ -1212,31 +1280,94 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 - **上手**：`/plugin marketplace add Jakeschincariol/founder-skill` 在 Claude Code 中还需执行 /plugin install founder-skill@founder-skill；工具需 Python 3.8+，无需 pip 安装。
 - ⚠️ 消费者面板为模拟买家，项目方自述结果偏乐观，不能当预测或证言使用
 - ⚠️ 输出不构成财务、法律或税务建议，许可、商标需专业人士确认
-- ⚠️ 快照当日已 54 天未更新（最后推送 2026-10-07）
+- ⚠️ 快照当日已 61 天未更新（最后推送 2026-10-07）
+
+#### [aicodeking/leanrea](https://github.com/aicodeking/leanrea) ⭐ 5,396
+
+> 8 KB 提示词技能，让 Agent 用原生 CLI 工具做逆向工程
+
+- **定位**：替代 REA 的 MCP 方案：不装服务器、不加 207 个工具定义，只用一份 SKILL.md 告诉 Agent 每类目标该跑哪条命令、有哪些坑。Agent 自己调用 asar、otool、nm、jadx 等真实工具。
+- **能做什么**：
+  - 按目标类型路由到最快的 CLI 命令
+  - 覆盖 Electron、Mach-O、Go、Android、WASM 等
+  - 给出可直接粘贴的初步侦察命令
+  - 按 seen/inferred/unknown 标注每条结论
+  - 纯文本，无 skills 支持时可贴进系统提示
+- **亮点**：
+  - 项目方数据：对比 REA 耗时少 38%、成本低 35%、轮次少 56%
+  - 项目方数据：同等准确度，得分 74/75 对 75/75
+  - README 说明该基准仅 3 次重复、单一模型单机，且相对无技能仅快约 19%
+- **适合**：用 Claude Code、Codex、Cursor 等 Agent 做二进制或应用逆向分析、想减少工具上下文开销的开发者。
+- **上手**：`npx skills add aicodeking/leanrea` 基于 skills CLI，会询问安装到哪些 Agent；加 -g 装到用户级，加 -a claude-code -y 免交互。
+- ⚠️ 核心用途是逆向分析第三方二进制与应用，需注意授权和许可条款限制。
+- ⚠️ 快照当日已 49 天未更新（最后推送 2026-10-19）
+
+#### [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) ⭐ 5,107
+
+> 为 AI Agent 提供 Blender 5.x 全流程 3D 工作技能包
+
+- **定位**：把建模、UV、PBR、烘焙、绑定、动画、导出、QA 等 Blender 工作流封装成 Agent Skills，供 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等调用。需 Blender 5.2 LTS 或更新版本。
+- **能做什么**：
+  - 覆盖建模、UV、材质、烘焙、绑定、动画、导出等 29 个技能
+  - 每个脚本都在真实 Blender 中测试过
+  - 可选 Blender MCP：接入则操作已打开的 Blender，不接则后台运行
+  - 支持 Claude Code、Codex、Gemini CLI、Copilot、Cursor 安装
+  - 内置资产 QA 与工作流配方，检查 Z-fighting、法线、权重等
+- **亮点**：
+  - MIT 许可，免费开源
+  - 同一模型同一提示词下提供有/无技能对比页面
+  - 提供 headless Blender 测试与技能规范校验脚本
+- **适合**：使用 AI 编程 Agent 做 3D 资产、游戏美术或 Blender 自动化的开发者与美术人员。
+- **上手**：`npx @el4cteo/blender-skills` 默认装到 Claude Code 与 ~/.agents/skills；加 --agent all 可覆盖全部 Agent，--skills 可只选部分技能。
 
 ### 开发者工具与集成
 
-#### [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) ⭐ 9,143
+#### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) ⭐ 20,236
 
-> 通过 adb 关闭国产安卓系统广告的脚本与桌面客户端
+> 纯 Rust 写的开源参数化 3D CAD，桌面、浏览器和 MCP 三种用法
 
-- **定位**：用 adb 驱动手机，按机型脚本自动进入各厂商系统与 App 设置页，关闭个性化广告、热搜资讯、推广位和营销通知，无需 root，可以用一条命令还原。
+- **定位**：用草图、约束和参数化特征时间线建模，改一个尺寸即可重建整个模型；同一套命令可在桌面端、浏览器、无界面 CLI 和 MCP 服务器上运行。
 - **能做什么**：
-  - 只调用系统与 App 自带的设置开关，不卸载也不停用系统应用
-  - 机型脚本按型号和系统版本存放，版本不匹配时会提示，找不到入口就跳过
-  - 营销通知按渠道关闭，订单、快递、更新类通知保留
-  - 广告组件用 pm suspend 挂起，这一步需要机主同意
-  - 提供 AI 智能体执行、聊天 AI 引导、手动清单、桌面客户端四种用法
+  - 自有约束求解器，支持线、弧、样条、文字和参数驱动的尺寸
+  - 拉伸、旋转、扫掠、放样、圆角、抽壳、钣金、装配等特征
+  - STEP、IGES、3MF、STL、OBJ、glTF 导入导出，URDF 导出
+  - 内置 MCP 服务器，AI Agent 可建模，可选 --connect 驱动运行中的界面
+  - 实验性 WebAssembly 插件运行时，需显式检查并授权后执行
 - **亮点**：
-  - 不 root、不解锁、不刷机，系统更新不受影响
-  - 广告跟踪（OAID）、搜索热榜、负一屏资讯、商店推广位都在处理范围内
-  - README 列出的适配机型约 40 款，覆盖小米、OPPO、vivo、荣耀、魅族等品牌
-- **适合**：使用小米、OPPO、vivo、荣耀、魅族等国产安卓手机，想清理系统广告但不想 root 的用户
-- **上手**：`pip3 install -r requirements.txt` 先装依赖，再用 python3 tool/run.py devices 查看设备与机型脚本；首次需在手机上开启开发者模式和 USB 调试。
-- ⚠️ 挂起广告组件和关闭系统开关可能影响部分系统功能，README 要求改动前先备份
-- ⚠️ 机型与系统版本不匹配时脚本可能点错入口，README 声明使用后果由使用者自行承担
+  - 项目方数据：75/76 个公开参考件的体积、面积、质心、包围盒与解析或 FreeCAD 计算值一致，另一个是已记录 bug
+  - 桌面、浏览器、CLI、MCP 共用同一套命令，脚本即 JSON 命令列表
+  - Apache-2.0 许可，macOS 版已签名公证，Windows 版暂未签名
+- **适合**：需要开源参数化 CAD 的工程师、想用脚本或 AI Agent 批量建模的开发者，以及希望自己构建或扩展 CAD 工具的人。
+- **上手**：`cargo run --release -p solidcraft -- --sample` 从源码构建桌面版并打开示例零件；也可直接在浏览器试用，或下载 Windows、macOS、Linux 安装包。
+- ⚠️ 项目自述处于早期（0.11–0.14 需手动下载更新），只适合简单零件
+- ⚠️ Windows 安装包未签名，SmartScreen 可能告警，需选择“更多信息→仍要运行”
+- ⚠️ 插件接口为实验性 WIT craft:plugin@0.2.0，0.x 版本之间可能不兼容
 
-#### [vercel-labs/ui](https://github.com/vercel-labs/ui) ⭐ 8,071
+#### [wrong-nebula/forma](https://github.com/wrong-nebula/forma) ⭐ 11,869
+
+> 纯 Rust 无头 3D 实体建模引擎，为 AI Agent 提供 CLI、WASM 和 MCP 服务
+
+- **定位**：替代无头 Blender 的建模、布尔与预览流程，用单一纯 Rust 二进制配合声明式 Forma-Pipe 语言、语义选择器和事务化快照，输出 GLB/STEP/3MF 等格式。
+- **能做什么**：
+  - Forma-Pipe 声明式管道语言，用语义选择器代替整数顶点索引
+  - 纯 Rust 多面体网格内核，默认严格流形布尔运算
+  - 零 GPU 四视图 PNG 渲染与带尺寸 SVG 工程图
+  - 内置 MCP 服务，4 个工具，Schema 约 900 token
+  - 纯 Rust 导入导出 GLB、OBJ、STL、STEP、3MF 等格式
+- **亮点**：
+  - 项目方数据：冷启动评估加 GLB 导出比无头 Blender 约快 77–89 倍
+  - 项目方数据：12 模型通过率 95.5%–100%，对照 bpy 为 79.1%
+  - 项目方数据：原生二进制约 1.7–1.8 MB，WASM 约 0.8 MB
+- **适合**：需要用代码自动化生成 3D/CAD 模型的 AI Agent 开发者与工程工具链团队。
+- **上手**：`npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'
+flange = box(4, 2, 0.4)
+  | mat("brushed_steel", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)
+  | cut(cyl(0.5, 1))
+  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])
+section(flange, 0.0)
+EOF` 零安装 WASM 路径，跨平台；也可克隆仓库后 cargo build --release 编译原生二进制。
+
+#### [vercel-labs/ui](https://github.com/vercel-labs/ui) ⭐ 8,709
 
 > 供 AI Agent 构建无头 UI 组件的交互行为库
 
@@ -1253,7 +1384,7 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 - **适合**：使用 AI Agent 开发前端、需要跨框架无头交互组件的前端与设计系统团队
 - **上手**：`npm install @ui-sdk/react @ui-sdk/core` 使用其他框架时把 @ui-sdk/react 换成 @ui-sdk/vue、@ui-sdk/svelte、@ui-sdk/solid 或 @ui-sdk/web
 
-#### [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) ⭐ 7,308
+#### [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) ⭐ 7,707
 
 > 让 Claude 或 Codex 读取代码库，生成可交互的纯英文架构地图。
 
@@ -1271,7 +1402,7 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 - **适合**：用 Claude Code 或 Codex 构建应用、希望看懂代码结构与安全隐患的开发者与团队。
 - **上手**：`claude plugin marketplace add haydenschmitty/floorplan` 需 Node.js 18+ 与 Claude Code；安装后新开会话，对项目说"Make me a floorplan of this app"。
 
-#### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ⭐ 5,004
+#### [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ⭐ 6,881
 
 > 用编码 Agent 把应用中最慢的 5% 热函数改写为 Rust，并验证结果一致
 
@@ -1289,9 +1420,28 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 - **适合**：想用编码 Agent 加速已有应用热点函数的开发者，覆盖 Python、JS/TS、Go、Java 等语言
 - **上手**：`npm i -g @el4cteo/fast-anything` 命令为 fast-anything；移植需先装 Rust，可用 fast-anything doctor 检查环境
 
+#### [shader-effects-inc/shaders](https://github.com/shader-effects-inc/shaders) ⭐ 6,146
+
+> 用 AI 编码助手在画布上设计 WebGPU 特效，再作为组件装进前端项目
+
+- **定位**：Shaders 是桌面端特效设计工具，配合 Claude Code、Cursor 等 MCP 代理在无限画布上生成并调整着色器，成品以普通组件代码写入项目。仓库提供底层 WebGPU 引擎和 200+ 组件，MIT 开源，可脱离应用单独使用。
+- **能做什么**：
+  - WebGPU 渲染引擎，内置 200+ 渐变、噪点、玻璃、金属、模糊、光标特效等组件
+  - 组件支持层叠、混合与遮罩，可通过 npm 包在 React、Vue、Svelte、Solid 中直接使用
+  - MCP 代理连接后可在画布上生成特效，并按所选框架写成组件文件
+  - CLI 可连接代码库，安装、搜索和同步 shader 组件并写入 lock 文件
+  - 用 defineShader 和 WGSL 编写自定义组件，可暴露可调属性
+- **亮点**：
+  - 引擎和全部组件为 MIT 许可，免费使用，无需账号
+  - 无 WebGPU 的浏览器中画布保持透明，页面其余部分不受影响
+  - 桌面应用免费版提供每周 200 次代理编辑，Pro 版解锁无限次与 1000+ 特效库
+- **适合**：需要为网页添加动态视觉特效的前端开发者，以及使用 MCP 编码代理的设计与工程团队
+- **上手**：`npm install shaders` 导入 shader/react 中的 Shader 等组件即可渲染；需要浏览器支持 WebGPU。也可用 npx shaders mcp 连接代理。
+- ⚠️ 桌面应用与 Pro 特效库有独立条款，与仓库的 MIT 许可分开，商用前需核对
+
 ### 安全防护与合规
 
-#### [qybaihe/bla](https://github.com/qybaihe/bla) ⭐ 7,308
+#### [qybaihe/bla](https://github.com/qybaihe/bla) ⭐ 8,416
 
 > 对抗 AI 逆向工程代理的软件加固 MCP 服务器与 CLI
 
@@ -1314,7 +1464,7 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 
 > ⚠️ 渗透测试、漏洞利用、红队等攻击性工具，只能用于自己拥有或获得书面授权的系统，未经授权使用可能违法。
 
-#### [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) ⭐ 26,191
+#### [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) ⭐ 33,696
 
 > 自托管、由 LLM 驱动、带证据留痕的自主渗透测试平台
 
@@ -1334,7 +1484,7 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 - ⚠️ 攻击性安全工具，仅限在获得明确授权的目标上使用。
 - ⚠️ 浏览器扩展会采集会话流量并发送到本地 ARTEX 服务。
 
-#### [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) ⭐ 5,419
+#### [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) ⭐ 6,062
 
 > LLM 多智能体自主渗透测试框架，支持五语言输出
 
@@ -1357,34 +1507,44 @@ cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/` 也可作为插件安�
 
 ### 其他
 
-#### [Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo) ⭐ 10,309
+#### [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) ⭐ 9,447
 
-> 开源自托管的 GEO 研究工具，追踪品牌和多模型在 AI 回答中的可见度
+> 用 ADB 关闭国产安卓系统里的广告、热搜和营销推送，不 root、可还原
 
-- **定位**：输入域名或关键词，调用多个模型进行测试，保存原始回答、引用来源和竞品信息，并支持重复运行与定时监测，数据存放在自己环境中。
+- **定位**：面向国产安卓手机的去广告工具：通过 ADB 操作系统和 App 自带开关，挂起广告组件、关闭营销通知渠道；每条机型脚本按型号和系统版本维护，支持一键还原。也可由 AI 智能体代跑。
 - **能做什么**：
-  - 输入域名后看各模型如何描述产品、点名哪些竞品
-  - 用不含品牌名的关键词测试谁会被 AI 推荐
-  - 保留原始回答、引用和普通链接，失败也记录
-  - 支持多模型与 OpenRouter、直连 API、自定义端点混测
-  - 关键词监测可定时运行并用 Diff View 对比变化（v0.3 Beta）
+  - 不 root、不解锁、不刷机，不卸载或停用系统应用
+  - 按机型脚本自动进入设置页关闭广告、热搜与推广位
+  - 营销通知按渠道关闭，订单、快递等通知保留
+  - 广告组件用 pm suspend 挂起，需机主确认，可还原
+  - 提供 Mac / Windows 桌面客户端和安卓手机版 App
 - **亮点**：
-  - 答案到引用全链路可查，不输出单一黑盒分数
-  - 自带 20 个真实案例，无需安装或 API Key 即可阅读
-  - 每条结果保留端点、模型和搜索设置
-- **适合**：关注 AI 搜索可见度（GEO）的品牌、市场与增长团队，以及希望自托管数据、自行验证结果的开发者。
-- **上手**：`git clone --branch v0.3.2 --depth 1 https://github.com/Albert-Weasker/niubigeo.git
-cd niubigeo
-npm ci
-cp .env.example .env
-npm run server` 需 Node.js 22.13+，在 .env 填 OPENROUTER_API_KEY 后启动，访问 localhost:8787；模型和搜索 API 费用自付。
-- ⚠️ 发送给外部模型 API 的提示词会离开自托管环境，README 明确说明自托管不等于零数据暴露
-- ⚠️ 工作台默认显示视频顾问卡片，点击会跳转第三方外部服务
-- ⚠️ 定时监测需额外运行 monitoring worker 容器
+  - 保留搜索、天气预警、快递提醒、商店安装更新等功能
+  - 覆盖小米、OPPO、vivo、荣耀、华为、魅族、三星等品牌机型
+  - 附带手动清单和聊天 AI 引导等多种用法
+- **适合**：使用国产安卓手机、想减少系统广告与营销推送，又不愿 root 或刷机的用户。
+- **上手**：README 只提供各平台安装包下载，没有安装或运行命令；桌面客户端需先在手机上打开开发者模式和 USB 调试。
+
+#### [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) ⭐ 5,088
+
+> 远程 MCP 服务器精选清单，多为可直接连接的托管 URL 端点
+
+- **定位**：收录由第三方托管的远程 Model Context Protocol 服务器，与本地运行的 stdio 服务器相对；条目按行业分类，重点标注是否需要 OAuth、API Key 或匿名连接。
+- **能做什么**：
+  - 按 40 余个行业与用途分类索引远程 MCP 服务器
+  - 每条标注认证方式：匿名、API Key 或 OAuth
+  - 端点在收录前需通过 MCP initialize 握手
+  - 附 Claude Code、mcp.json、Claude.ai 等连接示例
+  - 带 Glama connector 标记的条目有工具定义质量与健康评分
+- **亮点**：
+  - 区分本地服务器与远程服务器：远程用 URL 分发、Streamable HTTP 传输、由提供方运维更新
+  - 依赖清单内的端点与价格均由第三方提供，项目本身只做索引
+- **适合**：使用 Claude Code、Cursor、VS Code 等 MCP 客户端的开发者，以及寻找现成远程工具接入的 AI Agent 用户
+- **上手**：`claude mcp add --transport http linear https://mcp.linear.app/mcp` 以 Linear 为例，替换为清单中的目标服务器 URL；OAuth 类型首次连接会打开浏览器授权
+- ⚠️ 清单条目由第三方运营，用户数据会发送给对应服务方，需自行评估其隐私与合规性
+- ⚠️ 部分条目为按次付费（x402/USDC）接口，使用前应确认计费方式
 
 ## 已排除（判定与 AI 无关）
-- tangency-labs/solidcraft：一个早期但可用的参数化 CAD 应用，用草图约束和特征时间线建模，同一套命令可在桌面端、浏览器、无头 CLI 和 MCP 服务器上运行。
 - yihui-dev/awesome-opus5-5-videos：收录创作者用 Claude Opus 5.5 让模型以代码形式绘制动画（HTML、Canvas、SVG、Three.js 等）做出的视频，并附上对应提示词或原始发布链接，方便读者复制 prompt 自行尝试。
 - Mak5er/AirCard：基于 airlift AirTraffic 同步漏洞的 macOS 应用，可替换 Apple Wallet 卡片皮肤和锁屏密码键盘主题，无需越狱。
-- omlahore/RemoveMacAI：一个原生 App 加同款 CLI，用来关掉 Apple Intelligence 及其模型，并关闭系统遥测、个性化广告、弹窗和其他应用的更新器；所有改动先预览，且都可撤销。
-- shader-effects-inc/shaders：把 WebGPU 着色器效果封装成声明式组件，可嵌套、混合和遮罩，同一包内为各前端框架提供一致的 props；另配可视化设计编辑器，可导出代码。
+- omlahore/RemoveMacAI：一款原生应用兼命令行工具，默认关闭 Apple Intelligence 并删除其模型、阻止重新下载；其余去臃肿功能需手动开启，所有改动可撤销。

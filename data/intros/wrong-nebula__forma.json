@@ -1,0 +1,27 @@
+{
+  "is_ai_product": true,
+  "category": "开发者工具与集成",
+  "tagline": "纯 Rust 无头 3D 实体建模引擎，为 AI Agent 提供 CLI、WASM 和 MCP 服务",
+  "positioning": "替代无头 Blender 的建模、布尔与预览流程，用单一纯 Rust 二进制配合声明式 Forma-Pipe 语言、语义选择器和事务化快照，输出 GLB/STEP/3MF 等格式。",
+  "features": [
+    "Forma-Pipe 声明式管道语言，用语义选择器代替整数顶点索引",
+    "纯 Rust 多面体网格内核，默认严格流形布尔运算",
+    "零 GPU 四视图 PNG 渲染与带尺寸 SVG 工程图",
+    "内置 MCP 服务，4 个工具，Schema 约 900 token",
+    "纯 Rust 导入导出 GLB、OBJ、STL、STEP、3MF 等格式"
+  ],
+  "highlights": [
+    "项目方数据：冷启动评估加 GLB 导出比无头 Blender 约快 77–89 倍",
+    "项目方数据：12 模型通过率 95.5%–100%，对照 bpy 为 79.1%",
+    "项目方数据：原生二进制约 1.7–1.8 MB，WASM 约 0.8 MB"
+  ],
+  "audience": "需要用代码自动化生成 3D/CAD 模型的 AI Agent 开发者与工程工具链团队。",
+  "quickstart_cmd": "npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF",
+  "quickstart_note": "零安装 WASM 路径，跨平台；也可克隆仓库后 cargo build --release 编译原生二进制。",
+  "risks": [],
+  "readme_sha": "a132d3eeaedc4eec56abe89e08d8eed5f5a6af52",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

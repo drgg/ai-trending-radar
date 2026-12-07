@@ -1,0 +1,7 @@
+{
+ "tagline": "针对 AI 渗透智能体设计的蜜罐，让攻击者在本机容器中触发代码执行",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

@@ -1,28 +1,29 @@
 {
   "is_ai_product": false,
   "category": "其他",
-  "tagline": "关闭并删除 macOS 的 Apple Intelligence，顺带清理遥测、广告与弹窗的 Swift 工具",
-  "positioning": "一个原生 App 加同款 CLI，用来关掉 Apple Intelligence 及其模型，并关闭系统遥测、个性化广告、弹窗和其他应用的更新器；所有改动先预览，且都可撤销。",
+  "tagline": "关闭苹果智能并删除其模型的 macOS 工具，附带可选去臃肿 tweak。",
+  "positioning": "一款原生应用兼命令行工具，默认关闭 Apple Intelligence 并删除其模型、阻止重新下载；其余去臃肿功能需手动开启，所有改动可撤销。",
   "features": [
-    "关闭 Siri、写作工具、Genmoji、ChatGPT 集成等 AI 功能，删除模型并阻止重新下载",
-    "关闭 Mac 分析、个性化广告、Siri 与听写改进等隐私项",
-    "调整 Finder、Dock、输入法、后台更新器和磁盘清理等系统设置",
-    "提供推荐和最大隐私两套预设，改动前逐项显示，支持整体撤销",
-    "支持导出 mobileconfig 配置描述文件，供 MDM 批量部署"
+    "关闭 Siri、写作工具、Genmoji、ChatGPT 等苹果智能功能，可保留要用项",
+    "通过苹果资源服务删除模型，并用配置描述文件阻断再次下载",
+    "可选关闭分析、个性化广告、弹窗及其他应用的后台更新项",
+    "可选清理旧安装包、Xcode 缓存、模拟器等释放磁盘空间",
+    "每条改动先预览，记录原值，可逐项撤销或全部还原"
   ],
   "highlights": [
-    "所有变更记录在 journal.json，revert 可还原到修改前的值",
-    "模型通过 Apple 资产服务移除，并用本地关闭端口阻断重新下载",
-    "不修改 /System、保持 SIP 开启，除检查更新外不发起网络请求"
+    "模型约 13 GB，保留 Siri 也会保留这部分模型（README 数据）",
+    "支持 export 生成 MDM 配置描述文件，可批量部署",
+    "不修改 /System，SIP 保持开启，除检查更新外不发起网络请求"
   ],
-  "audience": "希望去除 macOS 内置 AI 与遥测的 Apple 芯片 Mac 用户，以及需要批量下发配置的 Mac 管理员。",
-  "quickstart_cmd": "brew install omlahore/tap/removemacai",
-  "quickstart_note": "安装后运行 removemacai 查看 Apple Intelligence 状态并关闭；也可用 install.sh 直接运行 CLI。",
+  "audience": "希望关闭 macOS 苹果智能、清理系统预置内容并回收磁盘空间的 Mac 用户与 Mac 管理员。",
+  "quickstart_cmd": "curl -fsSL https://raw.githubusercontent.com/omlahore/RemoveMacAI/main/install.sh | bash -s app",
+  "quickstart_note": "应用未经公证，首次打开需在系统设置 > 隐私与安全性中点仍要打开。",
   "risks": [
-    "关闭 Apple Intelligence 后，依赖端侧模型的应用、快捷指令 Use Model 动作、视觉智能和日历自然语言编辑将不可用"
+    "开启描述文件阻断模型下载后，macOS 更新可能卡住约 2 小时才放弃拉取模型（issue #109），可用 removemacai on 临时绕过。",
+    "在 macOS 27 关闭 Siri 可能影响 Spotlight 的外观、剪贴板历史和换算。"
   ],
-  "readme_sha": "765c74a3c321f1d00794589d19b88515d7001ef4",
-  "generated_at": "2026-11-02",
+  "readme_sha": "ed0b45660099f92dbe7b635716cc36595856b2d9",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

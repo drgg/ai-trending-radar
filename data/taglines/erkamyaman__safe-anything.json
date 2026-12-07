@@ -1,0 +1,7 @@
+{
+ "tagline": "面向代码与 AI 智能体的 Rust 安全审查工具，提供 MCP、插件和 Action",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

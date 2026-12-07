@@ -1,31 +1,30 @@
 {
   "is_ai_product": true,
   "category": "AI 应用产品",
-  "tagline": "中文 AI 绘画参考图库，含姿势、服装、人像三库与角色合成台",
-  "positioning": "把原作者ギア的三个日文 AI 绘画参考站合并并全量汉化，本地镜像 11,568 张图，另提供网页合成台和 ComfyUI 节点。",
+  "tagline": "中文 AI 绘画参考图库，收录姿势、服装、人像三类素材，并附带生图工作台",
+  "positioning": "把原作者ギア、たき AI 发布的三个日文参考图库合并为全中文静态站点，并增加 React 合成台和 ComfyUI 原生节点：从三个库中选人像、服装、姿势，任意组合配置后直接调用图像模型。",
   "features": [
-    "姿势库 1,439 条，每张素体白模对应一张深度图，可一键互换",
-    "服装库 1,407 条、人像库 1,499 条，元数据全部为中文",
-    "合成台可组合人像、服装、姿势，并支持拖拽、粘贴、URL 附加参考图",
-    "可选直连 5 家图像接口，支持后台跨页生成和 IndexedDB 历史",
-    "ComfyUI 插件提供 4 个节点，内置 4,345 条中文弹窗选图器"
+    "姿势库 1,439 条，白模与深度图一键切换；服装库含写实、历代、动漫；人像库 1,499 条",
+    "合成台以三槽位加自定义附加图拼参考图，按 12 种画风生成中文提示词",
+    "内置 Gemini、GPT Image、Qwen、Doubao、本地 ComfyUI 五路图像接口",
+    "ComfyUI 插件提供姿势、服装、人像、三合一配方 4 个节点和弹窗选图器",
+    "静态画廊可离线浏览，界面支持中文、英文、泰文，中文为默认语言"
   ],
   "highlights": [
-    "同时收录白模与深度图，可直接接入 ControlNet Depth",
-    "无需 Python 依赖即可作为 ComfyUI custom_nodes 安装",
-    "提供 8 个 SKILL.md 技能，让 Agent 通过相对路径检索图片"
+    "仓库含约 12,022 张本地图片，可部署到 Cloudflare Workers 或 Pages",
+    "提示词使用全中文元数据，数据标签已从日文翻译，不含日文干扰",
+    "另附 9 个 SKILL.md 形式的 Agent 技能，供 AI 检索三类参考"
   ],
-  "audience": "用 AI 绘画工具或 ComfyUI 制作角色图的创作者，以及需要姿势、服装、人像参考素材的插画与动画工作者",
-  "quickstart_cmd": "cd /path/to/ComfyUI/custom_nodes\ngit clone --depth 1 https://github.com/anhao/ai-pose-gallery-zh.git",
-  "quickstart_note": "重启 ComfyUI 后，右键新建节点，选择「AI角色三合一参考图集」，再点选图器；也可以访问在线演示。",
+  "audience": "使用中文提示词做 AI 人物或角色生成，需要姿势、服装、人像参考图的创作者和 ComfyUI 用户。",
+  "quickstart_cmd": "pnpm install",
+  "quickstart_note": "需要 Node.js 20+ 和 pnpm，装完运行 pnpm dev 打开本地站点；ComfyUI 插件则用 git clone 到 custom_nodes。",
   "risks": [
-    "图库包含 18+ 素体与内衣、性感穿搭内容，README 要求用户自行开启安全模式来屏蔽",
-    "图片版权归原作者ギア所有，README 禁止提取倒卖或付费分发",
-    "README 声明许可证为 NOASSERTION，协议部分内容在摘录中也不完整",
-    "用于真人换脸或 Deepfake 可能涉及肖像权、隐私权等法律问题"
+    "图库含 18+ 人体素体与内衣、性感穿搭参考，默认安全模式（SFW）会隐藏这类内容，README 要求未成年人不得解锁",
+    "图片版权归原作者ギア、たき AI 等所有，仓库仅作翻译整理，README 禁止打包倒卖",
+    "README 声明仅限个人学习、人体动态研究与合法艺术创作，禁止用于违法内容或未经授权的真人换脸"
   ],
-  "readme_sha": "909cca5d15c384ecb69c2470098602ce8a4b59d6",
-  "generated_at": "2026-11-02",
+  "readme_sha": "9b49afe2cf60b833d49a3d03bcb10d0511e03283",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

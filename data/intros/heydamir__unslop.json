@@ -1,25 +1,29 @@
 {
   "is_ai_product": true,
   "category": "Skills 与写作/设计",
-  "tagline": "把 AI 味 UI 改造成有设计感的界面",
-  "positioning": "Claude Code 与 Codex 的 Agent Skill，先找出紫色渐变、光晕、emoji 标签等 AI 风格元素，再从产品出发确定设计方向，按设计师逐轮审查的方式修改界面。",
+  "tagline": "让 Claude Code 等 Agent 把 AI 味界面改造成有设计感的界面",
+  "positioning": "一个面向 Claude Code、Codex 和 Google Antigravity 的 skill，先找出紫色渐变、发光、emoji 标签、口号式文案和间距不齐等“slop”痕迹，再按产品设定方向，逐轮修正界面。",
   "features": [
-    "审计界面并列出每处 AI 风格元素的位置",
-    "从产品推导性格、世界与标志性细节",
-    "按间距、色彩、图标、文案、字体、布局等顺序逐轮修改",
-    "支持 Next.js、React、Vue、Svelte、Tailwind 及原生 HTML/CSS",
-    "仅凭链接即可处理线上页面，可选生成方形短视频"
+    "审计界面并列出每一处 slop 及其位置",
+    "在动手前先给出角色、世界与标志性细节的方向",
+    "按间距、颜色、图标、文案、字体、布局等顺序分轮修改",
+    "可选调用图像服务生成视觉素材，付费前会展示提示词并确认",
+    "可选生成 10 秒以内的方形 story 视频，需 Playwright 与 ffmpeg"
   ],
   "highlights": [
-    "先提出设计方向再动手，可提前调整",
-    "界面已足够好时只给小幅优化建议，不推倒重来"
+    "适配 Next.js、React、Vue、Svelte、Tailwind 或原生 HTML/CSS",
+    "支持仪表盘、应用、落地页，也能处理只有链接的线上站点",
+    "若界面本身已合格，会直接说明并只建议小幅优化"
   ],
-  "audience": "使用 Claude Code 或 Codex 的开发者与设计者，用于整理用 AI 生成的仪表盘、应用和落地页。",
-  "quickstart_cmd": "git clone https://github.com/heydamir/unslop\nmkdir -p ~/.claude/skills && cp -r unslop/skills/unslop ~/.claude/skills/",
-  "quickstart_note": "安装后在 Claude Code 输入 /unslop 加需求；Codex 用 $unslop，也可手动复制到 ~/.agents/skills/。",
-  "risks": [],
-  "readme_sha": "d908769e172a2b57dd9e74451e4ef735ddf53c75",
-  "generated_at": "2026-11-02",
+  "audience": "使用 Claude Code、Codex 或 Antigravity 开发前端、想改善 AI 生成界面观感的开发者与设计师。",
+  "quickstart_cmd": "claude plugin install unslop --marketplace heydamir/unslop",
+  "quickstart_note": "装好后新开 Claude Code 会话，或运行 /reload-plugins，再用 /unslop 指定要改的界面。",
+  "risks": [
+    "许可证为 CC BY 4.0，商用需署名 Damir Sokolovsky 并链接回本仓库。",
+    "使用在线图像生成服务时会向第三方发送产品描述与提示词。"
+  ],
+  "readme_sha": "2b0847d3fc21df01fab61cfb69f6139ecc909fcd",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

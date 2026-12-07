@@ -1,0 +1,7 @@
+{
+ "tagline": "给 Coding Agent 用的 UI 技能包，用一条命令安装并生成界面与设计产物",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

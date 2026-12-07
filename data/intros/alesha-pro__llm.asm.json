@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "本地推理与模型",
+  "tagline": "纯汇编写的裸机 UEFI AI 操作系统与 GPU 推理引擎",
+  "positioning": "不用 Linux、CUDA、NVIDIA 驱动和 libc，从 UEFI 直接启动到 RTX 3090，在裸机上运行 Qwen4-35B-A3B，并让模型在 Ring-0 中编写、编译、热重载 C 应用。",
+  "features": [
+    "纯 x86-64 NASM 与手写 SM86 SASS，从 UEFI 直接初始化 GPU",
+    "在单张 RTX 3090 上以 64K 上下文运行 Qwen4-35B-A3B，占 22 GB 显存",
+    "内置 Tiny C 编译器与 16 槽 RAM-FS，可在 Ring-0 编译并热重载应用",
+    "左右分屏 UI，生成 token 时右侧应用仍以约 22 Hz 刷新",
+    "纯汇编 e1000 网络栈在 :8080 提供 OpenAI 兼容 HTTP/SSE 接口"
+  ],
+  "highlights": [
+    "项目方数据：短上下文解码 145–150 tok/s，峰值 153.5 tok/s（MTP K=1）",
+    "项目方数据：pp512 预填充 3,093 tok/s，12.2K 上下文解码 134.8 tok/s",
+    "项目方数据：Linux 静态 ELF 对比 llama.cpp 解码 +46.3%、预填充 +9.8%"
+  ],
+  "audience": "想了解裸机 GPU 推理、汇编与操作系统内核开发的底层技术爱好者，需要 RTX 30 系显卡。",
+  "quickstart_cmd": "make -C 00-engine/baremetal iso GGUF=/path/to/Qwen4-35B-A3B-UD-IQ4_XS.gguf PLE_GGUF=/path/to/Qwen4-35B-A3B-PLE.gguf TARGET=nvidia-ga10x ISO_OUT=llm-asm-qwen4.iso",
+  "quickstart_note": "先装 nasm、binutils、dosfstools、mtools、xorriso、python3，再克隆仓库；需自备 GGUF 与 PLE 分片文件。",
+  "risks": [
+    "README 称在 :8080 提供 HTTP API，未说明鉴权；部署到可被他人访问的网络前需自行评估。"
+  ],
+  "readme_sha": "4e3f23adf23bfb7c842362fca9da2975db8815e6",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

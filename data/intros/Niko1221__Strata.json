@@ -1,0 +1,27 @@
+{
+  "is_ai_product": true,
+  "category": "本地推理与模型",
+  "tagline": "面向消费级硬件的本地大模型推理引擎，支持 Windows、Linux 与 Mac。",
+  "positioning": "Strata 是 MIT 许可的开源推理引擎，自带一键安装的桌面应用和终端应用，支持 NVIDIA、AMD、Intel、Apple Silicon 等消费级硬件，无需账号即可本地运行大模型，并可通过 OpenAI/Anthropic 兼容 API 接入编码工具。",
+  "features": [
+    "桌面应用一键安装，首次启动自动下载对应显卡的引擎",
+    "提供 Strata Compact/Balanced/Ultra 等量化模型包，最低 6 GiB 显卡可起步",
+    "终端运行 strata launch 交互式下载并启动模型",
+    "支持 NVIDIA RTX 20–50、AMD RX 7000/9000、Intel Arc、Apple Silicon 等",
+    "strata connect 输出 Claude Code、Codex CLI 等工具的接入配置"
+  ],
+  "highlights": [
+    "MIT 开源，无需账号，模型与数据留在本地",
+    "兼容 OpenAI 与 Anthropic 接口，可直接接现有编码工具",
+    "未指定硬件时同一模型包随显存增加提升速度"
+  ],
+  "audience": "希望在自有消费级硬件上本地跑大模型、并接入编码助手的开发者与个人用户。",
+  "quickstart_cmd": "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh",
+  "quickstart_note": "Linux/Mac 安装后运行 strata launch，按提示下载并启动模型；Windows 使用 README 提供的 PowerShell 脚本，装后需新开终端。",
+  "risks": [],
+  "readme_sha": "c4b8cf77b7048c6613fa819a83ba19b9ec749d90",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

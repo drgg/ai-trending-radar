@@ -1,28 +1,28 @@
 {
-  "is_ai_product": false,
+  "is_ai_product": true,
   "category": "开发者工具与集成",
-  "tagline": "面向 React、Vue、Svelte、Solid 和 JS 的 WebGPU 效果组件库",
-  "positioning": "把 WebGPU 着色器效果封装成声明式组件，可嵌套、混合和遮罩，同一包内为各前端框架提供一致的 props；另配可视化设计编辑器，可导出代码。",
+  "tagline": "用 AI 编码助手在画布上设计 WebGPU 特效，再作为组件装进前端项目",
+  "positioning": "Shaders 是桌面端特效设计工具，配合 Claude Code、Cursor 等 MCP 代理在无限画布上生成并调整着色器，成品以普通组件代码写入项目。仓库提供底层 WebGPU 引擎和 200+ 组件，MIT 开源，可脱离应用单独使用。",
   "features": [
-    "200+ 效果组件，渐变、噪声、玻璃、金属、光效、扭曲、过渡、模糊、光标效果",
-    "同一包提供 React、Vue、Svelte、Solid、JavaScript 入口，props 一致",
-    "TypeScript 编写，支持响应式更新与 SSR",
-    "CLI 连接账号后，把设计好的效果写入项目并保持同步",
-    "defineShader 加 WGSL 自定义组件，可选 std 原语组合（实验性）"
+    "WebGPU 渲染引擎，内置 200+ 渐变、噪点、玻璃、金属、模糊、光标特效等组件",
+    "组件支持层叠、混合与遮罩，可通过 npm 包在 React、Vue、Svelte、Solid 中直接使用",
+    "MCP 代理连接后可在画布上生成特效，并按所选框架写成组件文件",
+    "CLI 可连接代码库，安装、搜索和同步 shader 组件并写入 lock 文件",
+    "用 defineShader 和 WGSL 编写自定义组件，可暴露可调属性"
   ],
   "highlights": [
-    "设计编辑器可把组件树导出为对应框架代码，免费（需账号）",
-    "提供 Agent skill 与 MCP server，可让编码 Agent 查找、安装、修改效果",
-    "引擎与 npm 包为 MIT 许可，编辑器与预设另按平台条款"
+    "引擎和全部组件为 MIT 许可，免费使用，无需账号",
+    "无 WebGPU 的浏览器中画布保持透明，页面其余部分不受影响",
+    "桌面应用免费版提供每周 200 次代理编辑，Pro 版解锁无限次与 1000+ 特效库"
   ],
-  "audience": "需要在前端项目里加高质量视觉效果的前端开发者与设计工程师",
+  "audience": "需要为网页添加动态视觉特效的前端开发者，以及使用 MCP 编码代理的设计与工程团队",
   "quickstart_cmd": "npm install shaders",
-  "quickstart_note": "从 shaders/react、shaders/vue 等子路径导入 Shader 及效果组件；CLI 可用 npx shaders 运行",
+  "quickstart_note": "导入 shader/react 中的 Shader 等组件即可渲染；需要浏览器支持 WebGPU。也可用 npx shaders mcp 连接代理。",
   "risks": [
-    "编辑器、预设及其他平台功能不受 MIT 许可覆盖，适用 shaders.com 自身条款，Pro 功能需付费"
+    "桌面应用与 Pro 特效库有独立条款，与仓库的 MIT 许可分开，商用前需核对"
   ],
-  "readme_sha": "ff7c236c8825ee7d2c96b9e85a501dec38caf454",
-  "generated_at": "2026-11-02",
+  "readme_sha": "9bceb248121443b0e90abb493c3c9d17a0c4415a",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

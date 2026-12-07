@@ -1,0 +1,28 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "把本地编程 Agent 变成 AI 游戏工作室，可做 3D 游戏和竖屏小游戏",
+  "positioning": "开源游戏 Agent 框架，接入 Claude Code、Codex、DeepSeek 等本地 Agent，用一条提示词完成 3D 游戏或小游戏的构建、验证与变现发布，并支持一键 Remix 内置模板。",
+  "features": [
+    "Agent 可驱动全栈 3D 玩法、美术、音乐与配音",
+    "内置 25 个可玩模板，含完整 HTML5/Three.js 源码",
+    "一键 Remix 与换皮：保留玩法，替换角色与画风",
+    "自动逻辑校验、平衡模拟、无头试玩与封面生成",
+    "发布到 9 个游戏平台，或导出 9:16 可玩广告",
+    "BYOA + BYOK：自带 Agent 和 API Key"
+  ],
+  "highlights": [
+    "支持 22 种本地编程 Agent，可自选模型与 API Key",
+    "内置 25 个模板，16:9 与 9:16 各覆盖多种品类",
+    "已打通 TapTap、微信、抖音、Telegram、itch.io 等发布渠道"
+  ],
+  "audience": "希望用 AI Agent 快速做 3D 游戏、小游戏或可玩广告的独立开发者、游戏美术和小团队。",
+  "quickstart_cmd": "npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame",
+  "quickstart_note": "该命令用于安装 Skill。本地 Studio 需运行源码：Git LFS 克隆后用 Node.js 22.18+ 执行 npm ci、npm run build:studio、npm start。",
+  "risks": [],
+  "readme_sha": "49f0285963a7d8c77b8166e394095130e90977f1",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

@@ -1,30 +1,30 @@
 {
   "is_ai_product": true,
   "category": "Agent 平台与基础设施",
-  "tagline": "在 Mac 刘海和手机端实时监控并审批 AI 编程 Agent 会话的桌面伴侣",
-  "positioning": "把 Claude Code、Codex、Cursor、Gemini CLI 等 Agent 的会话状态、文件改动和权限请求收进 Mac 刘海（Windows/Linux 为屏幕顶部），并延伸到 iPhone、Android 的锁屏与小组件上，让你不离开当前工作就能批准或回答问题。",
+  "tagline": "栖身 Mac 刘海与 iPhone 的 AI 编码 Agent 监控与审批小助手",
+  "positioning": "Coucou 在 Mac 刘海（Windows/Linux 为屏幕顶部、手机上为锁屏与灵动岛）显示 Claude Code、Codex、Cursor、Gemini CLI 等 Agent 的实时会话，可直接审批权限请求、回答提问、跳转对应终端，并附带听写、笔记与记忆功能。",
   "features": [
-    "刘海内实时展示各 Agent 会话读取、编辑、执行的内容和完整 diff",
-    "在刘海或锁屏直接 Allow / Deny / Always，并回答 AskUserQuestion 选项",
-    "一键跳到会话对应的终端窗口（macOS）",
-    "内置多供应商聊天，可用自己的 API Key 或已有订阅",
-    "附带离线听写、通话转写、邮件、集成和加密货币行情等小组件"
+    "实时展示各编码 Agent 的会话、文件改动与 +N −M 行数，可点开看 diff",
+    "在刘海里 Allow/Deny/Always 审批 Claude Code 权限，并回答 AskUserQuestion 选项",
+    "按住快捷键说话，松开即在任意应用粘贴文字，可选 Parakeet 离线识别",
+    "Notetaker 录麦克风与系统声音，生成逐人转录、摘要与待办",
+    "Mochis 小 Agent 基于记忆在仓库副本中产出草稿 PR、评审或回复，需你点击才发出"
   ],
   "highlights": [
-    "开源 MIT 版本，对标只展示不开放的刘海伴侣应用",
-    "iPhone 端用 Live Activity、灵动岛和可操作通知接力审批，每次 Allow 需 Face ID",
-    "无遥测无账号，密钥存系统钥匙串，数据仅发给用户接入的服务"
+    "Mac 端全部功能免费开源（MIT），另有每月 9 美元的 Coucou Cloud 让 Mochis 在 Mac 休眠时继续工作",
+    "项目方数据：Parakeet 离线听写支持 25 种语言，模型约 650 MB，仅 Apple 芯片",
+    "记忆与统计只存本机，Coucou Cloud 使用你自己的 Anthropic Key"
   ],
-  "audience": "同时运行多个 AI 编程 Agent、希望随时掌握进度并快速授权的 Mac 开发者，以及想在手机上继续盯会话的人。",
-  "quickstart_cmd": "",
-  "quickstart_note": "",
+  "audience": "日常使用 Claude Code、Codex、Cursor 等命令行/编辑器 AI Agent 的 Mac 开发者，也会用到 iPhone/Android 端。",
+  "quickstart_cmd": "npm install -g coucou-brain",
+  "quickstart_note": "这是记忆功能的可选组件，安装后运行 brain index 建立索引；应用本身从 GitHub 或官网下载安装。",
   "risks": [
-    "通过终端 CLI 订阅登录方式聊天，属于对第三方 AI 服务账号的自动化调用，可能触及服务条款",
-    "通话录制需自行告知参与者，否则涉及隐私与当地录音法规",
-    "语音助手模式下仅说话内容和相关数据会发送给 Anthropic"
+    "Mochis 通过 Claude 订阅运行并产出 PR/评审/回复，虽有点击确认，仍可能改动你的仓库，建议先用独立副本或分支。",
+    "应用含加密资产组合、邮件与 Stripe 等集成，开启后会把对应账户数据接入本地应用。",
+    "Notetaker 录音前需告知通话参与者，否则可能涉及当地录音法规。"
   ],
-  "readme_sha": "0fcb7e258ba50436a36719fd4f31e96fceb7ca32",
-  "generated_at": "2026-11-02",
+  "readme_sha": "f14c5cdace840f10027fd6b7d358fac29044a1a0",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

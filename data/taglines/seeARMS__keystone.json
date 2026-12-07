@@ -1,0 +1,7 @@
+{
+ "tagline": "自托管的 UniFi Protect 虚拟 AI Key，用本地模型实现事件描述与识别",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

@@ -1,0 +1,7 @@
+{
+ "tagline": "完全由 LLM 编写的 arm64 Rust 桌面操作系统实验，零依赖、内核极小",
+ "is_ai_product": false,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

@@ -1,28 +1,28 @@
 {
   "is_ai_product": true,
   "category": "编程 Agent 与运行框架",
-  "tagline": "Z.ai 推出的 AI 编程工作台，含桌面端、Web 端和终端 Agent。",
-  "positioning": "ZCode 是 AI 编程工作台，提供桌面应用、浏览器界面和终端 Agent；本仓库包含客户端、后端服务、共享 UI，以及 Agent CLI 与运行时源码。",
+  "tagline": "Z.ai 的 AI 编程工作台，含桌面端、Web 界面和终端 Agent。",
+  "positioning": "同一套 Agent 运行时提供三种入口：Electron 桌面应用、浏览器 Web 界面和终端 TUI；仓库包含客户端、后端服务、共享 UI 以及 Agent CLI 与运行时源码。",
   "features": [
-    "桌面版基于 Electron，另有 Web 客户端",
-    "命令行版 zcode 统一启动 TUI、Web 与 Agent",
-    "支持 SSH/WSL 远程项目，资源经 SFTP 上传",
-    "提供 UI Plugin 机制与 Excalidraw 示例",
-    "workspace 拆分桌面、Web、服务端与共享 UI"
+    "桌面 Electron 应用，默认使用生产服务配置",
+    "Web 开发模式同时启动前端 5173 与后端 3030",
+    "命令行版 zcode 默认进 TUI，加 --web 启动网页界面",
+    "支持 SSH/WSL 远程工作区，资源经 SFTP 上传",
+    "UI Plugin 机制，官方给出 Excalidraw 画布协作示例"
   ],
   "highlights": [
-    "命令行版默认监听 127.0.0.1，可选 --web 启动浏览器界面",
-    "监听非本机地址时默认生成访问令牌，可用 --no-token 关闭",
-    "Agent CLI 与运行时源码随仓库一并克隆，无需单独初始化"
+    "命令行版 zcode 在本机运行，无需 Electron",
+    "Web 模式默认监听 127.0.0.1，监听非本机地址时默认生成访问令牌",
+    "CLI 与运行时源码以普通目录随仓库克隆，无需 submodule"
   ],
-  "audience": "想本地开发和二次构建 AI 编程 Agent 客户端的开发者，需熟悉 Node.js、pnpm 与 Electron。",
+  "audience": "想在桌面、浏览器或终端里用 AI 写代码的开发者，以及需要改源码或开发插件的贡献者。",
   "quickstart_cmd": "pnpm bootstrap",
-  "quickstart_note": "需先准备 Git、Node.js 24.14.0 和 pnpm 10.33.2，命令在仓库根目录执行。",
+  "quickstart_note": "需先准备 Git、Node.js 24.14.0 和 pnpm 10.33.2，命令在仓库根目录执行；之后可用 pnpm dev:desktop。",
   "risks": [
-    "命令行 Web 模式可用 --no-token 关闭认证，README 说明监听非本机地址时才默认生成令牌，局域网暴露前需自行确认访问控制。"
+    "Web 模式可通过 --no-token 或 --host 0.0.0.0 关闭或削弱访问令牌认证，暴露到局域网前需自行确认。"
   ],
-  "readme_sha": "eb3271ca363cd4256df20fcd67405814a355ee6c",
-  "generated_at": "2026-11-02",
+  "readme_sha": "0222480a0dd498ac18dd0ab97dafeb81ffcdfaa6",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

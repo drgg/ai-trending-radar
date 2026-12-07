@@ -1,0 +1,7 @@
+{
+ "tagline": "把 MCP 服务器挂载为只读文件系统，供开发者用 Unix 工具读取资源与执行工具",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-07",
+ "model": "deepseek-flash"
+}

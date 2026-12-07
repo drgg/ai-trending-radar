@@ -1,28 +1,26 @@
 {
   "is_ai_product": true,
   "category": "AI 应用产品",
-  "tagline": "把文案做成带画面与配音的 AI 短视频与分集漫剧",
-  "positioning": "自托管的 AI 视频创作平台，分步完成文案、分镜、生图、图生视频和合成，漫剧与短视频共用同一套生成能力。",
+  "tagline": "把文案变成能播的 AI 漫剧和 AI 短视频平台",
+  "positioning": "自托管的 AI 视频创作平台，两条产品线：AI 漫剧从大纲到分集成片，AI 短视频从文案到分镜、生图、图生视频再到合成，共用同一套生成能力。",
   "features": [
-    "AI 短视频分步创作：文案、分镜、生图、镜头视频、合成预览",
-    "AI 漫剧从大纲到分集成片，角色与场景资产可复用",
-    "默认 9:16 竖屏、约 60 秒，可选静图加 TTS 配音成片",
-    "每阶段停下等待人工检查，支持单镜预览与重生",
-    "管理后台配置模型路由，可选开启计费"
+    "短视频默认 3D 动画画风、9:16 竖屏、约 60 秒，可选静图成片",
+    "分阶段创作，每步停下等用户检查再启动下一步",
+    "漫剧按大纲/剧本解析分镜，角色、场景、道具资产可复用",
+    "管理后台配置模型路由，可选开启计费，默认关闭",
+    "Docker 拉公开镜像一键启动全栈"
   ],
   "highlights": [
-    "镜像托管在公开 ACR 命名空间，拉取无需登录",
-    "进程内任务平台，无需单独部署 Celery Worker",
-    "填 ARK_MOCK=true 可在无 Key 时先看界面"
+    "两条产品线共用一套生成能力与上游模型",
+    "进程内任务平台，无需单独 Celery Worker",
+    "管理员可在后台换 Key 与模型，不必改代码"
   ],
-  "audience": "需要批量制作投放短片、漫剧分集的创作者和小团队，以及希望自托管视频生成平台的开发者。",
+  "audience": "需要批量产出营销短片或短剧、愿意自托管并自备 TokenFree API Key 的团队和个人。",
   "quickstart_cmd": "docker compose --env-file deploy/.env.docker up -d",
-  "quickstart_note": "先克隆仓库并把 deploy/.env.docker.example 复制为 deploy/.env.docker，至少修改数据库密码、SECRET_KEY 和 API Key。",
-  "risks": [
-    "README 提示生产环境须立刻更换默认密钥，并不要把示例密码直接用于部署。"
-  ],
-  "readme_sha": "3d942b632f2e5a97ea417c5a166426848fd187aa",
-  "generated_at": "2026-11-02",
+  "quickstart_note": "先克隆项目并复制 deploy/.env.docker.example，至少改数据库密码、SECRET_KEY 和 API Key；无 Key 可设 ARK_MOCK=true 只看界面。",
+  "risks": [],
+  "readme_sha": "1394d12042b7c538a4ba5d20860850e0b35b661a",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

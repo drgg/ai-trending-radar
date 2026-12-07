@@ -1,31 +1,31 @@
 {
   "is_ai_product": true,
   "category": "AI 应用产品",
-  "tagline": "DeepSeek Harness 的 Android 客户端，手机本机运行或远程遥控电脑上的 DSH",
-  "positioning": "基于 DeepSeek Harness 的第三方 Android 客户端，社区开发，非官方。手机上跑 DSH 引擎，也可通过 SSH 或 DSHarness Remote 连接电脑、服务器上的 DSH。",
+  "tagline": "DeepSeek Harness 的安卓手机客户端，可本机运行也能连电脑",
+  "positioning": "基于开源 DeepSeek Harness 的第三方 Flutter 客户端：Android 版已发布，可在 App 内安装 Ubuntu、Node.js 与 DSH 运行环境，也能通过 SSH 或 DSHarness Remote 连接电脑、服务器上的 DSH；iOS 版仍在开发中。",
   "features": [
-    "App 内装 Ubuntu、Node.js 与 DSH 环境，免 Root 免 Termux",
-    "通过 SSH 或 DSHarness Remote 连接远程 DSH",
-    "聊天界面支持切换模型、图片、语音与工具审批",
-    "支持适配 DSH Go 的原生工具卡、表单、面板插件",
-    "开启权限后可由本机引擎读取屏幕、点按和输入"
+    "本机运行：App 内装 Ubuntu、Node.js 与 DSH，无需 Root 或 Termux",
+    "远程连接：通过 SSH 或 DSHarness Remote 使用电脑上的 DSH",
+    "聊天支持切换模型、图片、语音输入与工具审批",
+    "可选开启手机操控：读取屏幕、点按和输入，可随时停止",
+    "提供插件 SDK、示例与原生工具卡界面"
   ],
   "highlights": [
-    "本机运行需预留约 1 GB 空间，仅连远程可跳过安装",
-    "分享链接端到端加密，密钥只在链接里",
-    "可选手机操控遇付款、密码、验证码交还用户"
+    "Android 8.0 及以上，Release 提供 arm64 与 x64 安装包",
+    "代码 AGPL-3.0，sdk/ 与 examples/ 为 MIT，名称与吉祥物不在授权内",
+    "默认开启匿名使用统计，可在首次引导或设置中关闭"
   ],
-  "audience": "需要在 Android 手机上运行或遥控 DeepSeek Harness 的用户；插件作者可用仓库内 SDK 与示例开发原生界面。",
+  "audience": "想在手机上使用 DeepSeek Harness 或从手机遥控电脑上 DSH 的开发者和 AI 用户，需要 Android 8.0 以上设备。",
   "quickstart_cmd": "",
-  "quickstart_note": "从 GitHub Releases 或官网下载对应架构 APK 侧载，需 Android 8.0 及以上，首次启动选择本机安装或连接远程主机。",
+  "quickstart_note": "从 GitHub Releases 或官网下载对应架构 APK 侧载安装，首次启动选择本机安装运行环境或连接远程主机。",
   "risks": [
-    "开启手机操控后，任务所需的屏幕文字可能发送给模型，支持看图的模型还可能收到截图",
-    "“发送匿名使用统计”默认开启，需在首次引导或设置中手动关闭",
-    "仅以 APK 侧载为目标，非 Google Play 发布配置，release 本地构建默认用 debug 签名",
-    "名称、标识与吉祥物不在 AGPL 授权范围内，另有 ASSETS.md 使用条款"
+    "开启手机操控后，任务所需的屏幕文字或截图会发送给你配置的模型提供方",
+    "本机或远程主机上的命令、文件修改与手机操控可能造成数据丢失、隐私泄露或设备与资金损失，README 建议保留默认保护、只授予必要权限",
+    "默认开启匿名使用统计，需手动关闭",
+    "非官方社区项目，与 DeepSeek 无关联，模型请求按你选择的提供方计费"
   ],
-  "readme_sha": "95505400fc9ece987c79b906f117e3569d5a018d",
-  "generated_at": "2026-11-02",
+  "readme_sha": "493b6ea24eaa454df99fc88cf940c7c7cd0e8cf5",
+  "generated_at": "2026-12-07",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

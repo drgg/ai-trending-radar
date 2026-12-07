@@ -6,13 +6,14 @@
 
 ## 最新一期
 
-- [网页](https://drgg.github.io/ai-trending-radar/): 第 11 期 · 2026-11-30：新上榜 10 · 移出 6，收录 63 个项目
+- [网页](https://drgg.github.io/ai-trending-radar/): 第 12 期 · 2026-12-07：新上榜 10 · 移出 2，收录 71 个项目
 - [Markdown 版](https://drgg.github.io/ai-trending-radar/latest.md): 同一期的纯文本，适合直接交给模型阅读
 - [价值分析](https://drgg.github.io/ai-trending-radar/analysis.html): 用公开规则给本期项目打分（需求、采用、维护、可用、风险），先给最值得看的结论
 - [Atom 订阅](https://drgg.github.io/ai-trending-radar/feed.xml): 最近 20 个正式期，每期附近期趋势、本期变化和升星榜摘要
 
 ## 往期
 
+- [第 12 期 · 2026-12-07](https://drgg.github.io/ai-trending-radar/archive/2026-12-07.html): 收录 71 个项目
 - [第 11 期 · 2026-11-30](https://drgg.github.io/ai-trending-radar/archive/2026-11-30.html): 收录 63 个项目
 - [第 10 期 · 2026-11-23](https://drgg.github.io/ai-trending-radar/archive/2026-11-23.html): 收录 59 个项目
 - [第 9 期 · 2026-11-16](https://drgg.github.io/ai-trending-radar/archive/2026-11-16.html): 收录 56 个项目

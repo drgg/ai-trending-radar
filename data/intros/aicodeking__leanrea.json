@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "8 KB 提示词技能，让 Agent 用原生 CLI 工具做逆向工程",
+  "positioning": "替代 REA 的 MCP 方案：不装服务器、不加 207 个工具定义，只用一份 SKILL.md 告诉 Agent 每类目标该跑哪条命令、有哪些坑。Agent 自己调用 asar、otool、nm、jadx 等真实工具。",
+  "features": [
+    "按目标类型路由到最快的 CLI 命令",
+    "覆盖 Electron、Mach-O、Go、Android、WASM 等",
+    "给出可直接粘贴的初步侦察命令",
+    "按 seen/inferred/unknown 标注每条结论",
+    "纯文本，无 skills 支持时可贴进系统提示"
+  ],
+  "highlights": [
+    "项目方数据：对比 REA 耗时少 38%、成本低 35%、轮次少 56%",
+    "项目方数据：同等准确度，得分 74/75 对 75/75",
+    "README 说明该基准仅 3 次重复、单一模型单机，且相对无技能仅快约 19%"
+  ],
+  "audience": "用 Claude Code、Codex、Cursor 等 Agent 做二进制或应用逆向分析、想减少工具上下文开销的开发者。",
+  "quickstart_cmd": "npx skills add aicodeking/leanrea",
+  "quickstart_note": "基于 skills CLI，会询问安装到哪些 Agent；加 -g 装到用户级，加 -a claude-code -y 免交互。",
+  "risks": [
+    "核心用途是逆向分析第三方二进制与应用，需注意授权和许可条款限制。"
+  ],
+  "readme_sha": "4b1e427f8f3974560fe09a624b14a5f55117eb78",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

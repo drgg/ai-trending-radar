@@ -1,0 +1,32 @@
+{
+  "is_ai_product": true,
+  "category": "Agent 平台与基础设施",
+  "tagline": "AI API 中转站的公开榜单，附一键切换客户端配置的工具",
+  "positioning": "把多家 AI API 中转站的可用率、稳定性、延迟和价格汇总成榜单，并提供 Folkbench Switch，用于在本地切换 Claude Code、Codex、Gemini CLI 的中转线路配置。浏览官网无需注册。",
+  "features": [
+    "按模型对比中转站的可用率、稳定性、延迟与成本",
+    "每日发布榜单公开快照，附样本数与单价",
+    "提供降智监控探针，记录中转站结果",
+    "可用自己的 Key 检测单个中转接口，报告仅自己可见",
+    "Folkbench Switch 本地切换 Claude Code、Codex、Gemini CLI 配置"
+  ],
+  "highlights": [
+    "README 说明榜单排序含合作等级与运营加权，不是纯性能排名",
+    "可比较相同任务在中转站与官方接口上的模型是否降级",
+    "快照标注归档日期与发布时刻，注明并非原始运行记录"
+  ],
+  "audience": "经常使用 Claude Code、Codex、Gemini CLI，想比较各家中转站线路的质量和价格，或需要在小额试用前先了解情况的开发者",
+  "quickstart_cmd": "",
+  "quickstart_note": "",
+  "risks": [
+    "README 建议不要大额充值，并提示中转站存在跑路、退款受阻等风险",
+    "提交内容会经过中转站，使用前需确认数据保留和处理条款",
+    "榜单排序包含合作档位与运营加权，读者需自行判断推荐的中立性",
+    "仓库许可证为 NOASSERTION，使用条款不明确"
+  ],
+  "readme_sha": "8389efd184c11485f452647a3184d876f9622f62",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

@@ -1,0 +1,27 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "为 AI Agent 提供 Blender 5.x 全流程 3D 工作技能包",
+  "positioning": "把建模、UV、PBR、烘焙、绑定、动画、导出、QA 等 Blender 工作流封装成 Agent Skills，供 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等调用。需 Blender 5.2 LTS 或更新版本。",
+  "features": [
+    "覆盖建模、UV、材质、烘焙、绑定、动画、导出等 29 个技能",
+    "每个脚本都在真实 Blender 中测试过",
+    "可选 Blender MCP：接入则操作已打开的 Blender，不接则后台运行",
+    "支持 Claude Code、Codex、Gemini CLI、Copilot、Cursor 安装",
+    "内置资产 QA 与工作流配方，检查 Z-fighting、法线、权重等"
+  ],
+  "highlights": [
+    "MIT 许可，免费开源",
+    "同一模型同一提示词下提供有/无技能对比页面",
+    "提供 headless Blender 测试与技能规范校验脚本"
+  ],
+  "audience": "使用 AI 编程 Agent 做 3D 资产、游戏美术或 Blender 自动化的开发者与美术人员。",
+  "quickstart_cmd": "npx @el4cteo/blender-skills",
+  "quickstart_note": "默认装到 Claude Code 与 ~/.agents/skills；加 --agent all 可覆盖全部 Agent，--skills 可只选部分技能。",
+  "risks": [],
+  "readme_sha": "5d16ca59f5ca145024f1eb5e56ab2b4121bc118b",
+  "generated_at": "2026-12-07",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}
