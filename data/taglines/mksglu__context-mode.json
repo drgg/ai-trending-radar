@@ -1,6 +1,7 @@
 {
- "tagline": "通过MCP和钩子压缩工具输出、持久化会话记忆，优化AI编程Agent上下文窗口",
+ "tagline": "本地插件，将工具输出隔离出编码代理上下文窗口以省 token",
  "is_ai_product": true,
- "generated_at": "2026-10-22",
- "model": "claude-sonnet-5"
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
 }

@@ -1,0 +1,26 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "一个 Claude Code 技能：把任何机械做成可拆解的 3D 模拟器。",
+  "positioning": "向 Claude Code 用自然语言描述一台机器，它会把机器做成单个离线 HTML 页面：机器在中央运行，周围面板显示真实数值，可点开部件查看，无人操作时页面会自动演示。",
+  "features": [
+    "Claude 生成单页离线 HTML 3D 模拟器，three.js 与字体内联",
+    "面板读真实数值，按钮打开工作部件，闲置时自动巡游",
+    "内置 v8、塞斯纳、沙滩怪兽三台完整机器示例",
+    "capture.mjs 可逐帧渲染 60fps mp4 与截图审阅页",
+    "程序化音效按时间轴合成，响度统一为 -14 LUFS"
+  ],
+  "highlights": [
+    "基于 whaleyxbt/claude-motion（MIT）的运行时、录屏与音效引擎",
+    "示例与成品均为离线 HTML，可直接打开"
+  ],
+  "audience": "想用 Claude Code 学习机械原理、做交互式教学或可视化演示的开发者和教师。",
+  "quickstart_cmd": "npx skills add elvarofficial/teardown -g -a claude-code",
+  "quickstart_note": "安装后在目录内执行 npm install && npx playwright install chromium；需 Node.js 20+。",
+  "risks": [],
+  "readme_sha": "ba138fb0f6cfd3cd62ac5ed021e2c16374dad645",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

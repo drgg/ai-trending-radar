@@ -1,26 +1,26 @@
 {
   "is_ai_product": true,
   "category": "Skills 与写作/设计",
-  "tagline": "244 个代码化像素特效，附一个 Claude Code 技能用于自制",
-  "positioning": "一套纯代码实现的像素艺术特效库，按特效分目录存放，可直接在浏览器游戏里调用，也可导出精灵表；附带一个 Claude Code 技能，用于查找、导出和新建特效。",
+  "tagline": "244 个纯代码像素特效库，附 Claude Code 技能生成新特效",
+  "positioning": "pixelfx 提供 244 个像素风特效与动画，每个都由一小段 JavaScript 代码实现，可在浏览器游戏里实时播放，也可导出精灵表给任意引擎；另附一个 Claude Code 技能，按像素画师的流程起草、渲染、调整并产出新特效。",
   "features": [
-    "21 类共 244 个特效，每个都是一个 JS 文件",
-    "61 个带角色特效和 12 个招式带蓄力、命中、硬直等演出数据",
-    "无依赖，可配合 canvas、Phaser、PixiJS 等使用",
-    "支持导出 PNG 精灵表与 Aseprite 风格 JSON",
-    "特效接受 palette 参数，不改代码即可换色"
+    "244 个特效，覆盖火焰、爆炸、魔法、天气、UI、拾取物等 21 类",
+    "无依赖代码，可直接在 canvas、Phaser、PixiJS 等浏览器游戏中运行",
+    "可导出透明 PNG 精灵表与类 Aseprite JSON，供 Godot、Unity 等引擎使用",
+    "每个特效接受 palette 调色板，可改色而不改代码",
+    "Claude Code 技能可查找、使用、导出并生成新特效"
   ],
   "highlights": [
-    "纯特效按时间参数出帧、循环无接缝，模拟类特效以 120Hz 步进",
-    "所有随机数由 seed 决定，同一帧每次渲染一致",
-    "与 Sprite Fusion 的 VFX 帧结构相同，可共用缓冲区"
+    "特效分纯函数与 120Hz 模拟两类，随机数都由 seed 驱动，结果可复现",
+    "61 个带角色特效和 12 个招式按起手、命中停顿、受击、收招编排动作",
+    "方法改编自 Hugo Duprez 的开源像素特效，代码 MIT 许可含商用"
   ],
-  "audience": "做像素风游戏或动画的开发者，以及用 Claude Code 制作特效的美术和独立开发者",
+  "audience": "做浏览器或引擎游戏的开发者、像素美术爱好者和想用 Claude Code 生成特效的人。",
   "quickstart_cmd": "npm i github:patch-gg/pixelfx",
-  "quickstart_note": "从 GitHub 安装；也可直接复制 src/core 和所需特效文件。",
+  "quickstart_note": "也可直接复制 src/core 与所需特效文件；导出精灵表用 node tools/render.mjs ice/frost-nova --sheet。",
   "risks": [],
-  "readme_sha": "0c3824779db873c22a251d19bd9e7ab65c90e244",
-  "generated_at": "2026-11-09",
+  "readme_sha": "7306bb34a3dbff6fb91aba6f9e9a003f328a9bcc",
+  "generated_at": "2026-12-14",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

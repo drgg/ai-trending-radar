@@ -1,0 +1,7 @@
+{
+ "tagline": "Agent 优先的无头 Blender，提供常驻守护进程、CLI 与 MCP",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

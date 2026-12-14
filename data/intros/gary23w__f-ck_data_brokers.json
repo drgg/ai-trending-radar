@@ -1,0 +1,31 @@
+{
+  "is_ai_product": true,
+  "category": "安全防护与合规",
+  "tagline": "单文件 Python 脚本，向数据经纪人发送删除和退出请求",
+  "positioning": "抓取已登记的数据经纪人名单，按用户所在司法管辖区引用隐私法（GDPR、CCPA、LGPD 等）生成删除函并发送，跟踪回复；支持命令行与 MCP 接入，可选让 AI 助手代写代答。",
+  "features": [
+    "抓取 600 余家登记数据经纪人名单，按地区筛选",
+    "按所在司法管辖区引用对应隐私法生成正式删除函",
+    "通过本地邮箱发送，或使用 send.html 页面逐封发信",
+    "解析对方回复中的常见推诿话术并生成应答",
+    "可用 auto 命令定时抓取名单、生成催办函并重建发送页"
+  ],
+  "highlights": [
+    "单文件、无依赖，数据保存在本机，不要求账号或订阅",
+    "将用户的街道地址、生日和身份证件信息发给对方",
+    "可选作为 MCP 服务器供 AI 助手调用（需自行配置 MCP）",
+    "项目方的收费服务 Agent Garrett 提供同一功能的付费版"
+  ],
+  "audience": "希望按隐私法向数据经纪人提出个人数据删除和退出请求的个人用户，以及需要 CLI 或 MCP 入口的开发者。",
+  "quickstart_cmd": "python fuck_data_brokers.py",
+  "quickstart_note": "需要 Python 3.8+ 和一个邮箱；也可先执行 pip install fuck-data-brokers，再使用 fuck-data-brokers 命令。",
+  "risks": [
+    "MCP 模式会让 AI 助手读取你在本工具托管的数据，并向外部模型服务发送请求。",
+    "README 将配置 SMTP 应用密码和隐私请求交由用户自行负责，使用时请留意个人数据的授权和留存。"
+  ],
+  "readme_sha": "30f826cb845da01ea5d9230feb6cd67c0fa019e5",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

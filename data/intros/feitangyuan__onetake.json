@@ -1,0 +1,30 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "Claude Agent Skill：用一镜到底的连贯动效制作产品发布片",
+  "positioning": "一个供编码 Agent 调用的技能包，把画面交接处作为设计重点，用同一台连续镜头串起产品发布片、预告片和功能演示，并用自动验收脚本量化连贯度。",
+  "features": [
+    "把每个画面的交接处当作设计重点，画面之间相互承接而非直接替换",
+    "按截图用 HTML 重建产品界面，镜头推到近处仍清晰",
+    "内置四十余个实测动作，按时间函数计算，并带真实运动模糊",
+    "配乐由影片自身事件驱动，音效与节拍自动对齐",
+    "probe.py 自动验收连贯度，判掉均匀节奏、无静止、主体出画等问题"
+  ],
+  "highlights": [
+    "项目方数据：发布片连贯度评分 0.83，被否版本为 0.00 至 0.40",
+    "画面确定：跳转到任意时间均得到同一帧；草稿 1080p30，成片 4K60",
+    "附 13 条案例，每条含成片和拆解文档，但不含影片源码"
+  ],
+  "audience": "需要用编码 Agent 制作产品发布片、预告片、UI 界面短片的开发者与设计团队。",
+  "quickstart_cmd": "git clone https://github.com/feitangyuan/onetake.git ~/.claude/skills/onetake",
+  "quickstart_note": "需先装好 python3（playwright+chromium、numpy、scipy、Pillow、matplotlib）、ffmpeg、node；装好后直接对 Agent 说需求。",
+  "risks": [
+    "许可证为 PolyForm Noncommercial 1.0.0，仅限非商业用途，商用需另购 onetake Pro 授权",
+    "依赖 playwright+chromium 驱动浏览器渲染与录制，运行时涉及该环境之外的页面访问"
+  ],
+  "readme_sha": "b558d3801788bc06333a00d14e21bff10b24206b",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

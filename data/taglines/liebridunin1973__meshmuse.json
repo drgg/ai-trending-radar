@@ -1,0 +1,7 @@
+{
+ "tagline": "Blender 的 AI 助手与 MCP 桥接，用自然语言生成物体、材质和灯光",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

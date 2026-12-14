@@ -1,0 +1,7 @@
+{
+ "tagline": "Claude Code 插件，把代码库可视化为可下钻的嵌套盒子与变更时间线",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

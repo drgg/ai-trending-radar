@@ -1,0 +1,7 @@
+{
+ "tagline": "桌面应用，为 AI 员工赋予身份记忆技能并供多代理通过 MCP 调用",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

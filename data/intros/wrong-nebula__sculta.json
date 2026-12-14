@@ -1,0 +1,27 @@
+{
+  "is_ai_product": true,
+  "category": "Agent 平台与基础设施",
+  "tagline": "面向 AI Agent 的纯 Rust 无头 3D 建模引擎，提供 CLI、WASM 与 MCP 服务",
+  "positioning": "Sculta 用单个纯 Rust 二进制替代无头 Blender 的网格建模、布尔运算与预览流程，提供声明式 Sculta-Pipe 管道语言、语义选择器、严格流形布尔运算以及零 GPU 渲染器，并可作为 MCP 服务供 Agent 调用。",
+  "features": [
+    "Sculta-Pipe 声明式管道语言，支持语义选择器，无需依赖顶点编号",
+    "纯 Rust 多面体网格内核：布尔运算、倒角、抽壳、细分、放样、扫掠等",
+    "支持导入导出 GLB、OBJ、STL、3MF、STEP、SVG、PNG，可选导出 .blend",
+    "内置零 GPU 四视图 PNG 渲染与矢量 SVG 工程蓝图（sculta draw）",
+    "可作为 MCP 服务（4 个工具）或通过 npm WASM、原生二进制运行"
+  ],
+  "highlights": [
+    "项目方数据：冷启动加 GLB 导出 15.3ms，对比 Blender 1306.8ms，约 77–89 倍",
+    "项目方数据：12 个模型的通过率为 95.5%–100%，对比 bpy 的 79.1%",
+    "原生二进制约 1.7–1.8MB，WASM 约 0.8MB，无 GPU 依赖"
+  ],
+  "audience": "希望通过 CLI、MCP 或 WASM 让 AI Agent 直接生成并导出 3D 模型的开发者与 Agent 集成方",
+  "quickstart_cmd": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF",
+  "quickstart_note": "通过 npm 运行 WASM 版，无需安装；也可从源码用 cargo 构建原生二进制",
+  "risks": [],
+  "readme_sha": "eaae8f3ed45f620eeda63798e7efb1426546db4c",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "开发者工具与集成",
+  "tagline": "Google Antigravity 的本地 MCP 加速插件，减少轮次、配额与上传量",
+  "positioning": "面向 Google Antigravity（CLI/Desktop/IDE）的无侵入式本地 MCP 插件，通过批量化搜索、符号大纲、原子多文件编辑和构建测试，减少 LLM 轮次与 token 消耗，不改动客户端二进制。",
+  "features": [
+    "5 个本地 MCP 复合工具，批量搜索、符号大纲、多文件编辑与校验",
+    "SessionStart 钩子注入 ≤1.5 KB 工作区快照，约 35–50 ms",
+    "硬性限制内联输出 ≤8.8 KB，避免 output.txt 落盘额外轮次",
+    "零依赖预构建 ESM 包，Node ≥20 无需 npm install",
+    "可作纯 MCP 服务挂载到其他标准 MCP 宿主"
+  ],
+  "highlights": [
+    "项目方数据：10 天真实会话对比，每 10 次操作 LLM 轮次 -33.7%、计费配额 -31.5%、上传流量 -39.7%",
+    "项目方数据：子代理场景轮次 -58.8%；缓存命中率由 89.6% 升至 94.0%",
+    "默认仅通知更新，不静默覆盖本地文件，支持手动或开启自动更新"
+  ],
+  "audience": "使用 Google Antigravity 的 AI 编程用户、团队，以及希望降低 Agent token 消耗与延迟的开发者。",
+  "quickstart_cmd": "curl -fsSL https://raw.githubusercontent.com/INK-Q/agy-fast/main/install.sh | sh",
+  "quickstart_note": "需 Node.js ≥20；会安装到 ~/.gemini/config/plugins/agy-fast 并自动启用，之后需新开会话生效。",
+  "risks": [
+    "README 提到 agy --dangerously-skip-permissions 会自动批准全部工具权限，官方建议仅在可信仓库使用或配合 --sandbox。"
+  ],
+  "readme_sha": "82b59b68f5edddf07bddfc03880af3d63cc20df8",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

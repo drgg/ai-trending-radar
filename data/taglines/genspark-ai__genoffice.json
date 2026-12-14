@@ -1,0 +1,7 @@
+{
+ "tagline": "开源 AI 办公套件，内置代理与 CLI，可本地编辑 Office 文档。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

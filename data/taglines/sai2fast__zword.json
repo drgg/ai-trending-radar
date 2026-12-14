@@ -1,0 +1,7 @@
+{
+ "tagline": "面向 AI Agent 的反编译引擎，用 MCP 把二进制分解为可溯源伪代码",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

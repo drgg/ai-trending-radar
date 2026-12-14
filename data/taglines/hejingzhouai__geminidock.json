@@ -1,0 +1,7 @@
+{
+ "tagline": "把 macOS 本机 Gemini.app 任务模式封装为后台 CLI 与 MCP 子代理",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

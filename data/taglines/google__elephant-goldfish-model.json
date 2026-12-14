@@ -1,7 +1,7 @@
 {
- "tagline": "Google出品的规范驱动开发方法与技能集，供LLM/Agent做结构化开发",
+ "tagline": "开源插件：由 Agent 起草与无上下文评审辅助软件设计",
  "is_ai_product": true,
  "ai_rule": 2,
- "generated_at": "2026-10-26",
- "model": "claude-sonnet-5"
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
 }

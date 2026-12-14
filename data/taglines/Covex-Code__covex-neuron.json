@@ -1,0 +1,7 @@
+{
+ "tagline": "基于 vLLM 为 AWS Trainium 优化的生产级 LLM 推理引擎与内核栈",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

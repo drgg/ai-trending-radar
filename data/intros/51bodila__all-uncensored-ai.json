@@ -1,0 +1,31 @@
+{
+  "is_ai_product": true,
+  "category": "本地推理与模型",
+  "tagline": "用一条命令为你的电脑或手机挑选、安装并调优无审查的本地模型。",
+  "positioning": "uai 检测显卡、内存与磁盘，从数百个排序模型中选出本机能装下的最强无审查版本，并并排显示原厂有拒绝行为的版本；随后安装 Ollama 与模型，按可用内存分配 8K–64K 上下文，测试速度与拒答率，装完可离线使用。",
+  "features": [
+    "检测显卡、内存和磁盘，自动选出能装下的最佳无审查模型",
+    "按可用内存分配 8K–64K 上下文，避开 Ollama 默认 4K 限制",
+    "uai test 用 20 个无害问题粗略评估拒答与速度",
+    "uai list / pick / fit 查看候选模型、备份与能否装下",
+    "可选 uai code 让 Claude Code、Codex、OpenCode 使用本地模型"
+  ],
+  "highlights": [
+    "项目方数据：RTX 3060 12GB 上 Qwen3.5-9B-heretic-v2 在 32K 上下文达 38.5–41 tokens/s，uai test 通过 20/20",
+    "与原厂版本并排对比 UGI / NatInt 分数；Inkling-2-Mini-Uncensored 拒答分项目方给出 9.2/10，原厂 3.2/10",
+    "Mac、Linux 和手机的测速尚未实测，README 明示只有 RTX 3060 为实测结果"
+  ],
+  "audience": "希望在本地运行自己的无审查模型、能自己动手的电脑用户；显存或内存有限时，需要一条命令完成选型与调优的用户。",
+  "quickstart_cmd": "curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash",
+  "quickstart_note": "适用于 macOS 和 Linux，Windows 请用 PowerShell 的 irm ... | iex；缺少 Python 3.9+ 时安装脚本会用 uv 自动安装。",
+  "risks": [
+    "核心用途是部署移除模型安全限制的无审查模型",
+    "可选 uai grokbot 会启动带密钥的 Cloudflare 私有隧道，供外部 GrokBot 调用本机模型",
+    "可选 uai code 会把本地模型接入 Claude Code、Codex、OpenCode 等编码 Agent"
+  ],
+  "readme_sha": "c0cdadb803858767055acc7cd2cfed9f13c7f3b3",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

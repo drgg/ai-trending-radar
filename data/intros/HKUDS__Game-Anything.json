@@ -1,0 +1,27 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "用游戏学知识：AI 把学习目标变成可玩的浏览器游戏",
+  "positioning": "Game-Anything 面向学习场景：选一个知识点，交给 AI 编程助手，用其工具把它做成规则内嵌知识的浏览器游戏，再通过试玩和重玩理解概念。项目提供 ga 命令行工具链、21 款 GameHub 游戏和可训练 Agent 的游戏环境。",
+  "features": [
+    "用自然语言描述学习目标，AI 助手生成对应主题的浏览器游戏",
+    "内置 21 款 GameHub 游戏，覆盖排序、乐理、庭审推理等主题",
+    "ga verify 可试玩、键盘与触控测试、听取音效并校验关卡",
+    "生成美术资源，把游戏导出成单个离线 HTML 文件",
+    "同一批游戏可作 RL 训练环境，提供 Agent API"
+  ],
+  "highlights": [
+    "一键安装游戏工具链，支持多种 AI 编程助手",
+    "Native 与 Guided 两种创作模式：自主设计或逐步评审",
+    "可导出为教师分发的离线单文件游戏"
+  ],
+  "audience": "教师、希望用游戏化方式学习的学生，以及用 Agent 生成游戏的开发者。",
+  "quickstart_cmd": "npx --yes game-anything@latest init",
+  "quickstart_note": "在新建文件夹中运行，再用 AI 编程助手打开；安装器会配置 Chromium、Python 环境、音频检查与 FFmpeg。",
+  "risks": [],
+  "readme_sha": "2293ad724ae0ff1ee066e4e18139d1ae959783b4",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

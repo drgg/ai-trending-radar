@@ -1,29 +1,28 @@
 {
   "is_ai_product": true,
   "category": "AI 应用产品",
-  "tagline": "用 AI Agent 规划并讲授课程，带你从现有理解学到目标",
-  "positioning": "先测出你在各知识点的理解边界，再生成依赖图并逐步讲授；学习记录以命题和推理链存成知识图谱，跨会话沿用。",
+  "tagline": "用 AI Agent 从你现有理解出发，规划并逐步教授你想学的内容。",
+  "positioning": "LearnHarness 是一款开源 AI 学习应用：Agent 先测量你的理解边界，再生成从起点到目标的依赖计划，逐点教学并安排练习，用持久知识图谱跨会话延续。",
   "features": [
-    "先测量理解边界，再生成到目标的知识依赖图",
-    "逐步教学：预测、解释、检验，修复混淆后再往下建",
-    "单独练习会话，题目和提示按你的推理调整",
-    "知识图谱以命题和推理链存储，可导入笔记",
-    "桌面端可附 PDF、图片，支持后台调研与可视化讲解"
+    "先测量理解边界，再生成依赖计划并逐点教学",
+    "可写出推理过程，Agent 依此补强薄弱点",
+    "持久知识图谱记录命题与推理链，可跨会话复用",
+    "练习会话从图谱取材，题目与提示随推理调整",
+    "桌面端可附 PDF/图片，Agent 做研究、图解与交互演示"
   ],
   "highlights": [
-    "无订阅加价，可用自有 API Key、订阅连接或 OpenAI 兼容端点（含本地模型）",
-    "对话、图谱、设置和 API Key 存本地，学习记录为可查看的纯文本文件",
-    "系统提示词可见可编辑，AGPL-3.0 开源"
+    "本地存储聊天、图谱、设置与 API Key，学习记录为可读纯文本",
+    "系统提示词可见可编辑，AGPL-3.0 开源",
+    "无订阅与加价，可用 API Key、订阅连接、Claude Code CLI 或本地模型"
   ],
-  "audience": "想系统学会困难概念、愿意写出推理过程并自带模型 Key 或本地模型的学习者",
-  "quickstart_cmd": "npm run dev",
-  "quickstart_note": "开发运行前需先执行 npm ci；普通用户可从 learnharness.ai 或 GitHub Releases 下载安装包",
+  "audience": "需要系统性学习难懂主题、希望 AI 按自身理解节奏因材施教的学习者与自建模型配置用户。",
+  "quickstart_cmd": "",
+  "quickstart_note": "README 只提供 learnharness.ai 与 GitHub Releases 的桌面安装包，需自行下载安装并配置模型。",
   "risks": [
-    "模型请求、联网调研和听写会把任务所需内容发送给外部服务，本地存储不等于离线处理",
-    "Windows 安装包目前未签名，可能触发未知发布者或 SmartScreen 警告"
+    "模型请求会发送任务所需上下文，网页研究和语音听写会联系外部服务，本地存储不等于离线处理。"
   ],
-  "readme_sha": "a5ca0bddb191b83d745628b81eb0d2f82798e9fb",
-  "generated_at": "2026-11-09",
+  "readme_sha": "33d417e5344d9839fec9c2d71827783a5dd0f2db",
+  "generated_at": "2026-12-14",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "多源信息聚合雷达：定时采集 100+ 源，AI 二审过滤假福利并推送",
+  "positioning": "开箱即用的多兴趣信息聚合与精准推送工作台，从社区、商店和 RSS 采集内容，经规则初筛与 AI 语义定级后按频道归档，并通过 Telegram 多路由推送。",
+  "features": [
+    "116 个内置源，默认精选启用 67 个，支持自定义 RSS",
+    "三层治理：屏蔽词初筛、AI 语义定级去重、证据校验",
+    "6 大形态 × 28 领域 × 6 级获取方式正交分类",
+    "多路由 Telegram 推送，可设即时、攒批与夜间静默",
+    "外部检索页聚合 SearchGal、PanSou、SearXNG，结果不入库"
+  ],
+  "highlights": [
+    "单镜像 Docker 部署，内置 node:sqlite，零外部依赖",
+    "AI 模型与推送策略可在网页管理区热改，不需重启",
+    "一个 SITE_MODE 切换单用户自建与公开多用户形态"
+  ],
+  "audience": "想自建个人资讯聚合与推送台、蹲守限免福利的开发者，以及需要多用户公开站的管理者。",
+  "quickstart_cmd": "docker run -d --name radar --restart unless-stopped -p 127.0.0.1:8788:8788 -v \"$PWD/data:/data\" -e TZ=Asia/Shanghai -e ADMIN_TOKEN=换成你自己的24位随机串 zichuanlan/freebie-radar:latest",
+  "quickstart_note": "README 要求公网部署必须设强 ADMIN_TOKEN；Telegram 推送与 AI 引擎需在网页管理区或环境变量中配置。",
+  "risks": [
+    "采集多平台公开内容，README 提示需遵守各目标站点服务条款并控制抓取频率。"
+  ],
+  "readme_sha": "070d45658642d09f35a342ac247df6ab3947af2b",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

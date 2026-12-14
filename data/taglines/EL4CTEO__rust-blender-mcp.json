@@ -1,0 +1,7 @@
+{
+ "tagline": "Rust 实现的 Blender MCP 服务，供 AI 代理更快速调用建模工具",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

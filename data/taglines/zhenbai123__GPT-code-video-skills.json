@@ -1,0 +1,7 @@
+{
+ "tagline": "面向多家 AI 编程助手的纯代码视频生成与视频逆向拆解技能包",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-14",
+ "model": "deepseek-flash"
+}

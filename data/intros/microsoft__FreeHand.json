@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "编程 Agent 与运行框架",
+  "tagline": "微软极简编码 Agent 运行框架，只给模型一个 bash 工具和自管上下文",
+  "positioning": "把 Bitter Lesson 用到 Agent harness：不预设工作流，只提供约 200 词运行时说明、单个 bash 工具和可由模型自行管理的上下文，面向前沿模型做终端编码任务。提供终端、浏览器界面和测试版桌面应用。",
+  "features": [
+    "只给一个 bash 工具，命令超时由模型自行设定",
+    "上下文由模型在运行时自行裁剪，自动压缩默认关闭",
+    "每轮向模型展示上下文、token、费用与耗时计量",
+    "终端、freehand web 浏览器和测试版桌面共享同一会话",
+    "支持 OpenAI、Anthropic、Copilot、Bedrock、Vertex 等接入"
+  ],
+  "highlights": [
+    "项目方数据：11 组基准最高分、最低成本，平均任务耗时最短",
+    "项目方数据：对比第一方 harness 高 5.1 分、成本低 45%",
+    "项目方说明：使用较弱模型时传统 harness 反而更好"
+  ],
+  "audience": "使用前沿模型做终端编码任务的开发者，需要可切换模型、查看费用与上下文占用的命令行或桌面环境。",
+  "quickstart_cmd": "pip install freehand-ai",
+  "quickstart_note": "支持 macOS 和 Linux，需 Python 3.10+；也可用 README 的 install.sh 脚本安装。之后运行 freehand login 登录。",
+  "risks": [
+    "没有沙箱，也没有审批提示，模型命令会以你的用户权限执行，应只在容器或虚拟机中运行不可信代码。"
+  ],
+  "readme_sha": "841f2a674cefe9c673f67474d32efbfa073fa0cd",
+  "generated_at": "2026-12-14",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}
