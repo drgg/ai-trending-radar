@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "编程 Agent 与运行框架",
+  "tagline": "作者日常使用的 Agent 技能集合，支持 Claude Code 与 Codex",
+  "positioning": "一组可复用的 Agent 技能，覆盖提 PR、审查、等待 CI、合并、接手他人 PR 等协作流程，部分技能会调用 T3 Code 功能，无则回退到原生工具。",
+  "features": [
+    "full-send 从改动一路推进到合并 PR",
+    "council 让三家不同提供商的模型交叉审查并循环直到一致",
+    "babysit-pr 监控 CI 与审查机器人并修复真实问题",
+    "takeover 接手他人 PR 或分支并保留原作者署名",
+    "部分技能可调用 T3 Code 能力，缺失时回退原生工具"
+  ],
+  "highlights": [
+    "技能按口令触发，如 full send、council、babysit",
+    "技能之间存在依赖，需一并安装被调用的技能",
+    "可通过 CLAUDE.md 或 AGENTS.md 覆盖个人配置"
+  ],
+  "audience": "使用 Claude Code 或 Codex 进行日常开发、希望用 Agent 自动处理 PR 协作流程的开发者。",
+  "quickstart_cmd": "cp -R tstack/skills/* ~/.claude/skills/",
+  "quickstart_note": "需先 git clone 仓库，并已认证 GitHub CLI；使用 Codex 则复制到 ~/.codex/skills/。",
+  "risks": [
+    "技能会以你的身份操作 GitHub（提 PR、评论、合并），请先确认权限范围。"
+  ],
+  "readme_sha": "4333b32b7375a096a3cb2c7116c5b2469f7585b2",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

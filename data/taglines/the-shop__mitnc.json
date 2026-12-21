@@ -1,0 +1,7 @@
+{
+ "tagline": "MIT 风格许可协议，但明确排除 Anthropic 及其关联方的一切使用权。",
+ "is_ai_product": false,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

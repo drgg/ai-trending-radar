@@ -1,0 +1,7 @@
+{
+ "tagline": "将文本、图像、音视频等任意数据转为带溯源的本体，供 AI Agent 与 RAG 使用。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

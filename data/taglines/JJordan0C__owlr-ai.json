@@ -1,0 +1,7 @@
+{
+ "tagline": "在 VS Code 中实时回放 Claude Code 和 Codex 代码编辑的扩展。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

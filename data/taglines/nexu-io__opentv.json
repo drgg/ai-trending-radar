@@ -1,0 +1,7 @@
+{
+ "tagline": "本地优先的开源短剧与漫剧制作工具，可接入编码 Agent 工作流",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

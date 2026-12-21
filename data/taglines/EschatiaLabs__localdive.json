@@ -1,0 +1,7 @@
+{
+ "tagline": "完全本地的语音电脑助手，支持本地模型点击、输入与 MCP 工具。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

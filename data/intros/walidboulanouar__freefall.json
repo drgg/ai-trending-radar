@@ -1,0 +1,31 @@
+{
+  "is_ai_product": true,
+  "category": "Agent 平台与基础设施",
+  "tagline": "跨平台语音与屏幕桌面代理，可接入任意大模型",
+  "positioning": "Freefall 是开源的语音与屏幕 Agent 桌面应用，macOS 原生、Windows 与 Linux 为预览版，可接入 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型，通过语音下达指令并操作鼠标键盘。",
+  "features": [
+    "语音与屏幕输入，边说边开始执行，支持本地 Whisper 转写",
+    "任意模型：OpenAI、Anthropic、Gemini、Ollama 及 OpenAI 兼容服务",
+    "执行前经安全门，涉及发送、删除、付款或输入密码时先确认",
+    "模型实时给出判定，只把计划拆成逐行命令，完成即执行",
+    "提供 MCP 服务，让 Claude Code、Cursor 等代理操作屏幕"
+  ],
+  "highlights": [
+    "双击 Esc 可随时停止全部操作，默认以 Background 模式运行",
+    "常见命令由规则直接执行，不调用模型、不需要 API Key",
+    "可选 Live 模式使用实时模型，边听边说并执行动作"
+  ],
+  "audience": "希望用语音控制电脑，且想自选模型或使用本地模型的 macOS 用户（Windows 和 Linux 为预览版）。",
+  "quickstart_cmd": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
+  "quickstart_note": "先用该命令校验 SHA-256 再安装；首次打开还需在系统设置中授予屏幕录制、辅助功能和麦克风权限。",
+  "risks": [
+    "核心功能通过自动化操作桌面界面和账号执行任务，可能违反所操作服务的使用条款。",
+    "首次使用需要向所选模型服务发送屏幕截图和语音内容，屏幕信息会离开本机。",
+    "DMG 安装包尚未经过 Apple 公证签名，首次打开需手动放行。"
+  ],
+  "readme_sha": "a096ebddc5aa9cfca635ef5cdbed8aa42440c15b",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

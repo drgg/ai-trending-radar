@@ -1,0 +1,31 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "用 AI Agent 把社交平台爆款视频和图文重制成可编辑项目",
+  "positioning": "面向支持 Skills 的 AI Agent 的社交内容重制技能：给它一个 TikTok、Instagram、YouTube、小红书等平台的参考链接和你的主题，Agent 会分析参考内容并产出成片和可继续编辑的图文、视频工程。",
+  "features": [
+    "支持 10+ 平台链接和本地视频、图片、截图作为参考",
+    "提供 200+ 爆款内容模板可作起点",
+    "产物为可编辑代码工程（Post to Code），可在编辑器中改文字、图层和时间轴",
+    "支持 20+ Agent，包括 Codex、Claude Code、Cursor、Gemini CLI 等",
+    "本机免费运行，视频生成可配自有 API Key 或项目方托管模型"
+  ],
+  "highlights": [
+    "同一份产物既能给 Agent 改，也能在浏览器编辑器里手动调整",
+    "动图、知识讲解类成片无需视频模型，项目方称生产成本为 $0",
+    "部分案例可导出到剪映 / CapCut（项目自述）"
+  ],
+  "audience": "想基于爆款内容做社交视频和图文的内容创作者、营销与代理商人员，以及使用 Codex、Claude Code 等 Agent 的开发者。",
+  "quickstart_cmd": "npm install -g popost && popost install — help me install Popost and remake viral content.",
+  "quickstart_note": "需 Node.js ^20.19.0 或 >=22.12.0；做视频还要 FFmpeg 和 Chrome/Chromium。之后在 Agent 里发参考链接和需求即可。",
+  "risks": [
+    "重制他人爆款视频和图文可能涉及原作者内容的版权与肖像权问题，发布前需自行确认授权。",
+    "项目声明为开源免费，但许可证字段为 NOASSERTION，README 未说明具体许可条款。",
+    "图片、视频、语音生成默认可能使用项目方托管模型，素材会上传至外部服务；也可改用自有 API Key。"
+  ],
+  "readme_sha": "2952b7507b3117e73e2b6fd026e0affaf47bc348",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

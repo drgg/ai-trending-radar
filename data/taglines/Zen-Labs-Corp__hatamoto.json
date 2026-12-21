@@ -1,0 +1,7 @@
+{
+ "tagline": "Go 编写的自托管无头 CMS，支持签名 WASM 插件、自动更新与内置 AI 分析。",
+ "is_ai_product": false,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

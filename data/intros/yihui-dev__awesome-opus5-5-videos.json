@@ -1,29 +1,27 @@
 {
-  "is_ai_product": false,
-  "category": "其他",
-  "tagline": "用 Claude Opus 5.5 生成的爆款视频及其提示词合集",
-  "positioning": "收录创作者用 Claude Opus 5.5 让模型以代码形式绘制动画（HTML、Canvas、SVG、Three.js 等）做出的视频，并附上对应提示词或原始发布链接，方便读者复制 prompt 自行尝试。",
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "收录用 Claude Opus 5.5 写代码生成的病毒视频及其提示词",
+  "positioning": "一个 awesome 列表，汇总创作者用 Claude Opus 5.5 生成动画（HTML、Canvas、SVG、Three.js 等）的视频与提示词，每条链接到原帖，部分附 Skillry 在线复刻。",
   "features": [
-    "prompts/ 与 data/videos.json 中共有 703 条提示词",
-    "按动效设计、科普讲解、3D 场景、游戏互动分类",
-    "每条条目链接到创作者的原始帖子",
-    "提示词只有部分公开时，文件会注明",
-    "部分视频在 Skillry 提供可对比的在线重制版本"
+    "703 条提示词存于 prompts/ 与 data/videos.json",
+    "按 Motion graphics、Explainers、3D scenes、Games 分类",
+    "每条附创作者原帖链接，418 条有在线复刻",
+    "提示词可复制到 Claude Opus 5.5 等 Agent 复现"
   ],
   "highlights": [
-    "418 条提示词带 Skillry 在线重制版，可对照观看",
-    "2026-10-12 新增 285 条提示词、10 个视频",
-    "采用 MIT 许可证"
+    "README 示例：复制 Prompt 后用 Agent 渲染为单个 HTML 再录屏",
+    "README 顶部与底部含 Skillry 付费 Skills 推广内容"
   ],
-  "audience": "想用 Claude Opus 5.5 做代码动画、动效或科普视频的创作者，以及寻找现成 prompt 参考的人",
-  "quickstart_cmd": "",
-  "quickstart_note": "README 说明：打开 prompts/ 中的提示词文件，复制 Prompt 下的内容，粘贴给 Claude Opus 5.5，要求它输出单个 HTML 文件后再录制视频。",
+  "audience": "对 AI 生成动画视频、创意编码和提示词复现有兴趣的开发者与创作者。",
+  "quickstart_cmd": "npx skills add yihui-dev/skillry-skills",
+  "quickstart_note": "该命令安装的是 87 个免费 MIT Skills；视频提示词可直接从 prompts/ 复制使用。",
   "risks": [
-    "视频与提示词的版权归各创作者所有，条目可能因创作者要求而被修改或删除",
-    "页面上的 Skillry 链接带 UTM 推广参数"
+    "README 含大量付费推广与促销链接，内容与项目本身混杂",
+    "视频与提示词版权归各创作者，README 仅说明可提 issue 申请修改或移除"
   ],
-  "readme_sha": "d6a22a120bc2e3b1b4ec9bc549f98c8af4655eb6",
-  "generated_at": "2026-11-02",
+  "readme_sha": "5f838d1dbfea097e29a865ff729471c92a4ce6b7",
+  "generated_at": "2026-12-21",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

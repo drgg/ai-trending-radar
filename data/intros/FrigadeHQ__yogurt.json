@@ -1,0 +1,30 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "本地运行的开源 AI 会议记录工具，录音转写与摘要不上传云端",
+  "positioning": "Yogurt 录制麦克风与通话声音，在本机完成转写和会议摘要，无需账号、不派机器人进会；支持 Mac、Windows、Linux，MIT 许可。",
+  "features": [
+    "实时转写，支持 99 种语言与自动语言切换（需在设置中选择）",
+    "本地模型生成会议摘要，可跨会议提问并附来源链接",
+    "在任意输入框按快捷键语音听写",
+    "识别 Zoom、Teams、Meet 的说话人，室内录音可选开启声纹区分",
+    "可选开启本地 MCP 服务，供本机 AI 应用读取会议数据"
+  ],
+  "highlights": [
+    "音频、转写与 AI 处理均留在本机，仅下载模型、检查更新或分享时联网",
+    "转写使用 whisper.cpp 下的 Parakeet 与 Whisper，摘要在 llama.cpp 下运行本地开源模型",
+    "发言人姓名取自 Zoom、Teams、Meet，Mac 还可读取系统的说话人信息"
+  ],
+  "audience": "经常开远程会议、需要本地保存私密录音与纪要的个人与团队，尤其关注隐私的行业从业者。",
+  "quickstart_cmd": "brew install yogurt",
+  "quickstart_note": "仅 Mac 可用 Homebrew；Windows、Linux 请从 Releases 下载安装包。首次运行会下载 AI 模型。",
+  "risks": [
+    "MCP 访问默认关闭；开启后没有 per-app 令牌，同一账号下的任意应用都可读取会议数据。",
+    "录音前需告知参会者并依法取得同意，分享链接不适合包含患者记录等受监管信息。"
+  ],
+  "readme_sha": "f254cc1fd920ddfb2e26e1f591c36e94b607905c",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

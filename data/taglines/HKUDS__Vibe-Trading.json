@@ -1,0 +1,7 @@
+{
+ "tagline": "基于多 Agent 与 LLM 的个人量化交易代理，支持回测与策略研究。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

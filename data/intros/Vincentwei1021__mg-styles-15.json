@@ -1,0 +1,26 @@
+{
+  "is_ai_product": true,
+  "category": "AI 应用产品",
+  "tagline": "15 种 MG 动态设计风格：由 Claude 写代码生成的 10 秒成片、提示词与源码",
+  "positioning": "汇集 15 种动态设计风格，每种一支 10 秒成片，全部由 Claude Opus 5.5 按提示词写代码生成，并公开完整提示词、风格说明、源码与配乐脚本。",
+  "features": [
+    "15 支 10 秒成片，各代表一种动态设计风格",
+    "画面以 SVG、Canvas、WebGL、Three.js 代码绘制，3D 片用 Blender",
+    "配乐与音效由各片 audio.py 代码合成，含 103 个乐器采样",
+    "每支片附完整提示词、风格说明与全部源码",
+    "首页支持中英文切换，可在线看片与浏览源码"
+  ],
+  "highlights": [
+    "项目方数据：AI 评审终评得分 7.57–8.21（满分 10）",
+    "无需图像或视频生成模型，画面与声音均为代码"
+  ],
+  "audience": "想学习或复现 MG 动态设计流程的开发者、视频创作者与 AI 编程使用者。",
+  "quickstart_cmd": "npm install",
+  "quickstart_note": "还需 pip install -r requirements.txt，并在仓库根目录运行；同时需 Node 22.12+、Chrome、ffmpeg、Python 3.11+。",
+  "risks": [],
+  "readme_sha": "e405a89495c268db7b4fed9d2d7a4e22c355f345",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

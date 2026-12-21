@@ -1,0 +1,7 @@
+{
+ "tagline": "给 AI Agent 用的 Blender 物理引擎，支持刚体、破碎与布料烘焙。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

@@ -1,0 +1,30 @@
+{
+  "is_ai_product": true,
+  "category": "开发者工具与集成",
+  "tagline": "Go 桌面端 SSH 客户端，集成 SFTP、端口转发、远程桌面与 AI 助手",
+  "positioning": "基于 Viva 构建的原生桌面应用，不用 webview，把终端、SFTP 文件面板、端口转发、VNC/RDP 远程桌面和 AI 助手放在同一个窗口里，会话不需要额外开应用或浏览器标签。",
+  "features": [
+    "真实 PTY 终端，支持真彩色、5,000 行回滚、标签分屏与 kitty 键盘协议",
+    "SFTP 面板、端口转发、VNC/RDP 远程桌面与终端同窗共享",
+    "内置 AI 助手，提供 MCP 接口，可接入多家模型供应商",
+    "密码存入 AES-256-GCM 保险库，密钥保存在系统密钥库",
+    "可从 OpenSSH config、PuTTY、MobaXterm 等十余种客户端导入主机"
+  ],
+  "highlights": [
+    "键盘优先的命令面板覆盖标签、分屏、SFTP、转发与助手",
+    "SSH 主机可选走 Mosh 传输，网络切换时保持会话",
+    "默认不收集分析数据，仅自动检查 dl.motty.page 更新，可关闭"
+  ],
+  "audience": "需要同时管理多台主机、频繁传文件或开远程桌面的运维与开发人员，以及希望在终端里直接调用 AI 助手的用户。",
+  "quickstart_cmd": "brew install --cask motty",
+  "quickstart_note": "其他平台可从 releases 页面下载安装包；cask 安装的副本会自我更新。",
+  "risks": [
+    "Docker 浏览器部署需前置 TLS 并设置 MOTTY_SECURE_COOKIES=1，README 提示应在暴露前完成这些配置。",
+    "容器以 MOTTY_PASSWORD 环境变量设置登录密码，示例值 change-me 不应用于公网环境。"
+  ],
+  "readme_sha": "a57ddf3eeab7343f9829b541e321446ebd4a46b5",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

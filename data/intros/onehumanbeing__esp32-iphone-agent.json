@@ -1,29 +1,30 @@
 {
   "is_ai_product": true,
   "category": "Agent 平台与基础设施",
-  "tagline": "用 7 美元的 ESP32 板让 AI 模型操控真实 iPhone",
-  "positioning": "iPhone 通过 AirPlay 把屏幕投给 ESP32 板，板子再把画面转发给手机上的 App；App 调用任意 OpenAI 兼容视觉模型做规划，通过 USB HID 模拟鼠标键盘点击屏幕。无需 Mac、开发者账号或越狱。",
+  "tagline": "用 7 美元 ESP32-S3 板子让 AI 模型直接操作真实 iPhone 的 Agent 项目。",
+  "positioning": "项目通过 ESP32-S3 提供 AirPlay 画面和 USB/蓝牙 HID 控制，无需 Mac、开发者账号或越狱；iPhone 内置 App 运行规划与动作模型，也可以借助 MCP/CLI 供编程 Agent 接管手机。",
   "features": [
-    "AirPlay 屏幕镜像传到板子，App 解码后送入视觉模型",
-    "板子作标准 USB 鼠标键盘，配合 AssistiveTouch 点击滑动",
-    "任务可在后台运行，中断后从同一步暂停恢复",
-    "每次运行保存在手机，可逐步回放并导出操作轨迹",
-    "可选：提供 MCP 服务器与 Claude Code 插件，供编码 Agent 调用"
+    "ESP32-S3 通过 AirPlay 转发 H.264 画面，经 USB 或蓝牙 HID 发送点击和滑动",
+    "iPhone 端 App 内置规划与动作模型，并配有闭环校验和轨迹回放",
+    "支持任意 OpenAI 兼容视觉模型，App 内置免费线路",
+    "可选 MCP 服务和 CLI，供 Claude Code 等编程 Agent 远程操控手机",
+    "提供 3D 打印外壳和三种实验性板型（如 M5Stack StopWatch）"
   ],
   "highlights": [
-    "整个方案只需一台 iPhone 和一块约 7 美元的 Seeed XIAO ESP32S3",
-    "步骤主要耗时在模型，项目方称每步需数秒",
-    "项目方称免费模型线路为共享资源，可能返回 HTTP 503 导致运行卡住"
+    "项目方数据：Manina-4B-HD 在 ScreenSpot-v2 mobile 达 96.81%，未标注图标为 93.36%",
+    "项目方数据：Manina-4B-Lite 的 locate 为 84ms、act 为 113ms（A100 服务器 P50）",
+    "无需 Mac、Xcode、开发者模式或越狱，浏览器一键烧录板子"
   ],
-  "audience": "想让 AI 直接操作 iPhone、又没有 Mac 或开发者环境的人；以及想把手机接入编码 Agent 的开发者。",
-  "quickstart_cmd": "arduino-cli lib install \"NimBLE-Arduino@2.5.1\"",
-  "quickstart_note": "还须安装 ESP32 core 3.3.x，再运行 hardware/flash.sh 烧录；没有 Mac 可在 Chrome/Edge 浏览器中刷固件。",
+  "audience": "希望让 AI Agent 操作真实手机、做移动端自动化的开发者，以及想从 Claude Code 等编程 Agent 触发手机任务的用户。",
+  "quickstart_cmd": "npm i -g esp32agent",
+  "quickstart_note": "需板载固件 v0.2.2+；没有 iOS App 也能通过蓝牙或 Wi-Fi 使用 esp32agent net join 连接手机。",
   "risks": [
-    "App 通过 USB HID 模拟鼠标键盘自动操作第三方 App 和账号，可能违反其服务条款",
-    "使用免费共享模型线路时，截图和任务内容会发送给外部服务"
+    "核心功能通过 HID 自动操作手机界面并控制第三方账号，可能违反服务条款或触发风控",
+    "截图与任务文本会发送给所选视觉模型服务商，需自行评估隐私问题",
+    "README 警告不要运行 issue 或评论中的一键安装命令，只信任仓库或 manina.ai 的说明"
   ],
-  "readme_sha": "22bebb78ea7ec7462ec30a51bd011f0953eb1803",
-  "generated_at": "2026-11-16",
+  "readme_sha": "052bda1696f87955a3619f2bf6acd74e8910a0eb",
+  "generated_at": "2026-12-21",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

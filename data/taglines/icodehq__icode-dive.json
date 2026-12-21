@@ -1,0 +1,7 @@
+{
+ "tagline": "开源语音优先的电脑操控框架，可调度 Claude Code 等编码 Agent。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

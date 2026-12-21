@@ -1,0 +1,7 @@
+{
+ "tagline": "Agent 原生的全栈脚手架，一句话在 Cloudflare 上生成 AI 产品",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

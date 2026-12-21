@@ -1,30 +1,29 @@
 {
   "is_ai_product": true,
   "category": "AI 应用产品",
-  "tagline": "自托管的求职与简历工具，用 AI 按每个岗位生成定制简历和求职信。",
-  "positioning": "Dossier 把职业经历集中到一份个人资料里，再据此为每个岗位生成只使用资料中事实的定制简历、求职信和配套邮件，并跟踪每份申请从草稿到拿到 offer 的全过程。它只面向单用户自托管。",
+  "tagline": "自托管求职管理应用，按职位生成定制简历和求职信并追踪投递",
+  "positioning": "一份个人档案驱动全部求职流程：抓取职位、对照档案评分、按档案事实生成定制简历与求职信，追踪每份申请从草稿到录用，数据存在自己的数据库。",
   "features": [
-    "个人档案涵盖经历、项目、证书、论文等，也可从已有简历导入",
-    "内置 12 套简历主题和主题编辑器，可在服务器端渲染为 PDF",
-    "从 JSearch、Adzuna、FreeHire 搜索岗位，并按个人资料打分匹配",
-    "AI 根据岗位描述匹配个人档案，缺失的要求只标为差距，不会编造",
-    "可选 Job Agent 每天按需运行最多三个已保存的搜索，只准备草稿，不投递"
+    "统一职业档案，含经历、项目、证书、出版物，可从现有简历导入",
+    "职位匹配与评分，定制简历和求职信只使用档案事实，缺口单独标出",
+    "对话式修改与版本回退，服务器端生成 PDF，支持十六套主题",
+    "可选职位 Agent 每日跑最多三条搜索，仅准备草稿，不代投递",
+    "可选 MCP 接头、Gmail/日历集成，看板与表格追踪全部申请"
   ],
   "highlights": [
-    "可接入 Ollama 或 LM Studio 的本地模型，资料可不出本机",
-    "可选 MCP 连接器，在 Claude 各客户端或 n8n 中调用，只能存草稿",
-    "项目方数据：2 vCPU / 1 GB 容器内单份简历 PDF 渲染约 0.25 秒"
+    "可选对接 Ollama、LM Studio 或任意 OpenAI 兼容、Anthropic、Mistral 模型",
+    "项目方数据：2 vCPU/1GB 容器下简历 PDF 约 0.25 秒渲染，六份并发 1.4 秒",
+    "支持 PostgreSQL 或单文件 SQLite，整库导出导入与夜间备份"
   ],
-  "audience": "需要自托管、注重隐私、愿意自己准备模型和数据库的个人求职者。",
+  "audience": "需要管理大量求职申请、重视简历定制与隐私的个人用户，有基础 Docker 使用能力即可。",
   "quickstart_cmd": "docker compose up -d",
-  "quickstart_note": "需先下载 compose.production.yml，并在 .env 写入 POSTGRES_PASSWORD、DOSSIER_SECRET 和 argon2id: 密码哈希；随后访问 localhost:3000。",
+  "quickstart_note": "需先取得 compose.production.yml，生成 Postgres 密码与 Dossier 密钥，并用 hash-password 生成密码哈希写入 .env。",
   "risks": [
-    "可选连接 Gmail 和 Google 日历，会把邮件内容和日历数据交给所配置的 AI 模型处理，README 建议先阅读隐私说明",
-    "用 SQLite 单容器部署时，如果不挂载 /data 卷，升级会删除数据，容器启动时会就此警告",
-    "AGPL-3.0 许可证对修改后对外提供服务的版本有开源要求"
+    "可选联网职位抓取与每日自动搜索 Agent 会访问外部招聘站点，需遵守其服务条款与 robots.txt 限制。",
+    "选用托管模型时，档案与该模型生成的内容会发送给第三方服务；连接 Gmail/日历需配置 Google OAuth。"
   ],
-  "readme_sha": "ed6e6775eff755111cdd3689cb53ea87e8dd9180",
-  "generated_at": "2026-11-16",
+  "readme_sha": "537ad96b828d94351ee113553dcdc7c5fc3a38e6",
+  "generated_at": "2026-12-21",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

@@ -1,0 +1,7 @@
+{
+ "tagline": "本地桌面工作台，把 Codex、Claude Code、Gemini 和 Grok 编成一支 AI Agent 团队。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

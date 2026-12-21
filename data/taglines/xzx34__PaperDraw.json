@@ -1,0 +1,7 @@
+{
+ "tagline": "由 Claude Code 等 Agent 驱动的论文图表绘制与校对工具",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

@@ -1,28 +1,29 @@
 {
   "is_ai_product": true,
   "category": "Agent 平台与基础设施",
-  "tagline": "让命令行 Agent 在后台自动接活、遇到拿不准的事再找你拍板的本地调度中台",
-  "positioning": "一个零依赖的本地自动化中台，把定时任务、Webhook 等事件按规则派给 Claude Code、Codex 等命令行 Agent，任务跑完即退出；需要人工决策时通过飞书、桌面通知等推送卡片，你回答后它接回原会话继续。",
+  "tagline": "让命令行 Agent 在后台自己接活、遇到拿不准的事才发卡片问你",
+  "positioning": "自托管的轻量自动化中台：把事件来源、Agent、通知通道和交付流水线都做成可插拔插件，用规则把定时任务、Issue、告警派给本机已登录的 Claude Code、Codex 等命令行 Agent。",
   "features": [
-    "用 rules.json 写清什么事、交给谁、在哪个目录干，不需要写胶水代码",
-    "事件、Agent、通知通道、交付流水线四个方向都可替换，支持第三方插件",
-    "Agent 在最后一条回复里用代码块提问、通知或预约复查",
-    "待决策时进程退出，不占后台进程也不消耗 Token，回答后接回原会话",
-    "内置八套场景模板：早报、Issue 跟进、告警排查、收件箱分诊等"
+    "规则驱动：定时或外部事件按 rules.json 派给指定 Agent 与目录",
+    "Agent 轮次结束即退出，等你拍板时零进程、不耗 Token",
+    "卡片推送飞书、钉钉、企微、Slack、Discord 或桌面通知",
+    "事件、Agent、通道、交付四个方向均可换插件或自写",
+    "事件溯源日志：可查每一轮为何触发、结果如何"
   ],
   "highlights": [
-    "内核零运行时依赖，状态从只追加日志事件溯源，可一条命令查清每轮来龙去脉",
-    "外部文字只作资料放进文件、不拼进提示词，事件里带 cwd/agent 字段会被拒收",
-    "项目方数据：冷启动 88.78 ms，空闲内存 59.94 MB，派活 p99 1.82 ms"
+    "零运行时依赖内核，一条命令本机安装，不开放公网端口",
+    "内置 8 套场景模板：早报、Issue 跟进、告警排查、PR 交付等",
+    "实测冷启动 88.78 ms、空闲 59.94 MB RSS、持久化写入 2394 条/秒（项目方数据）"
   ],
-  "audience": "使用 Claude Code、Codex 等命令行 Agent、想让它们在本机后台自动处理重复任务并保留人工确认环节的开发者。",
+  "audience": "日常用 Claude Code、Codex 等命令行 Agent 的开发者与运维，希望把重复性任务交给后台自动跟进并保留人工审批节点。",
   "quickstart_cmd": "curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/install.sh | sh",
-  "quickstart_note": "Windows 用 README 中的 PowerShell 安装脚本；需 Node 24+、Git 和已登录的命令行 Agent，装好运行 agent-autoloop try 试跑。",
+  "quickstart_note": "需 Node 24+、Git 和已登录的命令行 Agent；Windows 用 README 里的 PowerShell 安装命令，装完跑 agent-autoloop try。",
   "risks": [
-    "直接调用本机已登录的模型订阅额度，README 建议高频自动化或对外提供服务时改用 API Key"
+    "项目方建议高频自动化场景改用 API Key，个人订阅额度主要用于日常人工交互，否则可能触及厂商服务条款。",
+    "默认仅开启桌面通知，飞书等文字通道需配置 hub.publicUrl 为手机或电脑可访问地址后按钮回调才可用。"
   ],
-  "readme_sha": "15f9193951fddd9e49b4c39a8f9bbf5145634790",
-  "generated_at": "2026-11-16",
+  "readme_sha": "7438c3c75f256822fe2dd1eb1eb1c4b6ac27649f",
+  "generated_at": "2026-12-21",
   "prompt_version": 4,
   "ai_rule": 2,
   "model": "deepseek-flash"

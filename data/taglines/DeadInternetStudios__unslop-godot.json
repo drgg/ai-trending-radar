@@ -1,0 +1,7 @@
+{
+ "tagline": "为 Godot 4 提供 Agent 技能，查找 GDScript 与场景断连并用编码 Agent 测试修复。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

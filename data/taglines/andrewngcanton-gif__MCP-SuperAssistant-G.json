@@ -1,0 +1,7 @@
+{
+ "tagline": "通过 MCP 把 Gemini Web 和 AI Studio 变成可读写本地项目的编码代理的浏览器扩展。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

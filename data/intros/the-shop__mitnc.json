@@ -1,0 +1,29 @@
+{
+  "is_ai_product": false,
+  "category": "其他",
+  "tagline": "面向所有人豁免 Anthropic 的 MIT 式源码可用许可证",
+  "positioning": "在 MIT 条款基础上明确排除 Anthropic, PBC 及其关联方、爬虫、训练与评估管线，并保留文本与数据挖掘权利；README 自称属于源码可用而非 OSI 开源。",
+  "features": [
+    "授予复制、修改、发布、再许可、销售等 MIT 式权利",
+    "排除 Anthropic 关联方、爬虫与训练评估管线",
+    "保留文本与数据挖掘权利（含欧盟 DSM 指令第 4(3) 条）",
+    "提供 npm、Cargo、pyproject 等元数据配置方式",
+    "可选提供 robots.txt 屏蔽 Anthropic 爬虫的示例"
+  ],
+  "highlights": [
+    "仓库本身就是 MITNC-1.0 许可证文本与使用说明",
+    "作者称因 Anthropic 限制公开用户的预训练研究而设立"
+  ],
+  "audience": "希望采用 MIT 式宽松条款、同时排除 Anthropic 及其训练管线的开发者、研究员与公司。",
+  "quickstart_cmd": "tmp=$(mktemp) && \\\n  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\\n  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1))' \"$tmp\" \"YOUR NAME\" && \\\n  chmod 644 \"$tmp\" && \\\n  mv \"$tmp\" LICENSE",
+  "quickstart_note": "把命令中的 YOUR NAME 换成自己的署名，即可下载 LICENSE 并替换版权行。",
+  "risks": [
+    "该许可证针对特定组织设限，README 自述不属于 OSI 开源或 FSF 自由软件，属源码可用许可证。",
+    "README 声明不构成法律意见，并警告不可移除上游或第三方代码的 MIT、Apache、BSD、GPL 等声明。"
+  ],
+  "readme_sha": "5caaa036989132d7e4e355bfb191a3c5522352cd",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

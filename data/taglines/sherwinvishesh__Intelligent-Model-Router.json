@@ -1,0 +1,7 @@
+{
+ "tagline": "本地模型路由器，按提示难度自动分发到更便宜的 LLM 以节省成本。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

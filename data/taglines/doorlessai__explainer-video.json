@@ -1,0 +1,7 @@
+{
+ "tagline": "面向编程 Agent 的解说视频技能包，用代码复刻百余种视频视觉风格。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

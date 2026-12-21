@@ -1,0 +1,7 @@
+{
+ "tagline": "用类器官神经记录作为策略输入的 LLM Agent 强化学习研究，在 Godot 生存游戏中评测。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

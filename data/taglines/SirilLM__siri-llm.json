@@ -1,0 +1,7 @@
+{
+ "tagline": "用代理覆写把 Siri 问答与画图换成自选大模型，无需服务器",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

@@ -1,0 +1,27 @@
+{
+  "is_ai_product": true,
+  "category": "编程 Agent 与运行框架",
+  "tagline": "用 Claude Code Agent 并行在真机模拟器上像真实用户一样测试移动应用。",
+  "positioning": "每个测试 Agent 独占一台 Android 模拟器或 iOS 模拟器，在 GitHub Actions 上扮演语言、字体、设备各异的用户角色使用你的 App，并输出带截图的缺陷报告。",
+  "features": [
+    "每个 Agent 扮演不同设备、语言与字号人设探索 App",
+    "报告流程断裂、翻译、布局与无障碍问题并附截图",
+    "可在单次运行中端到端验证功能、复现缺陷或对比版本",
+    "可选将 Agent 路径编译为 Maestro 流程回放（Android 实验性）",
+    "支持 Flutter、React Native、Expo、Kotlin、Swift 等框架"
+  ],
+  "highlights": [
+    "项目方数据：LocalSend 20 台手机找到 46 个缺陷，模型成本 $4.62",
+    "测试报告用公钥加密，公共日志仅显示计数与状态",
+    "项目方数据：构建自检覆盖归档符号链接、XML 实体等边界"
+  ],
+  "audience": "需要在多设备、多语言环境下补充探索性测试的移动开发与 QA 团队。",
+  "quickstart_cmd": "gh repo create my-testers --public --template pierridotite/mobile-agent-testers --clone",
+  "quickstart_note": "随后进入目录运行 ./setup.sh 生成密钥与 Claude 令牌，再手动触发 agent-testers.yml 工作流。",
+  "risks": [],
+  "readme_sha": "1a82faa0fcac74fdc18793dec2ee24ed6b3f3c26",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

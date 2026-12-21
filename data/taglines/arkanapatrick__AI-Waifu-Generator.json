@@ -1,0 +1,7 @@
+{
+ "tagline": "生成可聊天、会记忆并发送图片的动漫角色 AI 陪伴应用。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

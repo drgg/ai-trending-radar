@@ -1,0 +1,29 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "给编码 Agent 用的动效设计技能，从脚本到成片",
+  "positioning": "Cinetic Studio 是面向编码 Agent 的动效设计技能包：输入发布、功能演示或讲解的需求，由 Agent 撰写脚本、编排动画与配乐并检查导出，交付成片和可编辑源码。",
+  "features": [
+    "给 Agent 一份 brief，产出脚本、动画与配乐",
+    "交付影片同时保留可修改的代码",
+    "默认横版 1920×1080、60fps",
+    "提供节奏评审、并排对比与成片导出检查",
+    "支持 Codex、Claude Code 插件与独立 skill 三种安装方式"
+  ],
+  "highlights": [
+    "包含八个合成特效示例与节拍、音频比对等本地工具",
+    "修改一行参数即可改变成片配色与文字动效",
+    "本地渲染依赖 Python 3.10+ 与 FFmpeg"
+  ],
+  "audience": "希望用编码 Agent 快速制作发布短片、功能演示和讲解视频的开发者与设计团队。",
+  "quickstart_cmd": "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+  "quickstart_note": "也可把 skills/cinetic-studio 拷入 Agent 技能目录，或使用 Codex、Claude Code 插件安装。",
+  "risks": [
+    "声音素材库的录音各有独立授权条款，需自行确认并保留所需署名"
+  ],
+  "readme_sha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

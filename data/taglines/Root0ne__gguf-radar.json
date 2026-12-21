@@ -1,0 +1,7 @@
+{
+ "tagline": "静态检测 GGUF 模型文件中的恶意代码与投毒对话模板，并生成干净副本。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

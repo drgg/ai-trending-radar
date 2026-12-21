@@ -1,0 +1,7 @@
+{
+ "tagline": "Rust 轻量桌面控制工具，让任意大模型观察屏幕并操作键鼠",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}

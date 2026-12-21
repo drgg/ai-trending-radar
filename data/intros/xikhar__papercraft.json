@@ -1,0 +1,28 @@
+{
+  "is_ai_product": true,
+  "category": "Skills 与写作/设计",
+  "tagline": "Agent 技能：用手工立体纸艺风格搭建游戏、交互场景、网页与动画",
+  "positioning": "面向支持 Agent Skills 的编程 Agent，提供纸艺立体书风格的设计规范、three.js/Canvas 2D 素材库和模板，让 Agent 用代码生成可运行、可导出视频的纸艺世界。",
+  "features": [
+    "纸艺视觉规范：纸面切边、折叠铰链、柔和分层阴影、移轴微距镜头",
+    "结构类型库：插接十字、折盒棱柱、穹顶、印刷水面、桥与台阶",
+    "纸运动库：弹簧铰链、风吹摇摆、固定时钟、脚步场与连续性检查",
+    "可扩展渲染：16:9、9:16、4:5、4K 等多画幅，capture.py 导出静帧与 MP4",
+    "可选引入本地或托管图像模型与 fal，也可完全脱离模型账户",
+    "离线画廊：五个纸艺世界、16 个概念样张、六段动态影片"
+  ],
+  "highlights": [
+    "项目方数据：附五个原始游戏世界样张并作为质量标准，另有 16 个研究样张",
+    "自带程序化纸 Foley 音效与钢琴配乐，无需外部音频素材",
+    "同一天地可在任意画幅渲染，输出带声音的竖直 MP4"
+  ],
+  "audience": "用 Claude Code、Codex、Cursor 等 Agent 生成 three.js 场景、网页或短视频的设计师与开发者。",
+  "quickstart_cmd": "npx skills add xikhar/papercraft",
+  "quickstart_note": "也可是将 skills/papercraft/ 复制到 Agent 的 skills 目录；模板需用 HTTP 服务打开 assets 目录。",
+  "risks": [],
+  "readme_sha": "fbbd9f46ec6eec29f9fcdefe6cbee727e1ce4849",
+  "generated_at": "2026-12-21",
+  "prompt_version": 4,
+  "ai_rule": 2,
+  "model": "deepseek-flash"
+}

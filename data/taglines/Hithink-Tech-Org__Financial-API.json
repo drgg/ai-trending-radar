@@ -1,0 +1,7 @@
+{
+ "tagline": "同花顺官方 A 股行情与财务数据服务，支持 API、MCP、CLI，供量化与 AI Agent 使用。",
+ "is_ai_product": true,
+ "ai_rule": 2,
+ "generated_at": "2026-12-21",
+ "model": "deepseek-flash"
+}
